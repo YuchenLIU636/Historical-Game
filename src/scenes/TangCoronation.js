@@ -88,8 +88,12 @@ function showSuccess(scene, narration = []) {
   }).setOrigin(0.5);
   const detail = gameTextStyle(29, { color: PARCHMENT_INK, padding: 4, resolution: 3 });
   const message = gameText(scene, 0, 13, '恭喜你成功完成前四關！', detail).setOrigin(0.5);
-  const next = gameText(scene, 0, 71, '後續關卡持續開發中……敬請期待！', detail).setOrigin(0.5);
-  const panel = scene.add.container(width / 2, height / 2, [paper, title, message, next])
+  const next = gameText(scene, 0, 71, '後續關卡持續開發中……', detail).setOrigin(0.5);
+  const teaser = gameText(scene, 0, 71, '敬請期待！', { ...detail, color: '#b52316' }).setOrigin(0.5);
+  // Center both runs as one line, without doubling the text padding at the join.
+  next.x = -teaser.width / 2 + teaser.padding.left;
+  teaser.x = next.width / 2 - next.padding.right;
+  const panel = scene.add.container(width / 2, height / 2, [paper, title, message, next, teaser])
     .setName('coronation-success').setDepth(12).setAlpha(0).setScale(0.95);
   scene.tweens.add({ targets: panel, alpha: 1, scale: 1, delay: 260, duration: 420, ease: 'Sine.easeOut' });
 }

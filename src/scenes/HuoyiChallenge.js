@@ -7,10 +7,9 @@ import { createParchmentPanel, PARCHMENT_INK, preloadParchment } from '../ui/par
 import { prepareTypewriterRows } from '../ui/typewriterRows.js';
 import { createBlurredBackdrop } from '../utils/createBlurredBackdrop.js';
 import { typeAdviceLine } from '../utils/typeAdviceLine.js';
-import { horse, preloadHuoyiRiders } from './HuoyiFormation.js';
+import { horse, huoyiCommanders, preloadHuoyiRiders, prepareChaiShao } from './HuoyiFormation.js';
 import { useHuoyiNavigation } from './HuoyiNavigation.js';
 import { closeHuoyiGate } from './huoyiGate.js';
-import { armouredLee } from './huoyiRainCamp.js';
 import { addJinyangNameplate, preloadJinyangNameplate } from './jinyangNameplate.js';
 import { residenceFigures } from './yuanResidenceStage.js';
 import { checkpoint, dialogueProgress, resumePoint } from '../progress.js';
@@ -70,12 +69,12 @@ function stageChallenge(scene, holdCity) {
   addGround(scene, holdCity);
 
   if (holdCity) {
+    if (scene.lureCommander === huoyiCommanders.chaishao) prepareChaiShao(scene);
     const ranks = createChallengeRanks(scene);
-    const lee = placeFigure(scene, armouredLee, 348, 666, 222);
-    const shadow = scene.add.ellipse(lee.x, lee.y - 3, 78, 12, 0x39220c, 0.33);
-    // Anchor speech to Lee alone, but clear the entire party for Song's reply.
-    const party = scene.add.container(0, 0, [ranks, shadow, lee]);
-    return challenge.map(line => [lee, line, party]);
+    const leader = placeFigure(scene, scene.lureCommander, 348, 666, 222);
+    const shadow = scene.add.ellipse(leader.x, leader.y - 3, 78, 12, 0x39220c, 0.33);
+    const party = scene.add.container(0, 0, [ranks, shadow, leader]);
+    return challenge.map(line => [leader, line, party]);
   }
 
   const commander = placeFigure(scene, song, 472, 262, 146);
@@ -103,7 +102,7 @@ function closeGate(scene) {
 
 function showDefense(scene, navigation, challenger, progress) {
   const { width, height } = scene.scale;
-  // Fade to the empty gate so Li Shimin's boots do not show below the portrait.
+  // Fade to the empty gate so the challenger's boots do not show below the portrait.
   challenger.setVisible(false);
   const backdrop = createBlurredBackdrop(scene, width, height).setAlpha(0);
   challenger.setVisible(true);
@@ -157,6 +156,8 @@ export default class HuoyiChallenge extends Phaser.Scene {
 
   init(data) {
     this.deployment = data?.deployment ?? this.previewDeployment ?? 1;
+    // Direct previews and older saves may have no formation data.
+    this.lureCommander = huoyiCommanders[data?.positions?.lure] ?? huoyiCommanders.lee;
   }
 
   preload() {
@@ -167,7 +168,7 @@ export default class HuoyiChallenge extends Phaser.Scene {
       song,
     ];
     if (this.deployment === 3) {
-      images.push(armouredLee);
+      images.push(this.lureCommander);
       preloadChallengeRanks(this);
     } else {
       preloadHuoyiRiders(this);

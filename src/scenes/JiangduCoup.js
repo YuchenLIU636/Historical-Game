@@ -1,6 +1,5 @@
 import Phaser from 'phaser';
 import { checkpoint, resumePoint } from '../progress.js';
-import { npc } from './Level4.js';
 import { placeFigure } from './ImperialEdict.js';
 import { placeResidenceFigure, placeResidenceRoom, preloadResidenceRoom, residenceFigures } from './yuanResidenceStage.js';
 import { imperialFigure, preloadImperialFigures } from '../characters/imperialFigures.js';
@@ -8,6 +7,7 @@ import { createAdviceVignette } from '../effects/adviceVignette.js';
 import { showNextArrow, showSpeech } from '../ui/jinyangStory.js';
 import { prepareLetter } from './jiangduLetter.js';
 import { rollPalace } from './jiangduScroll.js';
+import { guards, playJiangduArrest } from './jiangduArrest.js';
 import { addJinyangNameplate, preloadJinyangNameplate } from './jinyangNameplate.js';
 
 const room = { key: 'jiangdu-room', url: new URL('../../assets/4/bg.4.16.png', import.meta.url).href };
@@ -33,7 +33,7 @@ export default class JiangduCoup extends Phaser.Scene {
     preloadResidenceRoom(this);
     preloadJinyangNameplate(this);
     preloadImperialFigures(this, ['cry', 'smile']);
-    for (const { key, url } of [room, sui, npc, residenceFigures.yuan]) {
+    for (const { key, url } of [room, sui, guards, residenceFigures.yuan]) {
       if (!this.textures.exists(key)) this.load.image(key, url);
     }
   }
@@ -64,23 +64,11 @@ export default class JiangduCoup extends Phaser.Scene {
     backdrop.setScale(this.scale.width / backdrop.width);
     const palace = this.add.container(0, 0, [backdrop]).setDepth(1).setName('jiangdu-palace');
     const emperor = placeFigure(this, palace, sui, 640, 343, 227);
-    palace.add(addJinyangNameplate(this, emperor, '隋煬帝', { x: 91, y: 63 }));
-    // The inner pair stands on the upper landing; the outer pair is below the last step.
-    for (const side of [-1, 1]) {
-      placeFigure(this, palace, npc, 640 + side * 205, 369, 244).setFlipX(side > 0);
-      placeFigure(this, palace, npc, 640 + side * 342, 530, 285).setFlipX(side > 0);
-    }
-    palace.add(createAdviceVignette(this, { clearRadius: 0.60, edgeAlpha: 0.55, lineAlpha: 0 }));
-    this.tweens.addCounter({
-      delay: 1750, duration: 1050, from: 0, to: 1, ease: 'Sine.easeInOut',
-      onUpdate: tween => {
-        const level = Math.round(255 - 198 * tween.getValue());
-        emperor.setTint(Phaser.Display.Color.GetColor(level, level, level));
-      },
-      onComplete: () => this.time.delayedCall(620, () => {
-        rollPalace(this, palace, this.dispatch.hand, () => this.receiveLetter());
-      }),
+    palace.add(addJinyangNameplate(this, emperor, '隋煬帝', { x: 70, y: 8 }));
+    playJiangduArrest(this, palace, emperor, () => {
+      rollPalace(this, palace, this.dispatch.hand, () => this.receiveLetter());
     });
+    palace.add(createAdviceVignette(this, { clearRadius: 0.60, edgeAlpha: 0.55, lineAlpha: 0 }));
   }
 
   receiveLetter() {

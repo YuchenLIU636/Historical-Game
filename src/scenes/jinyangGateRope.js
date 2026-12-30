@@ -14,7 +14,7 @@ function edgesAt(y) {
   return [left + t * (nextLeft - left), right + t * (nextRight - right)];
 }
 
-function strokeRope(graphics, points, scale) {
+export function strokeRope(graphics, points, scale) {
   graphics.lineStyle(7.4 * scale, 0x563922).strokePoints(points);
   graphics.lineStyle(4.9 * scale, 0xc79859).strokePoints(points);
   // Short twisted fibres make the cord readable against red cloth and grey armour.
