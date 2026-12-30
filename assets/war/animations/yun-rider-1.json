@@ -1,0 +1,27 @@
+{
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 14,
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "groundBaseline": 444,
+  "headTop": 72,
+  "origin": [
+    0.5,
+    0.8671875
+  ]
+}

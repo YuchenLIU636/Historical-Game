@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>雁門之圍 · 褚體試樣</title>
+    <link rel="stylesheet" href="./demo.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="identity">
+        <span class="seal" aria-hidden="true">雁<br>門</span>
+        <div><p class="game-name">第一關 · 雁門之圍</p><h1>褚體試樣</h1></div>
+      </div>
+      <nav class="gallery-nav" aria-label="試樣導覽">
+        <a class="design-link" href="./dialogues/">對話框選樣</a>
+        <a class="source-link" href="./font/sources.html">字形來源</a>
+      </nav>
+    </header>
+    <main class="folio">
+      <nav aria-label="依劇情選擇畫面" class="contents">
+        <h2>畫面目錄</h2>
+        <div id="page-list"></div>
+        <label class="mobile-choice" for="page-select">選擇畫面
+          <select id="page-select"></select>
+        </label>
+      </nav>
+      <article class="viewer">
+        <header class="view-heading">
+          <div><div class="chapter" id="chapter"></div><h2 id="page-title"></h2></div>
+          <div class="faces" role="group" aria-label="字體對照">
+            <button type="button" data-font="chu" aria-pressed="true">褚體試樣</button>
+            <button type="button" data-font="original" aria-pressed="false">原字體</button>
+          </div>
+        </header>
+        <figure>
+          <div class="stage" aria-busy="true">
+            <img id="still" width="1280" height="720" alt="">
+            <p id="image-error" role="status" hidden>畫面未能載入。<button id="retry" type="button">重新載入</button></p>
+          </div>
+          <figcaption>
+            <button type="button" id="enlarge" disabled>放大畫面</button>
+            <div class="pager">
+              <button id="prev" type="button" aria-label="上一頁">←</button>
+              <span id="position" aria-live="polite" aria-atomic="true"></span>
+              <button id="next" type="button" aria-label="下一頁">→</button>
+            </div>
+          </figcaption>
+        </figure>
+        <section class="sample"><h3>畫面文字</h3><p id="passage"></p></section>
+      </article>
+    </main>
+    <dialog id="lightbox" aria-labelledby="large-title">
+      <header><strong id="large-title"></strong><button id="close" type="button" autofocus>關閉</button></header>
+      <div class="magnifier" tabindex="0" aria-label="原尺寸畫面，可捲動查看">
+        <img id="large-image" width="1280" height="720" alt="">
+      </div>
+    </dialog>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>

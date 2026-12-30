@@ -1,0 +1,26 @@
+{
+  "directory": "fantasy-lite",
+  "asset_pack": "Fantasy UI Kit Lite (Free) - Parchment & Gold RPG Pixel UI",
+  "author": "Willosuna",
+  "source_url": "https://willosuna.itch.io/fantasy-ui-kit-lite",
+  "purchase_url": "https://willosuna.itch.io/fantasy-ui-kit-lite/purchase",
+  "expected_archive": "fantasy-ui-kit-lite.zip",
+  "page_size": "693 kB",
+  "license_type": "Official page grants free personal and commercial use; full archive terms not inspected",
+  "commercial_use": "Allowed according to official source page",
+  "attribution_required": "Not specified on the source page; check archive license before production use",
+  "required_attribution_text": "Not specified; pending archive inspection",
+  "license_quote": "Free for personal and commercial use.",
+  "restrictions": [
+    "Unknown beyond official page grant until archive license can be inspected."
+  ],
+  "page_advertised_contents": "Current v2.0 page advertises 30 pieces, updated from the requested 19-piece sampler. Includes parchment panel, dialogue box, ruby buttons, toggle/checkbox, hearts/sword/cursor, inventory slots, health bar, WASD/E/Space/Esc/gamepad prompts, speech bubble and quest marker.",
+  "recommendation": "Reference only because pixel-art style differs from the game. Full commercial terms and attribution should be confirmed from archive before any integration.",
+  "checked_date": "2026-11-24",
+  "download_date": null,
+  "downloaded": false,
+  "actual_asset_files": 0,
+  "status": "Blocked before archive retrieval",
+  "blocker": "Official HTTPS page requests from this environment returned HTTP 403. Official web reader can inspect product and purchase pages, but free-download action is JavaScript-driven and exposes no static download URL. Browser automation host is unavailable. No login, payment, CAPTCHA or access controls were bypassed.",
+  "manual_action": "Open purchase_url in a normal browser, select “No thanks, just take me to the downloads”, then download expected_archive. Save the ZIP to public/assets/ui/library/fantasy-lite/ for later extraction and inspection. Do not purchase any paid full kit."
+}

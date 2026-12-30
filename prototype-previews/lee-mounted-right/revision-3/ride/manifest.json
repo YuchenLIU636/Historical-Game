@@ -1,0 +1,206 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行・第三版",
+  "status": "prototype-awaiting-motion-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "New forward-lean baseline, four anchors and eight in-betweens generated with built-in image_gen using user-provided race video pose references. Targeted whole-character redraw repairs made to00/01/03/06/07/08/09/10; no procedural limb deformation.",
+  "postProcessing": "Chroma removal, equal-cell splitting, shared scale0.72/translation(100,169), transparent packing, white GIF. No procedural pose generation or per-frame fitting.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      125,
+      243,
+      520,
+      519
+    ],
+    [
+      114,
+      247,
+      523,
+      515
+    ],
+    [
+      126,
+      243,
+      520,
+      502
+    ],
+    [
+      119,
+      239,
+      520,
+      497
+    ],
+    [
+      119,
+      239,
+      518,
+      515
+    ],
+    [
+      113,
+      247,
+      524,
+      520
+    ],
+    [
+      113,
+      246,
+      523,
+      520
+    ],
+    [
+      124,
+      244,
+      520,
+      525
+    ],
+    [
+      123,
+      243,
+      520,
+      522
+    ],
+    [
+      119,
+      238,
+      520,
+      515
+    ],
+    [
+      120,
+      244,
+      523,
+      518
+    ],
+    [
+      120,
+      245,
+      524,
+      520
+    ],
+    [
+      120,
+      245,
+      525,
+      521
+    ],
+    [
+      125,
+      243,
+      520,
+      519
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "motionReference": {
+    "url": "https://www.youtube.com/watch?v=EyMMILJSEK0",
+    "segmentSeconds": [
+      55.0,
+      55.44
+    ],
+    "sourceCycleEstimateSeconds": [
+      0.44,
+      0.48
+    ],
+    "samplingIntervalSeconds": 0.04,
+    "note": "Browser-seek timestamps have small offsets; blurred far-hoof contact is not measured precisely. Reference frames mirrored only to study right-facing motion."
+  },
+  "rawSources": [
+    "exec-7ee178bb-93ac-49ba-818a-883dffa0bd8e.png",
+    "exec-70f2137c-eb9d-4f34-95a9-b27b36c41740.png",
+    "exec-bb3f3f29-1169-4e96-87df-82fcfa996792.png",
+    "exec-2cf02652-3710-43ee-b2f6-5b226607586d.png",
+    "exec-e350ef55-09bc-4d6f-9b2a-b9b3564cf3be.png",
+    "exec-2165e4fd-1398-410a-b94d-a00f65117fd2.png"
+  ],
+  "reviewScope": "Image structure and browser playback tested. Naturalism and subtle pose/colour consistency remain visual review criteria; not approved for game integration."
+}

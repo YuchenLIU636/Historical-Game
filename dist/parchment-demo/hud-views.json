@@ -1,0 +1,226 @@
+[
+  {
+    "id": "battle-dodge",
+    "title": "躲避敵軍 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleDodgeHud.js",
+    "original": "scenes/hud/battle-dodge/original.png",
+    "clean": "scenes/hud/battle-dodge/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 489.5,
+        "y": 16,
+        "w": 301,
+        "h": 68,
+        "radius": 9,
+        "label": "躲避敵軍 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 520.5,
+        "y": 29.567500114440918,
+        "w": 29,
+        "h": 20.864999771118164,
+        "text": "W/S",
+        "src": "scenes/hud/battle-dodge/text-0.png"
+      },
+      {
+        "x": 565.5,
+        "y": 26.230998992919922,
+        "w": 201,
+        "h": 27.538002014160156,
+        "text": "躲避敵軍攻擊｜00:10",
+        "src": "scenes/hud/battle-dodge/text-1.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-dodge/foreground.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "id": "battle-counter",
+    "title": "弓箭反擊 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleCounterHud.js",
+    "original": "scenes/hud/battle-counter/original.png",
+    "clean": "scenes/hud/battle-counter/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 350,
+        "y": 16,
+        "w": 580,
+        "h": 75,
+        "radius": 9,
+        "label": "弓箭反擊 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 374,
+        "y": 26.230998992919922,
+        "w": 88,
+        "h": 27.538002014160156,
+        "text": "弓箭反擊",
+        "src": "scenes/hud/battle-counter/text-0.png"
+      },
+      {
+        "x": 488,
+        "y": 29.567500114440918,
+        "w": 29,
+        "h": 20.864999771118164,
+        "text": "W/S",
+        "src": "scenes/hud/battle-counter/text-1.png"
+      },
+      {
+        "x": 533,
+        "y": 28.18899917602539,
+        "w": 72,
+        "h": 23.62200164794922,
+        "text": "調整站位",
+        "src": "scenes/hud/battle-counter/text-2.png"
+      },
+      {
+        "x": 621,
+        "y": 29.567500114440918,
+        "w": 46,
+        "h": 20.864999771118164,
+        "text": "SPACE",
+        "src": "scenes/hud/battle-counter/text-3.png"
+      },
+      {
+        "x": 683,
+        "y": 28.18899917602539,
+        "w": 162,
+        "h": 23.62200164794922,
+        "text": "長按蓄力・鬆開放箭",
+        "src": "scenes/hud/battle-counter/text-4.png"
+      },
+      {
+        "x": 864,
+        "y": 27.209999084472656,
+        "w": 42,
+        "h": 25.580001831054688,
+        "text": "00:15",
+        "src": "scenes/hud/battle-counter/text-5.png"
+      },
+      {
+        "x": 405,
+        "y": 59.167999267578125,
+        "w": 64,
+        "h": 21.66400146484375,
+        "text": "剩餘箭數",
+        "src": "scenes/hud/battle-counter/text-6.png"
+      },
+      {
+        "x": 703,
+        "y": 59.167999267578125,
+        "w": 32,
+        "h": 21.66400146484375,
+        "text": "蓄力",
+        "src": "scenes/hud/battle-counter/text-7.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-counter/foreground.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "id": "battle-sortie",
+    "title": "隨援軍出擊 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleSortieHud.js",
+    "original": "scenes/hud/battle-sortie/original.png",
+    "clean": "scenes/hud/battle-sortie/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 391.5,
+        "y": 16,
+        "w": 497,
+        "h": 68,
+        "radius": 9,
+        "label": "隨援軍出擊 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 415.5,
+        "y": 26.230998992919922,
+        "w": 110,
+        "h": 27.538002014160156,
+        "text": "隨援軍出擊",
+        "src": "scenes/hud/battle-sortie/text-0.png"
+      },
+      {
+        "x": 544.5,
+        "y": 27.209999084472656,
+        "w": 42,
+        "h": 25.580001831054688,
+        "text": "00:15",
+        "src": "scenes/hud/battle-sortie/text-1.png"
+      },
+      {
+        "x": 602.5,
+        "y": 29.567500114440918,
+        "w": 65,
+        "h": 20.864999771118164,
+        "text": "W/A/S/D",
+        "src": "scenes/hud/battle-sortie/text-2.png"
+      },
+      {
+        "x": 683.5,
+        "y": 28.18899917602539,
+        "w": 36,
+        "h": 23.62200164794922,
+        "text": "移動",
+        "src": "scenes/hud/battle-sortie/text-3.png"
+      },
+      {
+        "x": 735.5,
+        "y": 29.567500114440918,
+        "w": 41,
+        "h": 20.864999771118164,
+        "text": "K/L/J",
+        "src": "scenes/hud/battle-sortie/text-4.png"
+      },
+      {
+        "x": 792.5,
+        "y": 28.18899917602539,
+        "w": 72,
+        "h": 23.62200164794922,
+        "text": "近身拼殺",
+        "src": "scenes/hud/battle-sortie/text-5.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-sortie/foreground.png",
+        "alt": ""
+      }
+    ]
+  }
+]

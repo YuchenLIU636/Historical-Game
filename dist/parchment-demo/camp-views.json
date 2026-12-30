@@ -1,0 +1,164 @@
+[
+  {
+    "id": "camp-target",
+    "title": "軍營 · 目標提示",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampOutIntro.js:addTargetMarkerAndPrompt",
+    "original": "scenes/camp/camp-target/original.png",
+    "clean": "scenes/camp/camp-target/clean.png",
+    "description": "保留原本的紅色地標與指引箭頭，只替換目標文字框的背景。",
+    "panels": [
+      {
+        "x": 574.1823347649726,
+        "y": 344.82854688618465,
+        "w": 196,
+        "h": 40,
+        "radius": 8,
+        "label": "目標位置提示框"
+      }
+    ],
+    "texts": [
+      {
+        "text": "請走到目標點位",
+        "x": 616.1823347649726,
+        "y": 356.9965461537628,
+        "w": 112,
+        "h": 15.66400146484375,
+        "originalBounds": {
+          "x": 616.1823347649726,
+          "y": 356.9965461537628,
+          "w": 112,
+          "h": 15.66400146484375
+        },
+        "fontSize": "16px",
+        "src": "scenes/camp/camp-target/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-entry",
+    "title": "軍營 · 進帳按鈕",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampOutIntro.js:showTentEntryButton",
+    "original": "scenes/camp/camp-entry/original.png",
+    "clean": "scenes/camp/camp-entry/clean.png",
+    "description": "保持雲定興思考框原樣，試看他左側進帳按鈕的紙面效果。",
+    "panels": [
+      {
+        "x": 887.0545454545454,
+        "y": 623.0945454545455,
+        "w": 188,
+        "h": 48,
+        "radius": 8,
+        "label": "按空格進帳",
+        "interactive": true,
+        "next": "camp-hint"
+      }
+    ],
+    "texts": [
+      {
+        "text": "按空格進帳",
+        "x": 931.0545654296875,
+        "y": 637.3045425415039,
+        "w": 100,
+        "h": 19.580001831054688,
+        "originalBounds": {
+          "x": 931.0545654296875,
+          "y": 637.3045425415039,
+          "w": 100,
+          "h": 19.580001831054688
+        },
+        "fontSize": "20px",
+        "src": "scenes/camp/camp-entry/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-hint",
+    "title": "帳內 · 交談提示",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampInScene.js:createConversationHint",
+    "original": "scenes/camp/camp-hint/original.png",
+    "clean": "scenes/camp/camp-hint/clean.png",
+    "description": "左下角提示框沿用原版的 264 × 88 範圍與兩行文字位置。",
+    "panels": [
+      {
+        "x": 16,
+        "y": 616,
+        "w": 264,
+        "h": 88,
+        "radius": 8,
+        "label": "交談操作提示"
+      }
+    ],
+    "texts": [
+      {
+        "text": "提示：請走到雲定興將軍面前",
+        "x": 31,
+        "y": 638.3779983520508,
+        "w": 234,
+        "h": 21.62200164794922,
+        "originalBounds": {
+          "x": 31,
+          "y": 638.3779983520508,
+          "w": 234,
+          "h": 21.62200164794922
+        },
+        "fontSize": "18px",
+        "src": "scenes/camp/camp-hint/text-0.png"
+      },
+      {
+        "text": "進行交談",
+        "x": 112,
+        "y": 660,
+        "w": 72,
+        "h": 21.62200164794922,
+        "originalBounds": {
+          "x": 112,
+          "y": 660,
+          "w": 72,
+          "h": 21.62200164794922
+        },
+        "fontSize": "18px",
+        "src": "scenes/camp/camp-hint/text-1.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-advice",
+    "title": "帳內 · 獻策按鈕",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampInScene.js:showAdvicePrompt",
+    "original": "scenes/camp/camp-advice/original.png",
+    "clean": "scenes/camp/camp-advice/clean.png",
+    "description": "保留原場景的虛化與暗色覆層，中央按鈕套用相同紙面。",
+    "panels": [
+      {
+        "x": 390,
+        "y": 308,
+        "w": 500,
+        "h": 104,
+        "radius": 10,
+        "label": "點擊／空格給將軍獻策",
+        "interactive": true
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格給將軍獻策",
+        "x": 500,
+        "y": 342.29399967193604,
+        "w": 280,
+        "h": 35.41200065612793,
+        "originalBounds": {
+          "x": 500,
+          "y": 342.29399967193604,
+          "w": 280,
+          "h": 35.41200065612793
+        },
+        "fontSize": "28px",
+        "src": "scenes/camp/camp-advice/text-0.png"
+      }
+    ]
+  }
+]

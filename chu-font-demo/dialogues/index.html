@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>雁門之圍 · 對話框試樣</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="identity"><span class="seal" aria-hidden="true">雁<br>門</span><div><p>第一關 · 雁門之圍</p><h1>對話框試樣</h1></div></div>
+    <a id="back-to-folio" href="../">返回字體畫冊</a>
+  </header>
+  <main class="folio">
+    <nav class="styles" aria-labelledby="style-title">
+      <h2 id="style-title">選擇款式</h2>
+      <div id="choices"></div>
+    </nav>
+    <article>
+      <nav class="scene-picker" aria-label="選擇劇情場景"><div id="groups"></div></nav>
+      <header class="toolbar">
+        <div><p class="kicker" id="active-style"></p><h2 id="current-name"></h2></div>
+        <label id="line-choice" for="line">更換畫面 <select id="line"></select></label>
+      </header>
+      <figure>
+        <div class="stage"><svg id="scene" viewBox="0 0 1280 720" role="img" aria-labelledby="current-name scene-caption"></svg></div>
+        <figcaption>
+          <div id="scene-caption" aria-live="polite"><span id="caption-speaker"></span><span id="caption-words"></span></div>
+          <div class="actions">
+            <button id="enlarge" type="button">放大畫面</button>
+            <div class="pager"><button id="prev" type="button" aria-label="上一個畫面">←</button><output id="position"></output><button id="next" type="button" aria-label="下一個畫面">→</button></div>
+          </div>
+        </figcaption>
+      </figure>
+      <details id="comparison">
+        <summary>並排比較全部款式</summary>
+        <div id="compare-grid"></div>
+      </details>
+      <details class="credits">
+        <summary>素材與授權</summary>
+        <p><b>菱花織錦</b>的織邊取自克利夫蘭藝術博物館收藏的中國八世紀絲織殘片（1954.70.kk）。試樣擷取其中的同心菱紋，織成金棕色邊飾。<a href="https://www.clevelandart.org/art/1954.70.kk">館藏原件</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>
+        <p><b>素紙輕語</b>與<b>速寫密語</b>使用 Oğuzhan Girgin（Colorosse）的紙面與手繪虛線氣泡，依臺詞調整比例與尾尖；素紙款另繪淡墨葦葉。<a href="https://www.colorosse.com/assets/2d/ui/paper-dialogue-kit">Paper Dialogue Kit</a> · <a href="https://www.colorosse.com/assets/2d/ui/sketch-dialogue-kit">Sketch Dialogue Kit</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+        <p><b>靛染旌帶</b>以 Yu-Rin-Chi Game Studio 的燕尾緞帶為底，改作靛青布、縫線與軍旗紋。<a href="https://freegameui.net/assets/decorations/deco_ribbon_forked-end_burgundy-gold_01/">FreeGameUI 原素材</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>
+        <p>其餘七款為試樣頁繪製的向量框。場景與人物均取自本遊戲。</p>
+      </details>
+    </article>
+  </main>
+  <dialog id="lightbox" aria-labelledby="large-title">
+    <header><strong id="large-title"></strong><button id="close" type="button" autofocus>關閉</button></header>
+    <div class="enlargement" tabindex="0" aria-label="原尺寸遊戲畫面，可捲動查看"><svg id="large-scene" viewBox="0 0 1280 720" width="1280" height="720" role="img"></svg></div>
+  </dialog>
+  <script type="module" src="./showcase.js"></script>
+</body>
+</html>

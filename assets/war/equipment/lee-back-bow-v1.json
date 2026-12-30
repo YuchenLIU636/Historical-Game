@@ -1,0 +1,30 @@
+{
+  "generator": "built-in image_gen",
+  "sourceImage": "exec-e5330a50-e5f0-431d-965f-b4dfb423a487.png",
+  "reference": "assets/Lee/LeeArrow.jpeg",
+  "canvasCrop": [
+    495,
+    22,
+    739,
+    1227
+  ],
+  "postProcessing": "Whole-object alpha canvas trim only (visible alpha >= 8; preserve all generated pixels and alpha inside trim). No character or animation pixels edited.",
+  "assetCanvas": [
+    244,
+    1205
+  ],
+  "assetAttachment": [
+    55,
+    605
+  ],
+  "visibleSourceHeight": 1181,
+  "displayHeightIn640Frame": 180,
+  "attachmentIn640Frame": [
+    273,
+    311
+  ],
+  "angleDegrees": -16,
+  "depthOffset": -0.1,
+  "design": "Plain warm-brown historical East Asian recurved bow, taut relaxed string, leather grip; carried behind rider and existing quiver. No arrows or new character.",
+  "scope": "Passive back equipment only; no shooting or animation changes."
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <!-- 1. 奥の尻尾（左は直線、右は斜めに切れた旗尾） -->
+  <path d="M6 112 H70 V172 H6 Z" fill="#1F6B38"/>
+  <path d="M186 112 H250 L226 172 H186 Z" fill="#1F6B38"/>
+  <!-- 2. 折り返し -->
+  <path d="M48 152 H70 V172 Z M208 152 H186 V172 Z" fill="#0F3A1E"/>
+  <!-- 3. 前面の帯 -->
+  <rect x="48" y="92" width="160" height="60" fill="#2E9150"/>
+  <!-- 4. 上側の光 -->
+  <rect x="48" y="92" width="160" height="14" fill="#52B873"/>
+  <!-- 5. 縁取り（金ライン 2 本） -->
+  <path d="M48 99 H208 V102 H48 Z M48 142 H208 V145 H48 Z" fill="#E8B84A"/>
+  <!-- 6. 外形線（fill なしの単独 stroke） -->
+  <path d="M48 92 H208 V152 H48 Z M48 112 H6 V172 H70 V152 M208 112 H250 L226 172 H186 V152" stroke="#0A2A14" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>雲定興名牌試樣 · 雁門之圍</title>
+    <link rel="stylesheet" href="./preview.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="chapter">雁門之圍 <span>／</span> 夜間軍營</p>
+          <h1>雲定興名牌試樣</h1>
+        </div>
+        <a href="/?dev=1&amp;section=meet_general_yun">開啟「見雲將軍」章節 <span aria-hidden="true">↗</span></a>
+      </header>
+      <div class="layout">
+        <section class="viewer" aria-label="名牌在遊戲畫面中的位置">
+          <div class="viewer-bar">
+            <h2>場景預覽</h2>
+            <div class="views" role="group" aria-label="預覽範圍">
+              <button type="button" data-view="wide" aria-pressed="true">軍營全景</button>
+              <button type="button" data-view="close" aria-pressed="false">帳前近看</button>
+            </div>
+          </div>
+          <div class="frame" data-view="wide">
+            <div class="scene">
+              <img class="camp" src="./camp-overview.webp" width="1280" height="720" alt="夜間軍營全景，雲定興在右側帳前看地圖。">
+              <div id="placed" aria-hidden="true"></div>
+            </div>
+          </div>
+        </section>
+        <fieldset>
+          <legend>名牌款式</legend>
+          <div id="choices"></div>
+        </fieldset>
+      </div>
+    </main>
+    <script type="module" src="./preview.js"></script>
+  </body>
+</html>

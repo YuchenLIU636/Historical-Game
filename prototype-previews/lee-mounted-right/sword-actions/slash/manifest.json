@@ -1,0 +1,54 @@
+{
+  "action": "slash",
+  "facing": "right",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "columns": 4,
+  "rows": 4,
+  "frameDurationsMs": [
+    60,
+    80,
+    90,
+    80,
+    80,
+    90,
+    50,
+    40,
+    50,
+    70,
+    80,
+    90,
+    80,
+    60
+  ],
+  "cycleDurationMs": 1000,
+  "spritesheet": "spritesheet.png",
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "baseline": "assets/war/animations/lee-mounted-ride-v5-horseright.png (frame 0 with runtime waist sword and back bow)",
+  "footAnchor": [
+    320,
+    520
+  ]
+}

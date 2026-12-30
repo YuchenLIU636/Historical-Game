@@ -1,0 +1,246 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行・第六版",
+  "status": "integrated-visual-and-browser-validated-awaiting-user-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Built-in image_gen horse-identity appearance edits of revision-5 pose sheets, using original assets/war/horseRight.png as the horse identity reference. Rider, gait phases and equipment are edit invariants. No procedural motion artwork.",
+  "postProcessing": "Revision-5 chroma removal, equal 627-square cell splitting, shared scale 0.87 and translation (55,55) for every frame; transparent PNG/sheet packing and white GIF. No per-frame fitting, limb redraw, rotation or compositing. Final alpha-only removal of semi-transparent chroma fringe pixels after resampling; opaque artwork unchanged.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      120,
+      157,
+      516,
+      515
+    ],
+    [
+      116,
+      153,
+      519,
+      508
+    ],
+    [
+      116,
+      156,
+      526,
+      499
+    ],
+    [
+      117,
+      154,
+      519,
+      498
+    ],
+    [
+      116,
+      154,
+      519,
+      506
+    ],
+    [
+      117,
+      156,
+      526,
+      519
+    ],
+    [
+      117,
+      154,
+      519,
+      513
+    ],
+    [
+      117,
+      149,
+      525,
+      513
+    ],
+    [
+      116,
+      157,
+      526,
+      526
+    ],
+    [
+      116,
+      149,
+      524,
+      513
+    ],
+    [
+      117,
+      149,
+      525,
+      519
+    ],
+    [
+      117,
+      157,
+      526,
+      525
+    ],
+    [
+      116,
+      149,
+      524,
+      519
+    ],
+    [
+      120,
+      157,
+      516,
+      515
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "motionReference": {
+    "url": "https://www.youtube.com/watch?v=EyMMILJSEK0",
+    "segmentSeconds": [
+      55.0,
+      55.44
+    ],
+    "sourceCycleEstimateSeconds": [
+      0.44,
+      0.48
+    ],
+    "samplingIntervalSeconds": 0.04,
+    "note": "Browser-seek timestamps have small offsets; blurred far-hoof contact is not measured precisely. Reference frames mirrored only to study right-facing motion."
+  },
+  "rawSources": [
+    "exec-dc3163e2-fb1b-4e40-87e5-74834282394a.png",
+    "exec-43e0bbc0-d95d-434f-a885-27ddb58acbe1.png",
+    "exec-7b1481a2-91e8-4365-9663-40ac03e54c36.png",
+    "exec-4f1e4f8a-1580-4b39-a010-1d651a34125e.png"
+  ],
+  "reviewScope": "Horse identity correction. Structure, visual review, Chrome preview controls and dev/player Battle1 tests completed. All runtime animation/placement settings preserved.",
+  "preservedTimingFrom": "revision-5/ride/manifest.json",
+  "motionApproval": "Preserve revision-5 gait phases, fourteen-frame duration array, near-upright riding posture and rein-hand roles. This revision changes horse identity appearance only.",
+  "appearanceSource": [
+    "assets/war/horseRight.png",
+    "assets/Lee/LeeRight.png",
+    "revision-5/ride/fullframe/*.png"
+  ],
+  "riderPosture": "Chest raised, near-upright riding posture with slight forward inclination; hands remain on reins.",
+  "riderIdentity": "Young soft side face, black bangs and oval eye, blush, broad charcoal helmet with white/gold border and long wavy neckguard, fan crest, yellow sleeve, double-green-trim grey armor.",
+  "headTop": 149,
+  "horseIdentity": "Original horseRight dark warm-brown coat, broad rounded long muzzle, small black eye, original ears, wavy brown mane, tail and black hooves; do not substitute the TuJue horse.",
+  "runtimePlacementInvariants": {
+    "x": 420,
+    "y": 535,
+    "visibleReferenceHeight": 231,
+    "scale": 0.6226415094339622,
+    "waistDaoAttachmentIn640Frame": [
+      329,
+      350
+    ],
+    "note": "Informational only: this packer does not alter game files. Ground baseline, headTop and origin remain fixed and are not recomputed from candidate bounds."
+  },
+  "validation": {
+    "frames": 14,
+    "uniqueFrames": 13,
+    "cycleMs": 440,
+    "exactLoopCopy": true,
+    "exactKeyframeAndAtlasCopies": true,
+    "testedMagentaFringePixelsAlpha32": 0,
+    "browserPreview": "pause, step, half-speed, dark/white background and movement controls passed",
+    "gameModes": [
+      "dev",
+      "production player"
+    ],
+    "gameBrowserErrors": [],
+    "protectedFilesCompared": 154,
+    "changedExistingSourceFiles": [
+      "src/characters/LeeMounted.js",
+      "assets/war/animations/lee-mounted-ride.json"
+    ],
+    "visualLimitation": "Model-edited animation resembles horseRight more closely; not a pixel-identical copy of the static illustration."
+  }
+}

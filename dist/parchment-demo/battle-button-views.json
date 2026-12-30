@@ -1,0 +1,125 @@
+[
+  {
+    "id": "battle-start",
+    "title": "戰鬥一 · 開始",
+    "group": "戰鬥一",
+    "source": "src/scenes/battlePursuitPrompt.js / battleHudElements.js",
+    "original": "scenes/battle-start/original.png",
+    "clean": "scenes/battle-start/clean.png",
+    "description": "在原來的暫停與虛化畫面上比較紙框，沿用原有文字與按鈕排列。",
+    "panels": [
+      {
+        "x": 482,
+        "y": 325,
+        "w": 316,
+        "h": 70,
+        "radius": 0,
+        "label": "點擊／空格開始戰鬥",
+        "interactive": true,
+        "next": "battle-dodge"
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格開始戰鬥",
+        "x": 514,
+        "y": 342.29399967193604,
+        "w": 252,
+        "h": 35.41200065612793,
+        "src": "scenes/battle-start/text-0.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "battle-weapon",
+    "title": "戰鬥一 · 選擇武器",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleCounterHud.js",
+    "original": "scenes/battle-weapon/original.png",
+    "clean": "scenes/battle-weapon/clean.png",
+    "description": "保留上方反擊文字與原有位置，只展示下方武器選擇小紙框；移除外層大框與內部分隔線。",
+    "panels": [
+      {
+        "x": 522,
+        "y": 318,
+        "w": 236,
+        "h": 132,
+        "radius": 7,
+        "label": "點擊選擇武器",
+        "interactive": true,
+        "next": "battle-counter"
+      }
+    ],
+    "texts": [
+      {
+        "text": "敵軍正在撤退，趁現在反擊！",
+        "x": 471,
+        "y": 268.27299880981445,
+        "w": 338,
+        "h": 31.454002380371094,
+        "src": "scenes/battle-weapon/text-0.png"
+      },
+      {
+        "text": "弓箭（五箭）",
+        "x": 574,
+        "y": 368.2309989929199,
+        "w": 132,
+        "h": 27.538002014160156,
+        "src": "scenes/battle-weapon/text-1.png"
+      },
+      {
+        "text": "點擊選擇武器",
+        "x": 589,
+        "y": 418.67849922180176,
+        "w": 102,
+        "h": 22.643001556396484,
+        "src": "scenes/battle-weapon/text-2.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 629.6730290456431,
+        "y": 295,
+        "w": 20.653941908713694,
+        "h": 102,
+        "angle": 90,
+        "src": "art/lee-back-bow-v1.png",
+        "alt": "李世民的弓"
+      }
+    ]
+  },
+  {
+    "id": "battle-reinforcements",
+    "title": "戰鬥一 · 援軍",
+    "group": "戰鬥一",
+    "source": "src/scenes/Battle1.js / battleHudElements.js",
+    "original": "scenes/battle-reinforcements/original.png",
+    "clean": "scenes/battle-reinforcements/clean.png",
+    "description": "保留援軍旁原本的標題與按鈕位置，只套用同尺寸紙面。",
+    "panels": [
+      {
+        "x": 577.9878504672897,
+        "y": 193.0628504672897,
+        "w": 153,
+        "h": 52.5,
+        "radius": 0,
+        "label": "點擊／空格",
+        "interactive": true,
+        "next": "battle-sortie"
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格",
+        "x": 601.9878540039062,
+        "y": 206.03335070610046,
+        "w": 105,
+        "h": 26.559000492095947,
+        "src": "scenes/battle-reinforcements/text-0.png"
+      }
+    ],
+    "decorations": []
+  }
+]

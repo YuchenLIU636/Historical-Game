@@ -1,0 +1,26 @@
+{
+  "character": "Lee Shimin",
+  "direction": "right",
+  "action": "walk",
+  "frameCount": 14,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "canvas": [
+    597,
+    828
+  ],
+  "subjectHeightPx": 360,
+  "footBaselineY": 594,
+  "frameDurationMs": 100,
+  "previewBackground": "#FFFFFF",
+  "coordinateSpace": "screen-space",
+  "integrationStatus": "preview only; not integrated into game",
+  "notes": "AI-generated whole-character walk poses; baseline frame reused exactly at frames 00 and 13; one shared scale and foot baseline.",
+  "colorReference": "assets/Lee/LeeNight.png; runtime-equivalent grayscale/brightness matching",
+  "loopEndpoint": "generated neutral pose duplicated exactly at frames 00 and 13",
+  "sourceImage": "LeeNight-matched AI-generated side-walk sheet"
+}

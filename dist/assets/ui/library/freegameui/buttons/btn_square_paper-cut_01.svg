@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <!-- 最背面の影 -->
+    <linearGradient id="pc01_shadow1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B0A090"/>
+      <stop offset="100%" stop-color="#8E7E6E"/>
+    </linearGradient>
+    <!-- 中間の紙 -->
+    <linearGradient id="pc01_shadow2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EDE3D3"/>
+      <stop offset="100%" stop-color="#DDD0BE"/>
+    </linearGradient>
+    <!-- メイン紙 -->
+    <linearGradient id="pc01_main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFEF8"/>
+      <stop offset="45%" stop-color="#FBF8F0"/>
+      <stop offset="100%" stop-color="#F4EEE2"/>
+    </linearGradient>
+    <!-- ドッグイヤー折り返し面 -->
+    <linearGradient id="pc01_dogear" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8CEBC"/>
+      <stop offset="100%" stop-color="#BFB09A"/>
+    </linearGradient>
+    <!-- メイン紙のドッグイヤークリップ -->
+    <clipPath id="pc01_clip">
+      <polygon points="4,4 124,4 124,104 104,124 4,124"/>
+    </clipPath>
+  </defs>
+
+  <!-- 最背面の影（右下へオフセット） -->
+  <rect x="9" y="9" width="116" height="116" rx="2" fill="url(#pc01_shadow1)" opacity="0.45"/>
+
+  <!-- 2枚目の紙（少しオフセット） -->
+  <rect x="6" y="6" width="118" height="118" rx="2" fill="url(#pc01_shadow2)"/>
+  <!-- 2枚目の紙の内側の薄い縁取り -->
+  <rect x="6" y="6" width="118" height="118" rx="2" fill="none" stroke="#C8B89E" stroke-width="0.75"/>
+
+  <!-- メイン紙（右下角をクリップしてドッグイヤー表現） -->
+  <rect x="4" y="4" width="120" height="120" rx="2" fill="url(#pc01_main)" clip-path="url(#pc01_clip)"/>
+  <!-- メイン紙の縁取り -->
+  <polygon points="4,4 124,4 124,104 104,124 4,124" fill="none" stroke="#C8B090" stroke-width="0.75"/>
+
+  <!-- ミシン目ボーダー（点線） -->
+  <polygon points="12,12 116,12 116,104 104,116 12,116" fill="none" stroke="#C0A880" stroke-width="1.5" stroke-dasharray="4.5,3" clip-path="url(#pc01_clip)"/>
+
+  <!-- ドッグイヤー：折り返した紙の裏面 -->
+  <polygon points="124,104 104,124 124,124" fill="url(#pc01_dogear)"/>
+  <!-- ドッグイヤー：折り目の濃い陰影 -->
+  <polygon points="124,104 104,124 124,124" fill="#5A4830" opacity="0.2"/>
+  <!-- ドッグイヤー：折り目ライン -->
+  <line x1="124" y1="104" x2="104" y2="124" stroke="#7A6848" stroke-width="1.5"/>
+  <!-- ドッグイヤー：折り目ハイライト（上側） -->
+  <line x1="123" y1="104" x2="104" y2="123" stroke="#E8DCC8" stroke-width="0.75" opacity="0.8"/>
+</svg>

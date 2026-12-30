@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  --ink: #332a24;
+  --muted: #65594e;
+  --rule: #c9bca9;
+  --red: #733d32;
+  font-family: "Songti TC", "Noto Serif TC", "PMingLiU", Georgia, serif;
+  color: var(--ink);
+  background: #f2ebde;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 24% 15%, #fbf6ed, transparent 68%);
+}
+main { width: min(1420px, 92vw); margin: 0 auto; padding: clamp(28px, 5.5vh, 70px) 0; }
+header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 2px solid var(--ink);
+}
+.chapter { margin: 0 0 9px; font-size: 14px; letter-spacing: .15em; color: var(--red); }
+.chapter span { color: #b59e86; margin: 0 3px; }
+h1 { margin: 0; font-size: clamp(30px, 3.5vw, 50px); font-weight: 600; letter-spacing: .055em; line-height: 1.2; }
+header a {
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+}
+a:hover { color: var(--red); border-color: currentColor; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 22%); gap: clamp(17px, 2.3vw, 36px); margin-top: 26px; }
+.viewer { min-width: 0; }
+.viewer-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; min-height: 37px; }
+h2, legend { font-size: 19px; font-weight: 600; letter-spacing: .075em; }
+h2 { margin: 0; }
+.views { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; padding: 2px; }
+.views button { border: 0; border-radius: 2px; background: transparent; color: var(--muted); padding: 5px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.views button[aria-pressed="true"] { background: #47382f; color: #fff4df; }
+.views button:hover:not([aria-pressed="true"]) { background: #e3d8c6; }
+.frame { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16 / 9; background: #24221f; box-shadow: 0 3px 10px #40271624; }
+.scene { position: absolute; inset: 0; transform-origin: right bottom; transition: transform .3s ease; }
+.frame[data-view="close"] .scene { transform: scale(2.08); }
+.camp { display: block; width: 100%; height: 100%; }
+#placed { position: absolute; left: 92.42%; top: 66.4%; width: 4.22%; filter: drop-shadow(1px 2px 1.5px #19100cb3); }
+.plate { display: block; position: relative; aspect-ratio: 64 / 176; }
+.plate img, .plate canvas { display: block; width: 100%; height: 100%; position: absolute; inset: 0; }
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend { display: block; padding: 0; margin: 6px 0 16px; line-height: 27px; }
+#choices { display: grid; gap: 10px; }
+.choice {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 36px minmax(0,1fr) 14px;
+  gap: clamp(8px, 1vw, 16px);
+  position: relative;
+  padding: 12px clamp(10px, 1.2vw, 19px);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #f9f4ea;
+  cursor: pointer;
+}
+.choice input { grid-area: 1 / 3; margin: 0; width: 14px; height: 14px; accent-color: var(--red); cursor: pointer; }
+.choice .plate { grid-area: 1 / 1; width: 34px; filter: drop-shadow(0 2px 1px #40271633); }
+.choice > span:last-child { grid-area: 1 / 2; }
+.choice strong, .choice small { display: block; }
+.choice strong { font-size: 19px; font-weight: 600; }
+.choice small { margin-top: 6px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.choice:has(:checked) { border-color: var(--red); background: #f0e2d1; box-shadow: inset 2px 0 var(--red); }
+.choice:hover { border-color: var(--red); }
+:focus-visible, .choice:has(input:focus-visible) { outline: 2px solid var(--red); outline-offset: 3px; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  #choices { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  legend { margin-bottom: 10px; }
+}
+@media (max-width: 650px) {
+  main { width: 94vw; }
+  header { align-items: start; flex-direction: column; gap: 8px; padding-bottom: 14px; }
+  .layout { margin-top: 16px; }
+  #choices { grid-template-columns: 1fr; }
+  .choice { grid-template-columns: 30px 1fr 14px; padding: 8px 16px; gap: 18px; }
+  .choice .plate { width: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene { transition: none; }
+}

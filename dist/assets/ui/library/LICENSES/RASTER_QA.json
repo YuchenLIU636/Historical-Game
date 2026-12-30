@@ -1,0 +1,6605 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/bark-bubble@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 180,
+      "height": 76,
+      "bytes": 900,
+      "color_count": 108,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2922,
+      "content_bounds": [
+        0,
+        0,
+        180,
+        72
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/bark-bubble@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 152,
+      "bytes": 1795,
+      "color_count": 171,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 11796,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        144
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/bark-bubble@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 304,
+      "bytes": 4029,
+      "color_count": 235,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 47464,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        288
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-idle@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 300,
+      "height": 40,
+      "bytes": 629,
+      "color_count": 52,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        300,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-idle@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 600,
+      "height": 80,
+      "bytes": 1330,
+      "color_count": 94,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        600,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-idle@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1200,
+      "height": 160,
+      "bytes": 2898,
+      "color_count": 140,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        1200,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-locked@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 300,
+      "height": 40,
+      "bytes": 916,
+      "color_count": 81,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 95,
+      "content_bounds": [
+        0,
+        0,
+        300,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-locked@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 600,
+      "height": 80,
+      "bytes": 1955,
+      "color_count": 127,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 470,
+      "content_bounds": [
+        0,
+        0,
+        600,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-locked@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1200,
+      "height": 160,
+      "bytes": 5170,
+      "color_count": 174,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2052,
+      "content_bounds": [
+        0,
+        0,
+        1200,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-selected@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 300,
+      "height": 40,
+      "bytes": 815,
+      "color_count": 97,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        300,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-selected@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 600,
+      "height": 80,
+      "bytes": 1637,
+      "color_count": 165,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        600,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-selected@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1200,
+      "height": 160,
+      "bytes": 3776,
+      "color_count": 237,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        1200,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-timer@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 300,
+      "height": 10,
+      "bytes": 268,
+      "color_count": 18,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12,
+      "content_bounds": [
+        0,
+        0,
+        300,
+        10
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-timer@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 600,
+      "height": 20,
+      "bytes": 480,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 56,
+      "content_bounds": [
+        0,
+        0,
+        600,
+        20
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-timer@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1200,
+      "height": 40,
+      "bytes": 1023,
+      "color_count": 62,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 270,
+      "content_bounds": [
+        0,
+        0,
+        1200,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-visited@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 300,
+      "height": 40,
+      "bytes": 691,
+      "color_count": 55,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        300,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-visited@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 600,
+      "height": 80,
+      "bytes": 1410,
+      "color_count": 97,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        600,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/choice-visited@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1200,
+      "height": 160,
+      "bytes": 3040,
+      "color_count": 143,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        1200,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-bright@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 24,
+      "height": 24,
+      "bytes": 255,
+      "color_count": 31,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 494,
+      "content_bounds": [
+        6,
+        8,
+        18,
+        19
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-bright@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 48,
+      "height": 48,
+      "bytes": 361,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2008,
+      "content_bounds": [
+        12,
+        16,
+        36,
+        38
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-bright@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 96,
+      "bytes": 490,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8096,
+      "content_bounds": [
+        24,
+        32,
+        72,
+        76
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-dim@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 24,
+      "height": 24,
+      "bytes": 257,
+      "color_count": 31,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 494,
+      "content_bounds": [
+        6,
+        8,
+        18,
+        19
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-dim@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 48,
+      "height": 48,
+      "bytes": 356,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2008,
+      "content_bounds": [
+        12,
+        16,
+        36,
+        38
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/continue-dim@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 96,
+      "bytes": 489,
+      "color_count": 33,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8096,
+      "content_bounds": [
+        24,
+        32,
+        72,
+        76
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-box@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 120,
+      "bytes": 954,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4459,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        120
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-box@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 240,
+      "bytes": 2217,
+      "color_count": 147,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 17922,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        240
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-box@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 480,
+      "bytes": 5545,
+      "color_count": 218,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 71926,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        480
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-shout@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 106,
+      "bytes": 6506,
+      "color_count": 491,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1875,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        106
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-shout@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 212,
+      "bytes": 10955,
+      "color_count": 420,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8439,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        212
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-shout@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 424,
+      "bytes": 23393,
+      "color_count": 457,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 35716,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        424
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-thought@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 120,
+      "bytes": 1223,
+      "color_count": 126,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4435,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        119
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-thought@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 240,
+      "bytes": 2765,
+      "color_count": 221,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 17876,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        238
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-thought@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 480,
+      "bytes": 6720,
+      "color_count": 302,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 71846,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        475
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-whisper@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 106,
+      "bytes": 999,
+      "color_count": 83,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 109,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        106
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-whisper@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 212,
+      "bytes": 2175,
+      "color_count": 144,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 492,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        212
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/dialogue-whisper@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 424,
+      "bytes": 5118,
+      "color_count": 195,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2225,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        424
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/name-plate@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 140,
+      "height": 34,
+      "bytes": 616,
+      "color_count": 77,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        140,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/name-plate@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 68,
+      "bytes": 1234,
+      "color_count": 145,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/name-plate@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 136,
+      "bytes": 2453,
+      "color_count": 216,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        136
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/portrait-frame@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 96,
+      "bytes": 1265,
+      "color_count": 135,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/portrait-frame@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 192,
+      "height": 192,
+      "bytes": 3070,
+      "color_count": 247,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        192,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/portrait-frame@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 384,
+      "height": 384,
+      "bytes": 6418,
+      "color_count": 373,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/tooltip@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 180,
+      "height": 62,
+      "bytes": 708,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        180,
+        62
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/tooltip@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 124,
+      "bytes": 1438,
+      "color_count": 145,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        124
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-dialogue-kit/png/tooltip@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 248,
+      "bytes": 3030,
+      "color_count": 216,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        248
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-ghost@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 16,
+      "bytes": 265,
+      "color_count": 10,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1972,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-ghost@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 32,
+      "bytes": 280,
+      "color_count": 4,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8439,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-ghost@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 64,
+      "bytes": 489,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 34145,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-health@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 16,
+      "bytes": 306,
+      "color_count": 32,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-health@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 32,
+      "bytes": 540,
+      "color_count": 58,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-health@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 64,
+      "bytes": 1057,
+      "color_count": 115,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 140,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-mana@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 16,
+      "bytes": 319,
+      "color_count": 32,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-mana@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 32,
+      "bytes": 563,
+      "color_count": 62,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-mana@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 64,
+      "bytes": 1064,
+      "color_count": 113,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 140,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-shield@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 16,
+      "bytes": 228,
+      "color_count": 8,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-shield@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 32,
+      "bytes": 380,
+      "color_count": 11,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-shield@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 64,
+      "bytes": 889,
+      "color_count": 10,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-health@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 8,
+      "bytes": 214,
+      "color_count": 20,
+      "has_alpha": true,
+      "alpha_min": 28,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        8
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-health@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 16,
+      "bytes": 333,
+      "color_count": 38,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-health@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 32,
+      "bytes": 611,
+      "color_count": 63,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-mana@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 8,
+      "bytes": 217,
+      "color_count": 20,
+      "has_alpha": true,
+      "alpha_min": 28,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        8
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-mana@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 16,
+      "bytes": 347,
+      "color_count": 38,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-mana@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 32,
+      "bytes": 627,
+      "color_count": 63,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-stamina@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 8,
+      "bytes": 216,
+      "color_count": 20,
+      "has_alpha": true,
+      "alpha_min": 28,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        8
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-stamina@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 16,
+      "bytes": 335,
+      "color_count": 37,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-slim-stamina@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 32,
+      "bytes": 609,
+      "color_count": 62,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-stamina@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 152,
+      "height": 16,
+      "bytes": 302,
+      "color_count": 31,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4,
+      "content_bounds": [
+        0,
+        0,
+        152,
+        16
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-stamina@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 304,
+      "height": 32,
+      "bytes": 533,
+      "color_count": 58,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26,
+      "content_bounds": [
+        0,
+        0,
+        304,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-stamina@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 608,
+      "height": 64,
+      "bytes": 1051,
+      "color_count": 110,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 140,
+      "content_bounds": [
+        0,
+        0,
+        608,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-health@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 16,
+      "height": 114,
+      "bytes": 277,
+      "color_count": 21,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        16,
+        114
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-health@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 32,
+      "height": 228,
+      "bytes": 500,
+      "color_count": 34,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        32,
+        228
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-health@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 456,
+      "bytes": 1123,
+      "color_count": 64,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        456
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-mana@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 16,
+      "height": 114,
+      "bytes": 288,
+      "color_count": 21,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        16,
+        114
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-mana@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 32,
+      "height": 228,
+      "bytes": 526,
+      "color_count": 41,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        32,
+        228
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-mana@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 456,
+      "bytes": 1180,
+      "color_count": 73,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        456
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-stamina@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 16,
+      "height": 114,
+      "bytes": 266,
+      "color_count": 19,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        16,
+        114
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-stamina@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 32,
+      "height": 228,
+      "bytes": 488,
+      "color_count": 36,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        32,
+        228
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-fill-vertical-stamina@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 456,
+      "bytes": 1085,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        456
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-slim@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 12,
+      "bytes": 260,
+      "color_count": 17,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        12
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-slim@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 24,
+      "bytes": 512,
+      "color_count": 45,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        24
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-slim@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 48,
+      "bytes": 1054,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 420,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-vertical@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 24,
+      "height": 120,
+      "bytes": 485,
+      "color_count": 45,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        24,
+        120
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-vertical@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 48,
+      "height": 240,
+      "bytes": 1021,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 420,
+      "content_bounds": [
+        0,
+        0,
+        48,
+        240
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame-vertical@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 480,
+      "bytes": 2299,
+      "color_count": 135,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1816,
+      "content_bounds": [
+        0,
+        0,
+        96,
+        480
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 24,
+      "bytes": 481,
+      "color_count": 45,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        24
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 48,
+      "bytes": 943,
+      "color_count": 79,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 420,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-frame@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 96,
+      "bytes": 2049,
+      "color_count": 135,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1816,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented-slim@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 12,
+      "bytes": 284,
+      "color_count": 18,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        12
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented-slim@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 24,
+      "bytes": 592,
+      "color_count": 46,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        24
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented-slim@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 48,
+      "bytes": 1318,
+      "color_count": 80,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 420,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 24,
+      "bytes": 544,
+      "color_count": 46,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        24
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 48,
+      "bytes": 1141,
+      "color_count": 80,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 420,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-hud-bars/png/bar-segmented@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 96,
+      "bytes": 2750,
+      "color_count": 136,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1816,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-down@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 1089,
+      "color_count": 158,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-down@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 2115,
+      "color_count": 285,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-down@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3961,
+      "color_count": 394,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-left@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 1037,
+      "color_count": 150,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-left@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 2012,
+      "color_count": 268,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-left@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3797,
+      "color_count": 376,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-right@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 1029,
+      "color_count": 148,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-right@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 2019,
+      "color_count": 268,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-right@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3815,
+      "color_count": 377,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-up@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 1085,
+      "color_count": 158,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-up@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 2090,
+      "color_count": 285,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-arrow-up@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3930,
+      "color_count": 394,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-pressed@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 864,
+      "color_count": 111,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-pressed@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 1669,
+      "color_count": 196,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-pressed@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3372,
+      "color_count": 301,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-square@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 40,
+      "height": 40,
+      "bytes": 919,
+      "color_count": 129,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-square@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 80,
+      "height": 80,
+      "bytes": 1811,
+      "color_count": 239,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        80,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-square@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 160,
+      "height": 160,
+      "bytes": 3507,
+      "color_count": 348,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        160,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-wide@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 40,
+      "bytes": 947,
+      "color_count": 129,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        88,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-wide@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 80,
+      "bytes": 1914,
+      "color_count": 239,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        176,
+        80
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/key-wide@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 352,
+      "height": 160,
+      "bytes": 3892,
+      "color_count": 348,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        352,
+        160
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-left@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 34,
+      "height": 48,
+      "bytes": 931,
+      "color_count": 119,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 116,
+      "content_bounds": [
+        0,
+        0,
+        34,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-left@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 68,
+      "height": 96,
+      "bytes": 1829,
+      "color_count": 213,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 516,
+      "content_bounds": [
+        0,
+        0,
+        68,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-left@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 136,
+      "height": 192,
+      "bytes": 3694,
+      "color_count": 339,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2194,
+      "content_bounds": [
+        0,
+        0,
+        136,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-right@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 34,
+      "height": 48,
+      "bytes": 941,
+      "color_count": 131,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 116,
+      "content_bounds": [
+        0,
+        0,
+        34,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-right@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 68,
+      "height": 96,
+      "bytes": 1845,
+      "color_count": 226,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 516,
+      "content_bounds": [
+        0,
+        0,
+        68,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-right@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 136,
+      "height": 192,
+      "bytes": 3709,
+      "color_count": 352,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2194,
+      "content_bounds": [
+        0,
+        0,
+        136,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-wheel@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 34,
+      "height": 48,
+      "bytes": 1019,
+      "color_count": 123,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 116,
+      "content_bounds": [
+        0,
+        0,
+        34,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-wheel@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 68,
+      "height": 96,
+      "bytes": 1963,
+      "color_count": 215,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 516,
+      "content_bounds": [
+        0,
+        0,
+        68,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/mouse-wheel@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 136,
+      "height": 192,
+      "bytes": 4000,
+      "color_count": 346,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2194,
+      "content_bounds": [
+        0,
+        0,
+        136,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-a@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 1352,
+      "color_count": 152,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 484,
+      "content_bounds": [
+        1,
+        1,
+        43,
+        43
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-a@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 2727,
+      "color_count": 287,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2064,
+      "content_bounds": [
+        2,
+        2,
+        86,
+        86
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-a@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 5717,
+      "color_count": 436,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8513,
+      "content_bounds": [
+        4,
+        4,
+        172,
+        172
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-b@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 1442,
+      "color_count": 161,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 484,
+      "content_bounds": [
+        1,
+        1,
+        43,
+        43
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-b@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 3015,
+      "color_count": 334,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2064,
+      "content_bounds": [
+        2,
+        2,
+        86,
+        86
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-b@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 6444,
+      "color_count": 520,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8513,
+      "content_bounds": [
+        4,
+        4,
+        172,
+        172
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-shoulder@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 62,
+      "height": 34,
+      "bytes": 680,
+      "color_count": 90,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        62,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-shoulder@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 124,
+      "height": 68,
+      "bytes": 1302,
+      "color_count": 163,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        124,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-shoulder@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 248,
+      "height": 136,
+      "bytes": 2592,
+      "color_count": 262,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        248,
+        136
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-trigger@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 62,
+      "height": 34,
+      "bytes": 971,
+      "color_count": 144,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        62,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-trigger@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 124,
+      "height": 68,
+      "bytes": 1940,
+      "color_count": 279,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        124,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-trigger@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 248,
+      "height": 136,
+      "bytes": 3772,
+      "color_count": 431,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        248,
+        136
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-x@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 1234,
+      "color_count": 129,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 484,
+      "content_bounds": [
+        1,
+        1,
+        43,
+        43
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-x@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 2517,
+      "color_count": 254,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2064,
+      "content_bounds": [
+        2,
+        2,
+        86,
+        86
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-x@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 5560,
+      "color_count": 389,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8513,
+      "content_bounds": [
+        4,
+        4,
+        172,
+        172
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-y@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 1277,
+      "color_count": 144,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 484,
+      "content_bounds": [
+        1,
+        1,
+        43,
+        43
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-y@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 2550,
+      "color_count": 271,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2064,
+      "content_bounds": [
+        2,
+        2,
+        86,
+        86
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-input-prompts/png/pad-y@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 5411,
+      "color_count": 404,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 8513,
+      "content_bounds": [
+        4,
+        4,
+        172,
+        172
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-danger@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 480,
+      "height": 48,
+      "bytes": 274,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        480,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-danger@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 960,
+      "height": 96,
+      "bytes": 651,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-danger@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1920,
+      "height": 192,
+      "bytes": 1987,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1920,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-info@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 480,
+      "height": 48,
+      "bytes": 266,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        480,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-info@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 960,
+      "height": 96,
+      "bytes": 626,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-info@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1920,
+      "height": 192,
+      "bytes": 1896,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1920,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-warn@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 480,
+      "height": 48,
+      "bytes": 278,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        480,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-warn@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 960,
+      "height": 96,
+      "bytes": 637,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/banner-warn@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1920,
+      "height": 192,
+      "bytes": 1931,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1920,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/button-row@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 56,
+      "bytes": 1751,
+      "color_count": 199,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        56
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/button-row@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 112,
+      "bytes": 3681,
+      "color_count": 297,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        112
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/button-row@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1440,
+      "height": 224,
+      "bytes": 8049,
+      "color_count": 402,
+      "has_alpha": true,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1440,
+        224
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/close-button@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 36,
+      "height": 36,
+      "bytes": 750,
+      "color_count": 86,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        36,
+        36
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/close-button@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 1397,
+      "color_count": 157,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        72,
+        72
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/close-button@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 2688,
+      "color_count": 241,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        144,
+        144
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-error@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 42,
+      "bytes": 627,
+      "color_count": 60,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 77,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        42
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-error@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 84,
+      "bytes": 1219,
+      "color_count": 96,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 384,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-error@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1120,
+      "height": 168,
+      "bytes": 2598,
+      "color_count": 137,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1709,
+      "content_bounds": [
+        0,
+        0,
+        1120,
+        168
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-focused@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 42,
+      "bytes": 878,
+      "color_count": 82,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 76,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        42
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-focused@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 84,
+      "bytes": 1854,
+      "color_count": 139,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 368,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field-focused@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1120,
+      "height": 168,
+      "bytes": 4195,
+      "color_count": 234,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1584,
+      "content_bounds": [
+        0,
+        0,
+        1120,
+        168
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 42,
+      "bytes": 642,
+      "color_count": 52,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        42
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 84,
+      "bytes": 1345,
+      "color_count": 94,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        84
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/input-field@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1120,
+      "height": 168,
+      "bytes": 2905,
+      "color_count": 140,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        1120,
+        168
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-danger@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 200,
+      "bytes": 1808,
+      "color_count": 133,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 64,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        200
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-danger@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 400,
+      "bytes": 4314,
+      "color_count": 237,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 288,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        400
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-danger@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1440,
+      "height": 800,
+      "bytes": 11031,
+      "color_count": 356,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1271,
+      "content_bounds": [
+        0,
+        0,
+        1440,
+        800
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-info@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 200,
+      "bytes": 1928,
+      "color_count": 152,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 87,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        200
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-info@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 400,
+      "bytes": 4532,
+      "color_count": 277,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 402,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        400
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-info@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1440,
+      "height": 800,
+      "bytes": 11416,
+      "color_count": 407,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1776,
+      "content_bounds": [
+        0,
+        0,
+        1440,
+        800
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-scrim@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 480,
+      "height": 300,
+      "bytes": 1722,
+      "color_count": 4,
+      "has_alpha": true,
+      "alpha_min": 51,
+      "alpha_max": 115,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        480,
+        300
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-scrim@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 960,
+      "height": 600,
+      "bytes": 5696,
+      "color_count": 4,
+      "has_alpha": true,
+      "alpha_min": 51,
+      "alpha_max": 115,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        960,
+        600
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-scrim@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1920,
+      "height": 1200,
+      "bytes": 16381,
+      "color_count": 4,
+      "has_alpha": true,
+      "alpha_min": 51,
+      "alpha_max": 115,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1920,
+        1200
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-warn@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 360,
+      "height": 200,
+      "bytes": 1865,
+      "color_count": 141,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 69,
+      "content_bounds": [
+        0,
+        0,
+        360,
+        200
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-warn@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 720,
+      "height": 400,
+      "bytes": 4435,
+      "color_count": 258,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 322,
+      "content_bounds": [
+        0,
+        0,
+        720,
+        400
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/modal-warn@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1440,
+      "height": 800,
+      "bytes": 11233,
+      "color_count": 383,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1431,
+      "content_bounds": [
+        0,
+        0,
+        1440,
+        800
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-danger@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 64,
+      "bytes": 1034,
+      "color_count": 83,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 66,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-danger@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 128,
+      "bytes": 2210,
+      "color_count": 150,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 298,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-danger@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 256,
+      "bytes": 4874,
+      "color_count": 226,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1321,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-info@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 64,
+      "bytes": 1133,
+      "color_count": 98,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 88,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-info@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 128,
+      "bytes": 2403,
+      "color_count": 175,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 402,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-info@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 256,
+      "bytes": 5210,
+      "color_count": 253,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1776,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-warn@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 64,
+      "bytes": 1085,
+      "color_count": 91,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 74,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-warn@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 128,
+      "bytes": 2310,
+      "color_count": 164,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 342,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-modals/png/plate-warn@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 256,
+      "bytes": 5064,
+      "color_count": 244,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1517,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-default@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 140,
+      "height": 44,
+      "bytes": 748,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        140,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-default@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 88,
+      "bytes": 1593,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-default@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 176,
+      "bytes": 3567,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-disabled@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 140,
+      "height": 44,
+      "bytes": 757,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        140,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-disabled@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 88,
+      "bytes": 1616,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-disabled@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 176,
+      "bytes": 3617,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-hover@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 140,
+      "height": 44,
+      "bytes": 748,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        140,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-hover@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 88,
+      "bytes": 1593,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        280,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-hover@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 176,
+      "bytes": 3567,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        560,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-default@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 655,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        44,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-default@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 1309,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        88,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-default@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 2880,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        176,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-disabled@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 666,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        44,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-disabled@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 1327,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        88,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-disabled@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 2928,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        176,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-hover@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 655,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 347,
+      "content_bounds": [
+        0,
+        0,
+        44,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-hover@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 1309,
+      "color_count": 138,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1506,
+      "content_bounds": [
+        0,
+        0,
+        88,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-hover@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 2880,
+      "color_count": 200,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 6334,
+      "content_bounds": [
+        0,
+        0,
+        176,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-pressed@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 44,
+      "height": 44,
+      "bytes": 668,
+      "color_count": 70,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 400,
+      "content_bounds": [
+        0,
+        2,
+        44,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-pressed@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 88,
+      "height": 88,
+      "bytes": 1309,
+      "color_count": 134,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1728,
+      "content_bounds": [
+        0,
+        4,
+        88,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-icon-pressed@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 176,
+      "height": 176,
+      "bytes": 2838,
+      "color_count": 190,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 7169,
+      "content_bounds": [
+        0,
+        8,
+        176,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-pressed@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 140,
+      "height": 44,
+      "bytes": 754,
+      "color_count": 70,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 592,
+      "content_bounds": [
+        0,
+        2,
+        140,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-pressed@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 280,
+      "height": 88,
+      "bytes": 1579,
+      "color_count": 134,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2496,
+      "content_bounds": [
+        0,
+        4,
+        280,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-pressed@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 560,
+      "height": 176,
+      "bytes": 3488,
+      "color_count": 190,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 10241,
+      "content_bounds": [
+        0,
+        8,
+        560,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-default@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 81,
+      "height": 32,
+      "bytes": 568,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 168,
+      "content_bounds": [
+        0,
+        0,
+        81,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-default@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 162,
+      "height": 64,
+      "bytes": 1040,
+      "color_count": 101,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 772,
+      "content_bounds": [
+        0,
+        0,
+        162,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-default@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 324,
+      "height": 128,
+      "bytes": 2339,
+      "color_count": 170,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        324,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-disabled@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 81,
+      "height": 32,
+      "bytes": 570,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 168,
+      "content_bounds": [
+        0,
+        0,
+        81,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-disabled@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 162,
+      "height": 64,
+      "bytes": 1070,
+      "color_count": 101,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 772,
+      "content_bounds": [
+        0,
+        0,
+        162,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-disabled@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 324,
+      "height": 128,
+      "bytes": 2336,
+      "color_count": 170,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        324,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-hover@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 81,
+      "height": 32,
+      "bytes": 568,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 168,
+      "content_bounds": [
+        0,
+        0,
+        81,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-hover@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 162,
+      "height": 64,
+      "bytes": 1040,
+      "color_count": 101,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 772,
+      "content_bounds": [
+        0,
+        0,
+        162,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-hover@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 324,
+      "height": 128,
+      "bytes": 2339,
+      "color_count": 170,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        324,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-pressed@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 81,
+      "height": 32,
+      "bytes": 518,
+      "color_count": 54,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 306,
+      "content_bounds": [
+        0,
+        2,
+        81,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-pressed@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 162,
+      "height": 64,
+      "bytes": 1013,
+      "color_count": 95,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1328,
+      "content_bounds": [
+        0,
+        4,
+        162,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/button-small-pressed@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 324,
+      "height": 128,
+      "bytes": 2241,
+      "color_count": 161,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5489,
+      "content_bounds": [
+        0,
+        8,
+        324,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/chip@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 73,
+      "height": 27,
+      "bytes": 676,
+      "color_count": 88,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 92,
+      "content_bounds": [
+        0,
+        0,
+        73,
+        27
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/chip@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 146,
+      "height": 54,
+      "bytes": 1360,
+      "color_count": 180,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 442,
+      "content_bounds": [
+        0,
+        0,
+        146,
+        54
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/chip@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 292,
+      "height": 108,
+      "bytes": 3271,
+      "color_count": 354,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1929,
+      "content_bounds": [
+        0,
+        0,
+        292,
+        108
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/divider@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 208,
+      "height": 10,
+      "bytes": 253,
+      "color_count": 18,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1200,
+      "content_bounds": [
+        0,
+        0,
+        208,
+        10
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/divider@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 416,
+      "height": 20,
+      "bytes": 332,
+      "color_count": 18,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4824,
+      "content_bounds": [
+        0,
+        0,
+        416,
+        20
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/divider@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 832,
+      "height": 40,
+      "bytes": 556,
+      "color_count": 18,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 19344,
+      "content_bounds": [
+        0,
+        0,
+        832,
+        40
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-header@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 208,
+      "height": 44,
+      "bytes": 662,
+      "color_count": 74,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 119,
+      "content_bounds": [
+        0,
+        0,
+        208,
+        44
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-header@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 416,
+      "height": 88,
+      "bytes": 1296,
+      "color_count": 140,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 540,
+      "content_bounds": [
+        0,
+        0,
+        416,
+        88
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-header@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 832,
+      "height": 176,
+      "bytes": 2711,
+      "color_count": 208,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2347,
+      "content_bounds": [
+        0,
+        0,
+        832,
+        176
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-inset@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 104,
+      "height": 104,
+      "bytes": 1173,
+      "color_count": 91,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        104,
+        104
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-inset@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 208,
+      "height": 208,
+      "bytes": 2697,
+      "color_count": 157,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        208,
+        208
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-inset@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 416,
+      "height": 416,
+      "bytes": 5755,
+      "color_count": 221,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        416,
+        416
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-tooltip@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 166,
+      "height": 64,
+      "bytes": 1695,
+      "color_count": 220,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2372,
+      "content_bounds": [
+        0,
+        0,
+        166,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-tooltip@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 332,
+      "height": 128,
+      "bytes": 3312,
+      "color_count": 356,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 9675,
+      "content_bounds": [
+        0,
+        0,
+        332,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-tooltip@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 664,
+      "height": 256,
+      "bytes": 7829,
+      "color_count": 483,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 39067,
+      "content_bounds": [
+        0,
+        0,
+        664,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-window@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 104,
+      "height": 104,
+      "bytes": 1282,
+      "color_count": 131,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 276,
+      "content_bounds": [
+        0,
+        0,
+        104,
+        104
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-window@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 208,
+      "height": 208,
+      "bytes": 2777,
+      "color_count": 246,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1237,
+      "content_bounds": [
+        0,
+        0,
+        208,
+        208
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-panel-ui-kit/png/panel-window@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 416,
+      "height": 416,
+      "bytes": 5905,
+      "color_count": 367,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 5223,
+      "content_bounds": [
+        0,
+        0,
+        416,
+        416
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/level-badge@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 48,
+      "height": 48,
+      "bytes": 594,
+      "color_count": 76,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/level-badge@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 96,
+      "height": 96,
+      "bytes": 1184,
+      "color_count": 144,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/level-badge@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 192,
+      "height": 192,
+      "bytes": 2219,
+      "color_count": 213,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        192,
+        192
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-branch@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 196,
+      "color_count": 6,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3720,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-branch@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 260,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15250,
+      "content_bounds": [
+        0,
+        0,
+        128,
+        67
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-branch@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 576,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 61000,
+      "content_bounds": [
+        0,
+        0,
+        256,
+        134
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow-active@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 198,
+      "color_count": 7,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3712,
+      "content_bounds": [
+        29,
+        0,
+        64,
+        35
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow-active@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 267,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15104,
+      "content_bounds": [
+        59,
+        0,
+        128,
+        69
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow-active@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 615,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 60416,
+      "content_bounds": [
+        118,
+        0,
+        256,
+        138
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 195,
+      "color_count": 7,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3840,
+      "content_bounds": [
+        30,
+        0,
+        64,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 261,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15616,
+      "content_bounds": [
+        61,
+        0,
+        128,
+        67
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-elbow@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 584,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 62464,
+      "content_bounds": [
+        122,
+        0,
+        256,
+        134
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight-active@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 195,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3712,
+      "content_bounds": [
+        29,
+        0,
+        35,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight-active@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 333,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15104,
+      "content_bounds": [
+        59,
+        0,
+        69,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight-active@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 785,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 60416,
+      "content_bounds": [
+        118,
+        0,
+        138,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 192,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3840,
+      "content_bounds": [
+        30,
+        0,
+        34,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 329,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 15616,
+      "content_bounds": [
+        61,
+        0,
+        67,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/link-straight@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 744,
+      "color_count": 2,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 62464,
+      "content_bounds": [
+        122,
+        0,
+        134,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-locked@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 1418,
+      "color_count": 204,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2964,
+      "content_bounds": [
+        6,
+        1,
+        66,
+        71
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-locked@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 3488,
+      "color_count": 315,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12116,
+      "content_bounds": [
+        12,
+        3,
+        132,
+        141
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-locked@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 288,
+      "height": 288,
+      "bytes": 9328,
+      "color_count": 314,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 48944,
+      "content_bounds": [
+        25,
+        7,
+        263,
+        281
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-unlocked@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 1585,
+      "color_count": 245,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2964,
+      "content_bounds": [
+        6,
+        1,
+        66,
+        71
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-unlocked@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 3727,
+      "color_count": 360,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12116,
+      "content_bounds": [
+        12,
+        3,
+        132,
+        141
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/mastery-unlocked@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 288,
+      "height": 288,
+      "bytes": 10789,
+      "color_count": 391,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 48944,
+      "content_bounds": [
+        25,
+        7,
+        263,
+        281
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-cooldown@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1419,
+      "color_count": 137,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2594,
+      "content_bounds": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-cooldown@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 2961,
+      "color_count": 214,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 10756,
+      "content_bounds": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-cooldown@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 6394,
+      "color_count": 252,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 43784,
+      "content_bounds": [
+        4,
+        4,
+        252,
+        252
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-xp@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1449,
+      "color_count": 137,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2594,
+      "content_bounds": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-xp@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 2946,
+      "color_count": 214,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 10756,
+      "content_bounds": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-fill-xp@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 6457,
+      "color_count": 252,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 43784,
+      "content_bounds": [
+        4,
+        4,
+        252,
+        252
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-track@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1437,
+      "color_count": 137,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2594,
+      "content_bounds": [
+        1,
+        1,
+        63,
+        63
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-track@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 2977,
+      "color_count": 214,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 10756,
+      "content_bounds": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/ring-track@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 6441,
+      "color_count": 252,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 43784,
+      "content_bounds": [
+        4,
+        4,
+        252,
+        252
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-available@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 626,
+      "color_count": 77,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-available@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 1263,
+      "color_count": 145,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-available@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 2497,
+      "color_count": 216,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-locked@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 1980,
+      "color_count": 269,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 13,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-locked@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 4195,
+      "color_count": 426,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 122,
+      "content_bounds": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-locked@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 9166,
+      "color_count": 627,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 594,
+      "content_bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-maxed@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 665,
+      "color_count": 78,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-maxed@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 1329,
+      "color_count": 146,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-maxed@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 2649,
+      "color_count": 215,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-unlocked@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 64,
+      "height": 64,
+      "bytes": 656,
+      "color_count": 77,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 126,
+      "content_bounds": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-unlocked@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 128,
+      "height": 128,
+      "bytes": 1290,
+      "color_count": 145,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 576,
+      "content_bounds": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/skill-unlocked@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 256,
+      "height": 256,
+      "bytes": 2524,
+      "color_count": 217,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2514,
+      "content_bounds": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-empty@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 36,
+      "height": 36,
+      "bytes": 907,
+      "color_count": 128,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1011,
+      "content_bounds": [
+        2,
+        1,
+        34,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-empty@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 1764,
+      "color_count": 185,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4284,
+      "content_bounds": [
+        4,
+        2,
+        68,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-empty@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 3509,
+      "color_count": 227,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 17646,
+      "content_bounds": [
+        8,
+        5,
+        136,
+        127
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-full@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 36,
+      "height": 36,
+      "bytes": 1024,
+      "color_count": 161,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 826,
+      "content_bounds": [
+        2,
+        1,
+        34,
+        32
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-full@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 1998,
+      "color_count": 248,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3429,
+      "content_bounds": [
+        4,
+        2,
+        68,
+        64
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-full@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 3896,
+      "color_count": 335,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 14012,
+      "content_bounds": [
+        8,
+        5,
+        136,
+        127
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-half@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 36,
+      "height": 36,
+      "bytes": 1055,
+      "color_count": 169,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 413,
+      "content_bounds": [
+        2,
+        0,
+        36,
+        36
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-half@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 72,
+      "height": 72,
+      "bytes": 2035,
+      "color_count": 271,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1715,
+      "content_bounds": [
+        4,
+        0,
+        72,
+        72
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/star-half@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 144,
+      "height": 144,
+      "bytes": 4021,
+      "color_count": 404,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 7007,
+      "content_bounds": [
+        8,
+        0,
+        144,
+        144
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-fill@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 18,
+      "bytes": 184,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 2592,
+      "content_bounds": [
+        1,
+        1,
+        199,
+        17
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-fill@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 36,
+      "bytes": 323,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 10400,
+      "content_bounds": [
+        2,
+        2,
+        397,
+        34
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-fill@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 72,
+      "bytes": 759,
+      "color_count": 3,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 41664,
+      "content_bounds": [
+        4,
+        4,
+        793,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-frame@1x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 320,
+      "height": 18,
+      "bytes": 444,
+      "color_count": 32,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 48,
+      "content_bounds": [
+        0,
+        0,
+        320,
+        18
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-frame@2x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 640,
+      "height": 36,
+      "bytes": 965,
+      "color_count": 64,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 220,
+      "content_bounds": [
+        0,
+        0,
+        640,
+        36
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/colorosse-paper/paper-progression-kit/png/xp-bar-frame@4x.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1280,
+      "height": 72,
+      "bytes": 2216,
+      "color_count": 116,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 992,
+      "content_bounds": [
+        0,
+        0,
+        1280,
+        72
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_capsule_pastel-peach_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 10297,
+      "color_count": 251,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 151469,
+      "content_bounds": [
+        10,
+        130,
+        502,
+        382
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_green-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 14312,
+      "color_count": 1282,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_paper-cut_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 6088,
+      "color_count": 303,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 26056,
+      "content_bounds": [
+        14,
+        14,
+        500,
+        500
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_parchment_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 18315,
+      "color_count": 1570,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1816,
+      "content_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_red-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 13820,
+      "color_count": 1149,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_teal-gold.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 14372,
+      "color_count": 1317,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 3293,
+      "content_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/buttons/btn_square_wooden-plank_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 20841,
+      "color_count": 1999,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 1237,
+      "content_bounds": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/decorations/deco_bubble_cloud-bl_white-black_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 15156,
+      "color_count": 57,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 158080,
+      "content_bounds": [
+        49,
+        49,
+        463,
+        474
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/decorations/deco_ribbon_banner-flat_red-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 2691,
+      "color_count": 21,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 202520,
+      "content_bounds": [
+        12,
+        182,
+        500,
+        332
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/decorations/deco_ribbon_flag-tail_green-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 3550,
+      "color_count": 28,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 200200,
+      "content_bounds": [
+        10,
+        182,
+        502,
+        346
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/decorations/deco_ribbon_forked-end_bronze-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 3836,
+      "color_count": 32,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 206296,
+      "content_bounds": [
+        12,
+        184,
+        500,
+        336
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/decorations/deco_ribbon_forked-end_burgundy-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 4606,
+      "color_count": 59,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 204668,
+      "content_bounds": [
+        10,
+        182,
+        502,
+        334
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/gauges/gauge_bar-square_dark-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 4483,
+      "color_count": 306,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 210452,
+      "content_bounds": [
+        24,
+        200,
+        488,
+        312
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/gauges/gauge_bar_dark-gold_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 6597,
+      "color_count": 740,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 212690,
+      "content_bounds": [
+        24,
+        200,
+        488,
+        312
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/gauges/gauge_bar_dark-gold_02.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 8552,
+      "color_count": 898,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 208401,
+      "content_bounds": [
+        20,
+        196,
+        492,
+        316
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/gauges/gauge_bar_dark-gold_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 10358,
+      "color_count": 945,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 203997,
+      "content_bounds": [
+        16,
+        192,
+        496,
+        320
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_achievement_rank-gold-star_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 10255,
+      "color_count": 256,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 222176,
+      "content_bounds": [
+        50,
+        40,
+        462,
+        431
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_achievement_three-star-clear_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 9673,
+      "color_count": 29,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 210567,
+      "content_bounds": [
+        40,
+        52,
+        472,
+        464
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_item_bow-ornate-golden_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 6549,
+      "color_count": 244,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 230282,
+      "content_bounds": [
+        120,
+        55,
+        448,
+        457
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_item_shield_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 5265,
+      "color_count": 225,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 131616,
+      "content_bounds": [
+        64,
+        40,
+        448,
+        472
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_item_sword-iron_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 4219,
+      "color_count": 66,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 221436,
+      "content_bounds": [
+        136,
+        16,
+        376,
+        496
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/icons/ic_system_flag_01.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 4252,
+      "color_count": 90,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 203956,
+      "content_bounds": [
+        72,
+        40,
+        440,
+        472
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_header_jade-gold.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11069,
+      "color_count": 513,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12420,
+      "content_bounds": [
+        6,
+        6,
+        506,
+        506
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_header_parchment_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11634,
+      "color_count": 588,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4656,
+      "content_bounds": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_header_red-gold_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 12865,
+      "color_count": 713,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4656,
+      "content_bounds": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_rect_jade-gold.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11059,
+      "color_count": 517,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12420,
+      "content_bounds": [
+        6,
+        6,
+        506,
+        506
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_rect_parchment-aged_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11927,
+      "color_count": 604,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4656,
+      "content_bounds": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_rect_parchment_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11623,
+      "color_count": 570,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4656,
+      "content_bounds": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_rect_teal-gold.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11132,
+      "color_count": 530,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 12420,
+      "content_bounds": [
+        6,
+        6,
+        506,
+        506
+      ],
+      "problems": []
+    },
+    {
+      "path": "public/assets/ui/library/freegameui/panels/panel_rect_tinted-ivory_03.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 512,
+      "height": 512,
+      "bytes": 11711,
+      "color_count": 601,
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 4656,
+      "content_bounds": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "problems": []
+    }
+  ]
+}

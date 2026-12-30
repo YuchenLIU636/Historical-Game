@@ -1,0 +1,151 @@
+{
+  "frames": {
+    "horse": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 555,
+        "h": 604
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 555,
+        "h": 604
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 555,
+        "h": 604
+      }
+    },
+    "guard1": {
+      "frame": {
+        "x": 557,
+        "y": 0,
+        "w": 343,
+        "h": 392
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 343,
+        "h": 392
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 343,
+        "h": 392
+      }
+    },
+    "guard2": {
+      "frame": {
+        "x": 0,
+        "y": 630,
+        "w": 355,
+        "h": 397
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 355,
+        "h": 397
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 355,
+        "h": 397
+      }
+    },
+    "profile": {
+      "frame": {
+        "x": 560,
+        "y": 634,
+        "w": 94,
+        "h": 145
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 94,
+        "h": 145
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 145
+      }
+    },
+    "jacket": {
+      "frame": {
+        "x": 657,
+        "y": 634,
+        "w": 76,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 76,
+        "h": 71
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 76,
+        "h": 71
+      }
+    },
+    "saddle": {
+      "frame": {
+        "x": 735,
+        "y": 634,
+        "w": 122,
+        "h": 159
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 122,
+        "h": 159
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 122,
+        "h": 159
+      }
+    },
+    "front": {
+      "frame": {
+        "x": 861,
+        "y": 634,
+        "w": 97,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 97,
+        "h": 139
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 139
+      }
+    }
+  },
+  "meta": {
+    "image": "ending-riders.png",
+    "size": {
+      "w": 1200,
+      "h": 1040
+    }
+  }
+}

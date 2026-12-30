@@ -1,0 +1,206 @@
+[
+  {
+    "id": "recruitment",
+    "title": "長安招兵",
+    "group": "序章與出征",
+    "source": "src/scenes/RecruitmentScene.js",
+    "original": "scenes/recruitment/original.png",
+    "clean": "scenes/recruitment/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "招兵與參軍問題",
+        "x": 360,
+        "y": 254,
+        "w": 510,
+        "h": 196,
+        "radius": 10,
+        "interactive": false
+      },
+      {
+        "label": "是",
+        "x": 502,
+        "y": 496,
+        "w": 104,
+        "h": 60,
+        "radius": 7,
+        "interactive": true,
+        "next": "history"
+      },
+      {
+        "label": "否",
+        "x": 624,
+        "y": 496,
+        "w": 104,
+        "h": 60,
+        "radius": 7,
+        "interactive": true
+      }
+    ],
+    "texts": [
+      {
+        "x": 411,
+        "y": 293.3569984436035,
+        "w": 408,
+        "h": 33.28600311279297,
+        "text": "大業十一年，朝廷大量募兵",
+        "src": "scenes/recruitment/text-0.png"
+      },
+      {
+        "x": 496,
+        "y": 378.3569984436035,
+        "w": 238,
+        "h": 33.28600311279297,
+        "text": "是否選擇參軍？",
+        "src": "scenes/recruitment/text-1.png"
+      },
+      {
+        "x": 540.5,
+        "y": 512.7834997177124,
+        "w": 27,
+        "h": 26.433000564575195,
+        "text": "是",
+        "src": "scenes/recruitment/text-2.png"
+      },
+      {
+        "x": 662.5,
+        "y": 512.7834997177124,
+        "w": 27,
+        "h": 26.433000564575195,
+        "text": "否",
+        "src": "scenes/recruitment/text-3.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "history",
+    "title": "歷史背景介紹",
+    "group": "序章與出征",
+    "source": "src/scenes/OpeningWar.js",
+    "original": "scenes/history/original.png",
+    "clean": "scenes/history/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "歷史旁白",
+        "x": 130,
+        "y": 220,
+        "w": 1020,
+        "h": 264,
+        "radius": 8,
+        "interactive": false
+      },
+      {
+        "label": "點擊進入關卡",
+        "x": 475,
+        "y": 596,
+        "w": 330,
+        "h": 72,
+        "radius": 8,
+        "interactive": true,
+        "next": "chapter-title"
+      }
+    ],
+    "texts": [
+      {
+        "x": 181,
+        "y": 304.3569984436035,
+        "w": 918,
+        "h": 33.28600311279297,
+        "text": "大業十一年，隋煬帝楊廣在巡幸北塞時，突厥始畢可汗率十萬",
+        "src": "scenes/history/text-0.png"
+      },
+      {
+        "x": 283,
+        "y": 366.3569984436035,
+        "w": 714,
+        "h": 33.28600311279297,
+        "text": "大軍密謀襲擊聖駕。此時十萬大軍圍城於雁門。",
+        "src": "scenes/history/text-1.png"
+      },
+      {
+        "x": 560,
+        "y": 619.7624998092651,
+        "w": 160,
+        "h": 24.475000381469727,
+        "text": "點擊進入關卡",
+        "src": "scenes/history/text-2.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "wall-narration",
+    "title": "雁門城牆 · 旁白",
+    "group": "序章與出征",
+    "source": "src/scenes/YanmenWall.js",
+    "original": "scenes/wall-narration/original.png",
+    "clean": "scenes/wall-narration/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "城牆旁白",
+        "x": 231,
+        "y": 652,
+        "w": 818,
+        "h": 52,
+        "radius": 7,
+        "interactive": false
+      }
+    ],
+    "texts": [
+      {
+        "x": 263,
+        "y": 662.2729988098145,
+        "w": 754,
+        "h": 31.454002380371094,
+        "text": "此時隋煬帝車駕正在雁門，官軍不敵，隋煬帝被圍困在雁門城中。",
+        "src": "scenes/wall-narration/text-0.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "wall-rescue",
+    "title": "皇帝求援 · 出征",
+    "group": "序章與出征",
+    "source": "src/scenes/wallRescuePrompt.js",
+    "original": "scenes/wall-rescue/original.png",
+    "clean": "scenes/wall-rescue/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "隨軍出征",
+        "x": 365,
+        "y": 345,
+        "w": 550,
+        "h": 100,
+        "radius": 8,
+        "interactive": true,
+        "next": "camp-target"
+      }
+    ],
+    "texts": [
+      {
+        "x": 397,
+        "y": 377.3149995803833,
+        "w": 330,
+        "h": 35.3700008392334,
+        "text": "收到皇帝求援，隨軍出征",
+        "src": "scenes/wall-rescue/text-0.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 737.1967213114754,
+        "y": 254.08196721311478,
+        "w": 196.72131147540995,
+        "h": 196.72131147540986,
+        "src": "art/Sui.png",
+        "alt": "隋煬帝人像"
+      }
+    ]
+  }
+]

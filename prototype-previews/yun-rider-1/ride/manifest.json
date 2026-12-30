@@ -1,0 +1,157 @@
+{
+  "name": "YunSoldierHorse1 right mounted run",
+  "source": "assets/YunSoldier/YunSoldierHorse1.png",
+  "sourceSha256": "32b5a3af214768d726b413182b8dbae810fd7217f28407643fe6c8564a5d43ac",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "canvas": [
+    512,
+    512
+  ],
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 14,
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "groundBaseline": 444,
+  "headTop": 72,
+  "origin": [
+    0.5,
+    0.8671875
+  ],
+  "frameBounds": [
+    [
+      53,
+      78,
+      440,
+      424
+    ],
+    [
+      53,
+      79,
+      440,
+      433
+    ],
+    [
+      56,
+      79,
+      441,
+      424
+    ],
+    [
+      41,
+      79,
+      442,
+      440
+    ],
+    [
+      42,
+      79,
+      444,
+      440
+    ],
+    [
+      49,
+      79,
+      442,
+      418
+    ],
+    [
+      34,
+      79,
+      449,
+      442
+    ],
+    [
+      37,
+      72,
+      445,
+      432
+    ],
+    [
+      49,
+      79,
+      442,
+      440
+    ],
+    [
+      38,
+      75,
+      440,
+      437
+    ],
+    [
+      47,
+      69,
+      442,
+      440
+    ],
+    [
+      42,
+      79,
+      441,
+      434
+    ],
+    [
+      43,
+      72,
+      440,
+      423
+    ],
+    [
+      53,
+      78,
+      440,
+      424
+    ]
+  ],
+  "generation": "built-in image_gen: four identity-preserving keys, loop baseline, two four-cell in-between batches",
+  "sources": {
+    "base": "/Users/liuyuchen/.codex/generated_images/01a1ed5c-6797-7591-a581-89f79e62bb84/exec-999cdade-ddb5-4826-854e-b3db9e62dbe9.png",
+    "keys": "/Users/liuyuchen/.codex/generated_images/01a1ed5c-6797-7591-a581-89f79e62bb84/exec-b324363b-7e4a-4ecd-9726-e6beb60bf429.png",
+    "a": "/Users/liuyuchen/.codex/generated_images/01a1ed5c-6797-7591-a581-89f79e62bb84/exec-7673abcd-d767-44bb-ac7b-5946fc026194.png",
+    "b": "/Users/liuyuchen/.codex/generated_images/01a1ed5c-6797-7591-a581-89f79e62bb84/exec-82e2aaf5-f117-4c88-bd04-aea9c4d7461e.png"
+  },
+  "sharedTransform": {
+    "cellSize": [
+      627,
+      627
+    ],
+    "resizeTo": [
+      476,
+      476
+    ],
+    "offset": [
+      18,
+      18
+    ]
+  },
+  "keyFrames": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "loopClosure": "frame00 and frame13 identical generated gallop baseline; original standing pose not inserted",
+  "runtimeAtlas": "assets/war/animations/yun-rider-1.png",
+  "notes": [
+    "Complete source rider+horse are AI redrawn without body-part animation or per-frame scaling.",
+    "Runtime baseline is fixed; airborne hooves are allowed above it.",
+    "Small painted-detail differences and saddle absorption remain across generated frames."
+  ]
+}

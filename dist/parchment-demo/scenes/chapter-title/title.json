@@ -1,0 +1,33 @@
+{
+  "scene": "Level1",
+  "panel": {
+    "x": 290,
+    "y": 270,
+    "width": 700,
+    "height": 180,
+    "radius": 8
+  },
+  "texts": [
+    {
+      "text": "第一關：雁門之圍",
+      "x": 437.5,
+      "y": 336.5039978027344,
+      "width": 405,
+      "height": 46.99200439453125,
+      "originalBounds": {
+        "x": 435.5,
+        "y": 334.5039978027344,
+        "width": 409,
+        "height": 50.99200439453125
+      },
+      "canvasWidth": 405,
+      "canvasHeight": 46,
+      "fontFamily": "\"Noto Serif CJK TC\", \"Songti TC\", \"STSong\", \"PMingLiU\", \"SimSun\", serif",
+      "fontSize": "48px",
+      "originX": 0.5,
+      "originY": 0.5,
+      "color": "#423a2d",
+      "file": "text-0.png"
+    }
+  ]
+}

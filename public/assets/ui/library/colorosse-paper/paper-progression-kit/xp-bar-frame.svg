@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="18" viewBox="0 0 320 18">
+  <title>Experience bar frame with tier ticks</title>
+  <path d="M 9 0 H 311 A 9 9 0 0 1 320 9 V 9 A 9 9 0 0 1 311 18 H 9 A 9 9 0 0 1 0 9 V 9 A 9 9 0 0 1 9 0 Z" fill="#cfc7b4"/><rect x="64" y="1" width="1" height="16" fill="#ddd6c5"/><rect x="128" y="1" width="1" height="16" fill="#ddd6c5"/><rect x="192" y="1" width="1" height="16" fill="#ddd6c5"/><rect x="256" y="1" width="1" height="16" fill="#ddd6c5"/>
+</svg>

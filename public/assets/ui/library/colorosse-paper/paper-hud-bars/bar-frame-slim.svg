@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="12" viewBox="0 0 160 12">
+  <title>Slim HUD bar frame, 12px</title>
+  <path d="M 6 0 H 154 A 6 6 0 0 1 160 6 V 6 A 6 6 0 0 1 154 12 H 6 A 6 6 0 0 1 0 6 V 6 A 6 6 0 0 1 6 0 Z" fill="#cfc7b4"/>
+</svg>

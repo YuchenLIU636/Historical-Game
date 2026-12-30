@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="8" viewBox="0 0 152 8">
+  <title>Slim HUD bar fill, health</title>
+  <path d="M 4 0 H 148 A 4 4 0 0 1 152 4 V 4 A 4 4 0 0 1 148 8 H 4 A 4 4 0 0 1 0 4 V 4 A 4 4 0 0 1 4 0 Z" fill="#6d211e"/><path d="M 2 0 H 150 A 2 2 0 0 1 152 2 V 2 A 2 2 0 0 1 150 4 H 2 A 2 2 0 0 1 0 2 V 2 A 2 2 0 0 1 2 0 Z" fill="#b03530"/><rect x="0" y="0" width="152" height="1" fill="#cb7a76"/><rect x="0" y="7" width="152" height="1" fill="#4a1614"/>
+</svg>

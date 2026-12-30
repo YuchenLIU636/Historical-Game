@@ -1,0 +1,208 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行・第四版",
+  "status": "appearance-and-posture-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Built-in image_gen restored horseRight identity and made rider more upright, with corresponding revision-3 frames as leg-pose references. Final baseline uses first cell of exec-f7246f2e-9d19-4f5c-8dd2-faa8b9dc3e25.png to match atlas size and identity; initial appearance draft exec-8847b34e-8f7c-4ed3-9c3a-c218c5c4150c.png retained at generated-image source.",
+  "postProcessing": "Chroma removal, equal-cell splitting, shared scale 0.87 and translation (55,55) for every final frame including baseline; transparent PNG/sheet packing and white GIF. No procedural pose creation or per-frame fitting.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      119,
+      182,
+      501,
+      515
+    ],
+    [
+      119,
+      182,
+      502,
+      509
+    ],
+    [
+      119,
+      182,
+      502,
+      500
+    ],
+    [
+      118,
+      182,
+      502,
+      499
+    ],
+    [
+      116,
+      182,
+      502,
+      506
+    ],
+    [
+      118,
+      182,
+      503,
+      519
+    ],
+    [
+      118,
+      182,
+      502,
+      513
+    ],
+    [
+      120,
+      182,
+      501,
+      513
+    ],
+    [
+      116,
+      183,
+      522,
+      527
+    ],
+    [
+      118,
+      182,
+      501,
+      514
+    ],
+    [
+      117,
+      182,
+      501,
+      519
+    ],
+    [
+      121,
+      183,
+      502,
+      525
+    ],
+    [
+      119,
+      182,
+      501,
+      519
+    ],
+    [
+      119,
+      182,
+      501,
+      515
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "motionReference": {
+    "url": "https://www.youtube.com/watch?v=EyMMILJSEK0",
+    "segmentSeconds": [
+      55.0,
+      55.44
+    ],
+    "sourceCycleEstimateSeconds": [
+      0.44,
+      0.48
+    ],
+    "samplingIntervalSeconds": 0.04,
+    "note": "Browser-seek timestamps have small offsets; blurred far-hoof contact is not measured precisely. Reference frames mirrored only to study right-facing motion."
+  },
+  "rawSources": [
+    "exec-eaef1c1a-bc67-425a-9f4c-35aab85bf798.png",
+    "exec-a2c121f2-1922-4ee7-a50e-bd304e332bb7.png",
+    "exec-59d39d79-42c6-4ff1-a8a5-e21aa68b4326.png",
+    "exec-f7246f2e-9d19-4f5c-8dd2-faa8b9dc3e25.png"
+  ],
+  "reviewScope": "Review restoration against horseRight and upright rider. No game integration performed.",
+  "preservedTimingFrom": "revision-3/ride/manifest.json",
+  "motionApproval": "User approved revision-3 horse action. Same index order and exact duration array preserved; frame references used to retain phases.",
+  "appearanceSource": "assets/war/horseRight.png",
+  "riderPosture": "Chest raised, near-upright riding posture with slight forward inclination; hands remain on reins."
+}

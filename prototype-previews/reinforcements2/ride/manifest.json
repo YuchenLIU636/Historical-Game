@@ -1,0 +1,159 @@
+{
+  "name": "reinforcements2-run",
+  "label": "援軍・迎面斜向奔跑",
+  "source": "assets/war/reinforcements2.jpeg",
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 14,
+  "loop": true,
+  "frameDurationsMs": [
+    20,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    30
+  ],
+  "cycleDurationMs": 650,
+  "spritesheet": "spritesheet.png",
+  "spriteSheet": "spritesheet.png",
+  "preview": "preview.gif",
+  "contactSheet": "contact-sheet.png",
+  "frameOrder": [
+    "fullframe/reinforcements2-run_00.png",
+    "fullframe/reinforcements2-run_01.png",
+    "fullframe/reinforcements2-run_02.png",
+    "fullframe/reinforcements2-run_03.png",
+    "fullframe/reinforcements2-run_04.png",
+    "fullframe/reinforcements2-run_05.png",
+    "fullframe/reinforcements2-run_06.png",
+    "fullframe/reinforcements2-run_07.png",
+    "fullframe/reinforcements2-run_08.png",
+    "fullframe/reinforcements2-run_09.png",
+    "fullframe/reinforcements2-run_10.png",
+    "fullframe/reinforcements2-run_11.png",
+    "fullframe/reinforcements2-run_12.png",
+    "fullframe/reinforcements2-run_13.png"
+  ],
+  "frameBounds": [
+    [
+      113,
+      107,
+      471,
+      535
+    ],
+    [
+      106,
+      106,
+      474,
+      518
+    ],
+    [
+      112,
+      107,
+      475,
+      489
+    ],
+    [
+      114,
+      106,
+      482,
+      514
+    ],
+    [
+      101,
+      107,
+      488,
+      501
+    ],
+    [
+      98,
+      107,
+      500,
+      517
+    ],
+    [
+      93,
+      107,
+      524,
+      502
+    ],
+    [
+      66,
+      105,
+      479,
+      509
+    ],
+    [
+      70,
+      106,
+      486,
+      508
+    ],
+    [
+      67,
+      105,
+      475,
+      509
+    ],
+    [
+      65,
+      106,
+      486,
+      517
+    ],
+    [
+      66,
+      106,
+      474,
+      528
+    ],
+    [
+      72,
+      106,
+      480,
+      531
+    ],
+    [
+      113,
+      107,
+      471,
+      535
+    ]
+  ],
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "orientation": "四分之三迎面，馬首在畫面右側，馬尾、弓與箭囊在左側。",
+  "loopPose": "第 00 與 13 幀是同一個疾馳承重姿勢。站姿原畫用於定妝。",
+  "registration": "共同等比縮放並對齊頭盔水平位置，保留蹄部承重與收攏時的高度差。"
+}

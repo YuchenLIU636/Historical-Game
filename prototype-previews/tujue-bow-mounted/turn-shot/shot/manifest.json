@@ -1,0 +1,210 @@
+{
+  "id": "tujue-mounted-turn-shot",
+  "label": "突厥弓騎・回身放箭",
+  "status": "independent-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TujueBow.png",
+    "assets/war/TujueBackArrow.png",
+    "assets/war/Arrow.png"
+  ],
+  "baseline": "../../revision-2/ride/fullframe/tujue-bow-mounted-run-right_00.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "columns": 4,
+  "rows": 4,
+  "canvas": [
+    640,
+    640
+  ],
+  "spritesheet": "spritesheet.png",
+  "frames": [
+    "fullframe/tujue-mounted-turn-shot_00.png",
+    "fullframe/tujue-mounted-turn-shot_01.png",
+    "fullframe/tujue-mounted-turn-shot_02.png",
+    "fullframe/tujue-mounted-turn-shot_03.png",
+    "fullframe/tujue-mounted-turn-shot_04.png",
+    "fullframe/tujue-mounted-turn-shot_05.png",
+    "fullframe/tujue-mounted-turn-shot_06.png",
+    "fullframe/tujue-mounted-turn-shot_07.png",
+    "fullframe/tujue-mounted-turn-shot_08.png",
+    "fullframe/tujue-mounted-turn-shot_09.png",
+    "fullframe/tujue-mounted-turn-shot_10.png",
+    "fullframe/tujue-mounted-turn-shot_11.png",
+    "fullframe/tujue-mounted-turn-shot_12.png",
+    "fullframe/tujue-mounted-turn-shot_13.png"
+  ],
+  "frameDurationsMs": [
+    80,
+    80,
+    100,
+    80,
+    90,
+    100,
+    90,
+    100,
+    130,
+    40,
+    60,
+    80,
+    100,
+    80
+  ],
+  "cycleDurationMs": 1210,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "frameBounds": [
+    [
+      140,
+      105,
+      494,
+      495
+    ],
+    [
+      142,
+      108,
+      494,
+      452
+    ],
+    [
+      134,
+      106,
+      494,
+      485
+    ],
+    [
+      125,
+      109,
+      503,
+      483
+    ],
+    [
+      113,
+      108,
+      510,
+      479
+    ],
+    [
+      126,
+      112,
+      497,
+      490
+    ],
+    [
+      143,
+      106,
+      495,
+      458
+    ],
+    [
+      117,
+      119,
+      496,
+      484
+    ],
+    [
+      127,
+      93,
+      507,
+      494
+    ],
+    [
+      119,
+      121,
+      510,
+      485
+    ],
+    [
+      62,
+      108,
+      499,
+      481
+    ],
+    [
+      4,
+      105,
+      502,
+      482
+    ],
+    [
+      130,
+      106,
+      499,
+      497
+    ],
+    [
+      140,
+      105,
+      494,
+      495
+    ]
+  ],
+  "groundBaseline": 490,
+  "origin": [
+    0.5,
+    0.765625
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "horse right throughout; rider turns to screen-left and returns",
+  "activeLimb": "string arm moving toward screen-right through the turn",
+  "activeShoulder": "shoulder of the string arm",
+  "anchorLimb": "opposite arm holding bow toward screen-left at full draw",
+  "activeWeapon": "bow",
+  "weaponHand": "forward-reaching screen-left hand in reverse-facing shooting pose",
+  "detachedProp": "arrow",
+  "previewBackground": "#FFFFFF",
+  "motionBeats": [
+    "騎行",
+    "回望",
+    "轉身",
+    "舉弓",
+    "搭箭",
+    "起拉",
+    "半開",
+    "續拉",
+    "滿弓",
+    "放箭",
+    "箭離弓",
+    "箭飛遠",
+    "回身",
+    "騎行"
+  ],
+  "projectile": {
+    "source": "assets/war/Arrow.png",
+    "heldFrames": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "flyingFrames": [
+      9,
+      10,
+      11
+    ],
+    "facing": "left",
+    "visibleLengthPx": 162
+  },
+  "generation": "Rider and gallop key poses and in-betweens redrawn by built-in image_gen using the existing mounted animation, TujueBow and TujueBackArrow. The existing Arrow artwork was isolated from its background and composited consistently as the held and flying prop.",
+  "groundRule": "Fixed ground line throughout. The galloping hooves rise above it during airborne poses."
+}

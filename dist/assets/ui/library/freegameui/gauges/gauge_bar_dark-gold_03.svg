@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A048"/>
+      <stop offset="50%" stop-color="#907020"/>
+      <stop offset="100%" stop-color="#504000"/>
+    </linearGradient>
+  </defs>
+  <!-- Border -->
+  <rect x="8" y="96" width="240" height="64" rx="32" fill="url(#bd)"/>
+  <!-- Highlight -->
+  <rect x="11" y="99" width="234" height="58" rx="29" fill="#B09038"/>
+  <!-- Inner line -->
+  <rect x="13" y="101" width="230" height="54" rx="27" fill="#3A2200"/>
+  <!-- Track -->
+  <rect x="16" y="104" width="224" height="48" rx="24" fill="#2A2A30"/>
+</svg>

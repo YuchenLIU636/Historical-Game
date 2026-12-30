@@ -1,0 +1,36 @@
+{
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "frameCount": 14,
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "headTop": 149,
+  "source": "assets/war/animations/lee-mounted-ride-v5-horseright.png",
+  "waistAnchor": [
+    308,
+    319
+  ],
+  "backAnchor": [
+    273,
+    311
+  ]
+}

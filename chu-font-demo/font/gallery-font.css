@@ -1,0 +1,23 @@
+.chu-ink {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  position: relative;
+  vertical-align: -.15em;
+  font-synthesis: none;
+}
+.chu-ink::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--chu-mask) center / 100% 100% no-repeat;
+  mask: var(--chu-mask) center / 100% 100% no-repeat;
+}
+.chu-ink > span {
+  color: transparent;
+  position: absolute;
+  inset: 0;
+  line-height: 1;
+  font-weight: 400;
+}

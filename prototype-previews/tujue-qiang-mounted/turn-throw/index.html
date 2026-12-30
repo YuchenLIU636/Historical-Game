@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>突厥槍騎・回身擲槍</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f1eee5; color: #302c25; font: 16px/1.5 "Songti TC", "Noto Serif CJK TC", serif; }
+    main { width: min(94%, 880px); margin: clamp(18px, 5vh, 54px) auto; }
+    header, .transport, .timeline { display: flex; align-items: center; gap: 12px; }
+    header { justify-content: space-between; padding-bottom: 15px; border-bottom: 1px solid #a69a80; }
+    h1 { margin: 0; font-size: clamp(23px, 4vw, 36px); font-weight: 600; letter-spacing: .035em; }
+    header a { flex: none; color: #6b4d31; font-size: 14px; text-underline-offset: 4px; }
+    .stage { display: grid; place-items: center; background: #fbfaf5; border: 1px solid #cfc8b6; border-top: 0; }
+    canvas { display: block; max-width: 100%; max-height: 62vh; width: auto; height: auto; }
+    fieldset { border: 0; margin: 0; padding: 14px 0; min-width: 0; }
+    .transport { flex-wrap: wrap; gap: 8px; }
+    button { border: 1px solid #b0a58e; border-radius: 4px; padding: 7px 13px; color: inherit; background: #fbfaf5; font: inherit; cursor: pointer; }
+    button:hover:enabled { background: #e6dfcd; }
+    #toggle { background: #4c3f30; color: #fffae9; border-color: #4c3f30; min-width: 72px; }
+    #toggle:hover:enabled { background: #65513b; }
+    button:disabled, input:disabled { opacity: .55; cursor: default; }
+    :focus-visible { outline: 2px solid #97643e; outline-offset: 3px; }
+    .timeline { margin-top: 13px; }
+    input[type=range] { min-width: 0; flex: 1; accent-color: #75543b; }
+    #frame { min-width: 95px; text-align: right; font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    #error { color: #8b392b; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>突厥槍騎・回身擲槍</h1>
+      <a href="./throw/preview.gif">觀看 GIF</a>
+    </header>
+    <div class="stage">
+      <canvas id="motion" width="800" height="540" aria-label="突厥槍騎回身擲槍動作預覽"></canvas>
+    </div>
+    <fieldset id="controls" aria-label="動畫播放控制" disabled>
+      <div class="transport">
+        <button id="toggle" type="button">播放</button>
+        <button id="replay" type="button">重播</button>
+        <button id="prev" type="button">上一幀</button>
+        <button id="next" type="button">下一幀</button>
+      </div>
+      <div class="timeline">
+        <input id="scrub" type="range" min="1" max="14" step="1" value="1" aria-label="選擇影格">
+        <span id="frame" aria-live="off">載入中…</span>
+      </div>
+    </fieldset>
+    <p id="error" role="alert" hidden>動畫素材載入失敗，請重新整理頁面。</p>
+  </main>
+  <script type="module">
+    const canvas = document.querySelector('#motion');
+    const toggle = document.querySelector('#toggle');
+    const scrub = document.querySelector('#scrub');
+    const previous = document.querySelector('#prev');
+    const next = document.querySelector('#next');
+    const frameLabel = document.querySelector('#frame');
+    const sheet = new Image();
+    sheet.src = './throw/spritesheet.png';
+
+    async function loadManifest() {
+      const response = await fetch('./throw/manifest.json');
+      if (!response.ok) throw new Error('影格資料載入失敗');
+      return response.json();
+    }
+
+    try {
+      const [manifest] = await Promise.all([loadManifest(), sheet.decode()]);
+      const { frameWidth, frameHeight, columns, frameCount, frameDurationsMs } = manifest;
+      if (frameDurationsMs.length !== frameCount || !frameDurationsMs.every(ms => Number.isFinite(ms) && ms > 0)) {
+        throw new Error('影格時間資料有誤');
+      }
+      canvas.width = frameWidth;
+      canvas.height = frameHeight;
+      scrub.max = frameCount;
+      const ctx = canvas.getContext('2d');
+      const starts = [0];
+      for (const duration of frameDurationsMs) starts.push(starts.at(-1) + duration);
+      const total = starts.at(-1);
+      let elapsed = 0;
+      let currentFrame = -1;
+      let playing = false;
+      let lastTick = 0;
+      let request = 0;
+
+      function paint(index) {
+        if (index === currentFrame) return;
+        currentFrame = index;
+        ctx.clearRect(0, 0, frameWidth, frameHeight);
+        ctx.drawImage(sheet, (index % columns) * frameWidth, Math.floor(index / columns) * frameHeight,
+          frameWidth, frameHeight, 0, 0, frameWidth, frameHeight);
+        previous.disabled = index === 0;
+        next.disabled = index === frameCount - 1;
+        scrub.value = index + 1;
+        frameLabel.textContent = `第 ${index + 1} / ${frameCount} 幀`;
+      }
+
+      function tick(now) {
+        elapsed += Math.max(0, now - lastTick);
+        if (elapsed >= total) {
+          paint(frameCount - 1);
+          playing = false;
+          syncPlayback();
+          return;
+        }
+        lastTick = now;
+        paint(starts.findIndex(end => end > elapsed) - 1);
+        request = requestAnimationFrame(tick);
+      }
+
+      function syncPlayback() {
+        cancelAnimationFrame(request);
+        toggle.textContent = playing ? '暫停' : '播放';
+        toggle.disabled = !playing && currentFrame === frameCount - 1;
+        if (playing && !document.hidden) {
+          lastTick = performance.now();
+          request = requestAnimationFrame(tick);
+        }
+      }
+
+      function goTo(index, play = false) {
+        elapsed = starts[index];
+        paint(index);
+        playing = play;
+        syncPlayback();
+      }
+
+      toggle.addEventListener('click', () => { playing = !playing; syncPlayback(); });
+      document.querySelector('#replay').addEventListener('click', () => goTo(0, true));
+      previous.addEventListener('click', () => goTo(Math.max(0, currentFrame - 1)));
+      next.addEventListener('click', () => goTo(Math.min(frameCount - 1, currentFrame + 1)));
+      scrub.addEventListener('input', () => goTo(Number(scrub.value) - 1));
+      document.addEventListener('visibilitychange', syncPlayback);
+      document.querySelector('#controls').disabled = false;
+      goTo(0, !matchMedia('(prefers-reduced-motion: reduce)').matches);
+    } catch (error) {
+      document.querySelector('#error').hidden = false;
+      frameLabel.textContent = '無法播放';
+      console.error(error);
+    }
+  </script>
+</body>
+</html>

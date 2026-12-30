@@ -1,0 +1,191 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行・第二版",
+  "status": "preview-awaiting-user-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    20
+  ],
+  "cycleDurationMs": 1000,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Four anchors and eight in-betweens generated with built-in image_gen; frames00/04/12 redrawn to repair cycle closure and early foreleg extension.",
+  "postProcessing": "Chroma removal, equal-cell splitting, shared scale0.75/translation(84,137), transparent packing, white GIF. No procedural pose generation or per-frame fitting.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      118,
+      191,
+      520,
+      520
+    ],
+    [
+      117,
+      192,
+      520,
+      502
+    ],
+    [
+      117,
+      191,
+      520,
+      513
+    ],
+    [
+      110,
+      197,
+      507,
+      525
+    ],
+    [
+      119,
+      191,
+      528,
+      509
+    ],
+    [
+      110,
+      196,
+      508,
+      522
+    ],
+    [
+      106,
+      194,
+      514,
+      510
+    ],
+    [
+      117,
+      193,
+      518,
+      510
+    ],
+    [
+      119,
+      190,
+      530,
+      511
+    ],
+    [
+      110,
+      199,
+      506,
+      517
+    ],
+    [
+      119,
+      193,
+      524,
+      510
+    ],
+    [
+      107,
+      192,
+      512,
+      511
+    ],
+    [
+      109,
+      194,
+      512,
+      511
+    ],
+    [
+      118,
+      191,
+      520,
+      520
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "rawSources": {
+    "keyframes": "exec-45f63681-8fd5-4a1c-8f2d-5b8bed914835.png",
+    "inbetweensA": "exec-f772e337-f003-4332-8888-a121e13a15d9.png",
+    "inbetweensB": "exec-0515b3fd-9bfe-452a-872d-369836b7b3ba.png",
+    "repair00_04_12": "exec-dab5f2a8-ca99-4398-8ea3-2ca3228651e1.png"
+  },
+  "reviewStatus": "Browser playback and asset structure verified; awaiting user visual review before game integration."
+}

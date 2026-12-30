@@ -1,0 +1,58 @@
+{
+  "qiang": {
+    "frameWidth": 640,
+    "frameHeight": 640,
+    "frameCount": 14,
+    "frameDurationsMs": [
+      20,
+      40,
+      40,
+      40,
+      40,
+      40,
+      20,
+      20,
+      40,
+      40,
+      40,
+      20,
+      20,
+      20
+    ],
+    "groundBaseline": 481,
+    "origin": [
+      0.5,
+      0.7515625
+    ],
+    "headTop": 127,
+    "source": "prototype-previews/tujue-qiang-mounted/revision-2/ride/spritesheet.png"
+  },
+  "bow": {
+    "frameWidth": 640,
+    "frameHeight": 640,
+    "frameCount": 14,
+    "frameDurationsMs": [
+      20,
+      40,
+      40,
+      40,
+      40,
+      40,
+      20,
+      20,
+      40,
+      40,
+      40,
+      20,
+      20,
+      20
+    ],
+    "groundBaseline": 490,
+    "origin": [
+      0.5,
+      0.765625
+    ],
+    "headTop": 104,
+    "source": "prototype-previews/tujue-bow-mounted/revision-2/ride/spritesheet.png"
+  }
+}

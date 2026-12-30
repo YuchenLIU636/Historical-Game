@@ -1,0 +1,191 @@
+{
+  "id": "tujue-qiang-run-right",
+  "label": "突厥槍騎兵・向右奔行・第一版",
+  "status": "preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TuJueQiang.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 481,
+  "origin": [
+    0.5,
+    0.7515625
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs from chest; hindlegs from pelvis",
+  "anchorLimb": "rider lower hand on reins",
+  "activeFeature": "whole horse gallop",
+  "anchorSurface": "saddle",
+  "activeWeapon": null,
+  "carriedProp": "one diagonal spear",
+  "propHand": "raised forward screen-right hand",
+  "passiveAccessory": [
+    "fur cap plume",
+    "four leaf-shaped croup ornaments",
+    "saddle tack"
+  ],
+  "frames": [
+    "fullframe/tujue-qiang-run-right_00.png",
+    "fullframe/tujue-qiang-run-right_01.png",
+    "fullframe/tujue-qiang-run-right_02.png",
+    "fullframe/tujue-qiang-run-right_03.png",
+    "fullframe/tujue-qiang-run-right_04.png",
+    "fullframe/tujue-qiang-run-right_05.png",
+    "fullframe/tujue-qiang-run-right_06.png",
+    "fullframe/tujue-qiang-run-right_07.png",
+    "fullframe/tujue-qiang-run-right_08.png",
+    "fullframe/tujue-qiang-run-right_09.png",
+    "fullframe/tujue-qiang-run-right_10.png",
+    "fullframe/tujue-qiang-run-right_11.png",
+    "fullframe/tujue-qiang-run-right_12.png",
+    "fullframe/tujue-qiang-run-right_13.png"
+  ],
+  "frameBounds": [
+    [
+      121,
+      127,
+      509,
+      481
+    ],
+    [
+      125,
+      127,
+      505,
+      444
+    ],
+    [
+      124,
+      127,
+      503,
+      459
+    ],
+    [
+      112,
+      127,
+      509,
+      473
+    ],
+    [
+      105,
+      128,
+      517,
+      468
+    ],
+    [
+      109,
+      128,
+      510,
+      473
+    ],
+    [
+      104,
+      128,
+      517,
+      468
+    ],
+    [
+      108,
+      127,
+      504,
+      464
+    ],
+    [
+      105,
+      128,
+      518,
+      477
+    ],
+    [
+      103,
+      127,
+      506,
+      481
+    ],
+    [
+      105,
+      127,
+      515,
+      485
+    ],
+    [
+      107,
+      131,
+      512,
+      485
+    ],
+    [
+      102,
+      127,
+      514,
+      486
+    ],
+    [
+      121,
+      127,
+      509,
+      481
+    ]
+  ],
+  "rawSources": [
+    "exec-eb1e6b55-520c-42df-9f94-eda7f4e9f104.png",
+    "exec-aae23539-ebf2-455d-bab5-b920f78870a1.png",
+    "exec-ff589a7d-cc97-4b48-84a5-6038f1b1f3e6.png",
+    "exec-e3c1518c-c48a-4bf5-aac8-70a6a6a12008.png"
+  ],
+  "generation": "Built-in image_gen whole-character pose generation using the original TuJueQiang image as immutable appearance reference; four shared keys and reference-guided inbetweens.",
+  "postProcessing": "Chroma removal, equal-cell splitting, common scale0.74 and translation(88,85); exact anchor copies; transparent sprite packing and white GIF. No per-frame fitting or procedural pose artwork.",
+  "baselineRule": "00 and13 exact same generated running baseline; original standing source not inserted into running loop.",
+  "timingReference": "lee-mounted-right/revision-5/ride/manifest.json",
+  "reviewScope": "Mounted run preview only. No attacks or game integration."
+}

@@ -1,0 +1,390 @@
+{
+  "id": "tujue-mounted-turn-throw",
+  "label": "突厥槍騎・回身投槍",
+  "status": "independent-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TuJueQiang.png",
+    "assets/war/TujueThrow.png",
+    "assets/war/Qiang.png"
+  ],
+  "baseline": "../../revision-2/ride/fullframe/tujue-qiang-run-right_00.png",
+  "frameWidth": 864,
+  "frameHeight": 640,
+  "canvas": [
+    864,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 14,
+  "frames": [
+    "fullframe/tujue-mounted-turn-throw_00.png",
+    "fullframe/tujue-mounted-turn-throw_01.png",
+    "fullframe/tujue-mounted-turn-throw_02.png",
+    "fullframe/tujue-mounted-turn-throw_03.png",
+    "fullframe/tujue-mounted-turn-throw_04.png",
+    "fullframe/tujue-mounted-turn-throw_05.png",
+    "fullframe/tujue-mounted-turn-throw_06.png",
+    "fullframe/tujue-mounted-turn-throw_07.png",
+    "fullframe/tujue-mounted-turn-throw_08.png",
+    "fullframe/tujue-mounted-turn-throw_09.png",
+    "fullframe/tujue-mounted-turn-throw_10.png",
+    "fullframe/tujue-mounted-turn-throw_11.png",
+    "fullframe/tujue-mounted-turn-throw_12.png",
+    "fullframe/tujue-mounted-turn-throw_13.png"
+  ],
+  "frameDurationsMs": [
+    80,
+    80,
+    90,
+    90,
+    100,
+    110,
+    110,
+    60,
+    50,
+    60,
+    80,
+    90,
+    100,
+    130
+  ],
+  "cycleDurationMs": 1230,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "spritesheet": "spritesheet.png",
+  "frameBounds": [
+    [
+      323,
+      122,
+      736,
+      480
+    ],
+    [
+      316,
+      122,
+      735,
+      458
+    ],
+    [
+      340,
+      111,
+      730,
+      467
+    ],
+    [
+      319,
+      54,
+      741,
+      476
+    ],
+    [
+      310,
+      65,
+      738,
+      473
+    ],
+    [
+      312,
+      119,
+      731,
+      481
+    ],
+    [
+      335,
+      129,
+      733,
+      473
+    ],
+    [
+      282,
+      129,
+      733,
+      473
+    ],
+    [
+      168,
+      120,
+      743,
+      474
+    ],
+    [
+      49,
+      126,
+      734,
+      472
+    ],
+    [
+      0,
+      126,
+      734,
+      474
+    ],
+    [
+      311,
+      121,
+      733,
+      470
+    ],
+    [
+      320,
+      129,
+      730,
+      494
+    ],
+    [
+      340,
+      126,
+      733,
+      461
+    ]
+  ],
+  "groundBaseline": 481,
+  "origin": [
+    0.6296296296296297,
+    0.7515625
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "Horse gallops to screen-right throughout. Rider turns left, then returns facing right.",
+  "activeWeapon": "槍",
+  "activeLimb": "throwing arm",
+  "anchorLimb": "opposite hand remains on the reins",
+  "detachedProp": "spear",
+  "previewBackground": "#FFFFFF",
+  "loop": false,
+  "projectile": {
+    "source": "assets/war/Qiang.png",
+    "heldFrames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "flyingFrames": [
+      8,
+      9,
+      10
+    ],
+    "poses": {
+      "0": {
+        "tip": [
+          685.2,
+          149.6
+        ],
+        "tail": [
+          473.9,
+          297.6
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 145,
+        "heldBy": [
+          569,
+          231
+        ]
+      },
+      "1": {
+        "tip": [
+          658.3,
+          129.7
+        ],
+        "tail": [
+          475.9,
+          312.1
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 135,
+        "heldBy": [
+          558,
+          230
+        ]
+      },
+      "2": {
+        "tip": [
+          648.2,
+          110.7
+        ],
+        "tail": [
+          511.5,
+          329.5
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 122,
+        "heldBy": [
+          573,
+          231
+        ]
+      },
+      "3": {
+        "tip": [
+          487.1,
+          53.4
+        ],
+        "tail": [
+          505.1,
+          310.8
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 86,
+        "heldBy": [
+          497,
+          195
+        ]
+      },
+      "4": {
+        "tip": [
+          396.6,
+          66.2
+        ],
+        "tail": [
+          555.5,
+          269.5
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 52,
+        "heldBy": [
+          484,
+          178
+        ]
+      },
+      "5": {
+        "tip": [
+          342.8,
+          119.8
+        ],
+        "tail": [
+          586.8,
+          203.8
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 19,
+        "heldBy": [
+          477,
+          166
+        ]
+      },
+      "6": {
+        "tip": [
+          352.7,
+          139.9
+        ],
+        "tail": [
+          606.0,
+          189.2
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 11,
+        "heldBy": [
+          492,
+          167
+        ]
+      },
+      "7": {
+        "tip": [
+          281.9,
+          183.2
+        ],
+        "tail": [
+          538.5,
+          210.1
+        ],
+        "contact": true,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 6,
+        "heldBy": [
+          423,
+          198
+        ]
+      },
+      "8": {
+        "tip": [
+          168.5,
+          139.3
+        ],
+        "tail": [
+          424.0,
+          175.2
+        ],
+        "contact": false,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 8,
+        "heldBy": null
+      },
+      "9": {
+        "tip": [
+          49.4,
+          145.1
+        ],
+        "tail": [
+          306.8,
+          163.1
+        ],
+        "contact": false,
+        "lengthPx": 258,
+        "angleClockwiseDeg": 4,
+        "heldBy": null
+      },
+      "10": {
+        "tip": [
+          -98.6,
+          169.9
+        ],
+        "tail": [
+          158.8,
+          151.9
+        ],
+        "contact": false,
+        "lengthPx": 258,
+        "angleClockwiseDeg": -4,
+        "heldBy": null
+      }
+    }
+  },
+  "motionBeats": [
+    "持槍奔行",
+    "回望",
+    "轉肩",
+    "舉槍",
+    "轉腕",
+    "引臂",
+    "蓄勢",
+    "回身",
+    "揮擲",
+    "槍離手",
+    "槍飛遠",
+    "收勢",
+    "回正",
+    "空手奔行"
+  ],
+  "generation": "The mounted rider and gallop poses were redrawn using image_gen from the provided rider, throw and mounted gait references. Held and airborne spear art uses the same isolated Qiang.png.",
+  "groundRule": "Fixed stage, saddle and ground reference. Hooves may lift above ground during suspension."
+}

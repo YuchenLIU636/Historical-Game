@@ -1,0 +1,262 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・騎馬奔行・第七版",
+  "status": "integrated-tested-awaiting-user-visual-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Built-in image_gen original horseRight reference edits: taller head/neck, sloped blunt muzzle, rough crayon outline, muted brown. Rider and original leg phases preserved as edit requirements.",
+  "postProcessing": "Equal627px crops; chroma removal; shared0.87 scale+(55,55)translation; alpha-only partial chroma fringe cleanup; transparent atlas, white GIF. No procedural motion synthesis.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      119,
+      155,
+      533,
+      515
+    ],
+    [
+      118,
+      153,
+      531,
+      508
+    ],
+    [
+      115,
+      155,
+      535,
+      500
+    ],
+    [
+      118,
+      153,
+      531,
+      499
+    ],
+    [
+      118,
+      153,
+      531,
+      506
+    ],
+    [
+      114,
+      155,
+      536,
+      519
+    ],
+    [
+      119,
+      153,
+      531,
+      514
+    ],
+    [
+      115,
+      155,
+      532,
+      511
+    ],
+    [
+      115,
+      156,
+      539,
+      529
+    ],
+    [
+      114,
+      155,
+      532,
+      509
+    ],
+    [
+      116,
+      155,
+      536,
+      520
+    ],
+    [
+      114,
+      156,
+      540,
+      526
+    ],
+    [
+      115,
+      155,
+      537,
+      520
+    ],
+    [
+      119,
+      155,
+      533,
+      515
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "motionReference": {
+    "url": "https://www.youtube.com/watch?v=EyMMILJSEK0",
+    "segmentSeconds": [
+      55.0,
+      55.44
+    ],
+    "sourceCycleEstimateSeconds": [
+      0.44,
+      0.48
+    ],
+    "samplingIntervalSeconds": 0.04,
+    "note": "Browser-seek timestamps have small offsets; blurred far-hoof contact is not measured precisely. Reference frames mirrored only to study right-facing motion."
+  },
+  "rawSources": [
+    "exec-a5ffa645-b99b-4f89-a565-04df3524df44.png",
+    "exec-f4874855-692b-4af4-be30-da44cefbc42b.png",
+    "exec-296e9a6d-7199-4002-ac87-122987df35e7.png",
+    "exec-5f21c64f-e50b-4f46-9a40-2bc3113c26a4.png"
+  ],
+  "reviewScope": "Built-in image_gen original horseRight identity correction; Chrome preview and both game modes tested. Not pixel-identical artwork.",
+  "preservedTimingFrom": "revision-6/ride/manifest.json",
+  "motionApproval": "Preserve revision-5 gait phases, fourteen-frame duration array, near-upright riding posture and rein-hand roles. This revision changes horse identity appearance only.",
+  "appearanceSource": [
+    "assets/war/horseRight.png",
+    "assets/Lee/LeeRight.png",
+    "revision-5/ride/fullframe/*.png"
+  ],
+  "riderPosture": "Chest raised, near-upright riding posture with slight forward inclination; hands remain on reins.",
+  "riderIdentity": "Young soft side face, black bangs and oval eye, blush, broad charcoal helmet with white/gold border and long wavy neckguard, fan crest, yellow sleeve, double-green-trim grey armor.",
+  "headTop": 149,
+  "horseIdentity": "Original horseRight dark warm-brown coat, broad rounded long muzzle, small black eye, original ears, wavy brown mane, tail and black hooves; do not substitute the TuJue horse.",
+  "runtimePlacementInvariants": {
+    "x": 420,
+    "y": 535,
+    "visibleReferenceHeight": 231,
+    "scale": 0.6226415094339622,
+    "waistDaoAttachmentIn640Frame": [
+      306,
+      328
+    ],
+    "note": "Runtime x/y/scale/origin retained, equipment anchors intentionally changed.",
+    "backBowAttachmentIn640Frame": [
+      273,
+      311
+    ]
+  },
+  "validation": {
+    "frames": 14,
+    "uniqueFrames": 13,
+    "baselineLoopExact": true,
+    "keyframesAndAtlasExact": true,
+    "cycleMs": 440,
+    "build": "passed",
+    "browserModes": [
+      "dev5173",
+      "production4173"
+    ],
+    "browserErrors": [],
+    "previewControls": "play/pause/step/half-speed/background/travel passed",
+    "changedExistingGameFiles": [
+      "src/characters/MountedDao.js",
+      "src/characters/LeeMounted.js",
+      "assets/war/animations/lee-mounted-ride.json"
+    ],
+    "unrelatedMissingFilesObserved": [
+      "assets/YunSoldier/生成10个士兵配马的右侧面角色图 (1).png"
+    ]
+  },
+  "equipment": {
+    "dao": "assets/war/equipment/lee-waist-dao-v2.json",
+    "bow": "assets/war/equipment/lee-back-bow-v1.json",
+    "previewIncludesEquipment": true,
+    "gifIncludesEquipment": false
+  },
+  "visualLimitations": [
+    "Mane lobes and tail ends still differ from original.",
+    "Minor brightness differences across generated batches remain."
+  ]
+}

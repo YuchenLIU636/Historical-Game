@@ -1,0 +1,247 @@
+{
+  "character": "Li Shimin",
+  "action": "walk",
+  "direction": "down",
+  "frameCount": 8,
+  "frameDurationMs": 170,
+  "cycleDurationMs": 1360,
+  "loop": true,
+  "duplicateEndpoint": false,
+  "idleFramesInserted": false,
+  "canvas": [
+    512,
+    512
+  ],
+  "footBaselineY": 450,
+  "subjectEnvelopeHeightPx": 360,
+  "previewBackground": "#FFFFFF",
+  "sourceSheet": "/Users/liuyuchen/.codex/generated_images/01a19c4c-0bf9-7db0-96d0-9e7098726185/exec-0e4879f7-28c9-4052-b704-5adcc16e3b46.png",
+  "sourceGrid": [
+    4,
+    2
+  ],
+  "sourceCellSize": [
+    444,
+    444
+  ],
+  "sourceVisibleBounds": [
+    [
+      161,
+      22,
+      289,
+      394
+    ],
+    [
+      161,
+      23,
+      289,
+      390
+    ],
+    [
+      162,
+      23,
+      289,
+      392
+    ],
+    [
+      160,
+      21,
+      289,
+      394
+    ],
+    [
+      159,
+      23,
+      289,
+      390
+    ],
+    [
+      161,
+      22,
+      289,
+      395
+    ],
+    [
+      161,
+      21,
+      289,
+      392
+    ],
+    [
+      162,
+      24,
+      290,
+      393
+    ]
+  ],
+  "sourceUnionBounds": [
+    159,
+    21,
+    290,
+    395
+  ],
+  "sharedTransform": {
+    "scaleRequested": 0.9625668449197861,
+    "scaleXYAfterIntegerRounding": [
+      0.9617117117117117,
+      0.9617117117117117
+    ],
+    "translate": [
+      40,
+      70
+    ],
+    "perFrameFit": false
+  },
+  "finalVisibleBounds": [
+    [
+      195,
+      91,
+      318,
+      449
+    ],
+    [
+      195,
+      92,
+      318,
+      445
+    ],
+    [
+      195,
+      92,
+      318,
+      447
+    ],
+    [
+      194,
+      90,
+      318,
+      448
+    ],
+    [
+      193,
+      92,
+      318,
+      445
+    ],
+    [
+      194,
+      91,
+      318,
+      450
+    ],
+    [
+      195,
+      90,
+      318,
+      447
+    ],
+    [
+      196,
+      93,
+      319,
+      448
+    ]
+  ],
+  "soleBoundsSpreadPx": 5,
+  "removedDetachedAlphaPixels": [
+    294,
+    443,
+    431,
+    238,
+    414,
+    354,
+    336,
+    285
+  ],
+  "alphaHandling": "Original alpha retained; only tiny disconnected components removed; no color keying.",
+  "colorHandling": "Original RGB retained; no tint, grayscale or local recoloring.",
+  "integrationStatus": "preview only; not integrated into game",
+  "frames": [
+    {
+      "filename": "fullframe/walk_00.png",
+      "sheetRect": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_01.png",
+      "sheetRect": [
+        512,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_02.png",
+      "sheetRect": [
+        1024,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_03.png",
+      "sheetRect": [
+        1536,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_04.png",
+      "sheetRect": [
+        0,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_05.png",
+      "sheetRect": [
+        512,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_06.png",
+      "sheetRect": [
+        1024,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_07.png",
+      "sheetRect": [
+        1536,
+        512,
+        512,
+        512
+      ]
+    }
+  ],
+  "sourceFrameOrder": [
+    0,
+    5,
+    6,
+    3,
+    4,
+    1,
+    2,
+    7
+  ],
+  "coordinateSpace": "screen",
+  "activeLimb": "alternating legs",
+  "activeShoulder": null,
+  "anchorLimb": "opposite supporting leg"
+}

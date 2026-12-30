@@ -1,0 +1,16 @@
+2026-12-24 14:37:08.915 node[37650:3209828] XType: Using static font registry.
+评审要点 18 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+推送规则 20 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+权限与清单 27 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+销售订单 66 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+采购订单 69 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+采购月报映射 49 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+交期明细 30 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+预测订单 38 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+委外订单 38 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+生产订单 40 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+取数与关联 19 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+执行与验收 21 runcated":true,"valuesPreviewRows":5,"valuesPreviewCols":2,"valuesPreviewAddress":"A1:B5"}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: ../outputs/order-review/逾期订单数字员工_宽表与权限设计.xlsx.inspect.ndjson

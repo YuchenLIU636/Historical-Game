@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>援軍 · 正面騎馬奔跑</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 20px; background: #181b1f; color: #eee8da; font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 960px; margin: auto; }
+    h1 { margin: 0 0 18px; font-size: 26px; font-weight: 600; }
+    .controls { display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; margin-bottom: 18px; }
+    button, select { border: 1px solid #777569; border-radius: 6px; padding: 6px 12px; background: #31363b; color: #f3ecd9; font: inherit; cursor: pointer; }
+    button:hover:not(:disabled), select:hover:not(:disabled) { background: #41474d; border-color: #d1b67d; }
+    button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid #e4c487; outline-offset: 3px; }
+    button:disabled, select:disabled { opacity: .45; cursor: wait; }
+    label { display: inline-flex; align-items: center; gap: 7px; }
+    figure { width: min(100%, 642px); margin: 0 auto; overflow: hidden; border: 1px solid #777569; border-radius: 10px; background: #fff; }
+    canvas { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+    figcaption { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 16px; background: #262b30; color: #ccc9c1; font-size: 14px; font-variant-numeric: tabular-nums; }
+    a { color: #e0c68f; }
+    #error { margin: 14px auto; max-width: 640px; color: #f0bbaf; }
+    @media (max-width: 560px) { body { padding: 20px 12px; } h1 { font-size: 22px; } .controls { gap: 10px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>援軍 · 正面騎馬奔跑</h1>
+    <div class="controls" aria-label="動作預覽控制">
+      <button id="pause" type="button" disabled>暫停</button>
+      <button id="step" type="button" disabled>下一幀</button>
+      <label>播放速度
+        <select id="speed" disabled><option value="1">正常</option><option value="0.5">半速檢查</option></select>
+      </label>
+      <label>背景
+        <select id="background" disabled><option value="white">白色</option><option value="dark">深色</option></select>
+      </label>
+    </div>
+    <figure>
+      <canvas id="preview" width="640" height="640" aria-label="援軍正面騎馬奔跑的動畫預覽"></canvas>
+      <figcaption>
+        <span id="status" role="status">載入素材中…</span>
+        <a href="ride/contact-sheet.png?v=3.1" target="_blank" rel="noopener">查看全部影格</a>
+        <a href="ride/preview.gif?v=3.1" target="_blank" rel="noopener">開啟動圖</a>
+      </figcaption>
+    </figure>
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <script type="module">
+    const canvas = document.querySelector('#preview');
+    const context = canvas.getContext('2d');
+    const pause = document.querySelector('#pause');
+    const step = document.querySelector('#step');
+    const speed = document.querySelector('#speed');
+    const background = document.querySelector('#background');
+    const status = document.querySelector('#status');
+    const errorBox = document.querySelector('#error');
+    const controls = [pause, step, speed, background];
+    const positive = (value, fallback) => Number.isFinite(Number(value)) && Number(value) > 0 ? Number(value) : fallback;
+    const paintBackground = () => {
+      context.fillStyle = background.value === 'dark' ? '#2d3036' : '#ffffff';
+      context.fillRect(0, 0, canvas.width, canvas.height);
+    };
+    paintBackground();
+
+    try {
+      const response = await fetch('ride/manifest.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`manifest.json: HTTP ${response.status}`);
+      const manifest = await response.json();
+      const frameCount = Math.floor(positive(manifest.frameCount, 14));
+      const frameWidth = positive(manifest.frameWidth ?? manifest.canvas?.[0], 640);
+      const frameHeight = positive(manifest.frameHeight ?? manifest.canvas?.[1], 640);
+      const columns = Math.floor(positive(manifest.columns ?? manifest.sheetColumns, 4));
+      const defaultDuration = positive(manifest.frameDurationMs, 75);
+      const durations = Array.from({ length: frameCount }, (_, index) =>
+        positive(manifest.frameDurationsMs?.[index], defaultDuration));
+      const starts = [];
+      let cycleDuration = 0;
+      durations.forEach((duration) => { starts.push(cycleDuration); cycleDuration += duration; });
+
+      const sheet = new Image();
+      sheet.src = `ride/spritesheet.png?v=${encodeURIComponent(manifest.assetVersion ?? manifest.revision)}`;
+      await sheet.decode();
+      if (sheet.width < columns * frameWidth || sheet.height < Math.ceil(frameCount / columns) * frameHeight) {
+        throw new Error('圖集尺寸與 manifest 記錄不符。');
+      }
+      canvas.width = frameWidth;
+      canvas.height = frameHeight;
+      canvas.style.aspectRatio = `${frameWidth} / ${frameHeight}`;
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = 'high';
+
+      let playing = true;
+      let elapsed = 0;
+      let last = performance.now();
+      let currentFrame = 0;
+      let lastStatus = '';
+      const setPlaying = (value) => {
+        playing = value;
+        last = performance.now();
+        pause.textContent = value ? '暫停' : '繼續';
+      };
+      pause.addEventListener('click', () => setPlaying(!playing));
+      step.addEventListener('click', () => {
+        setPlaying(false);
+        currentFrame = (currentFrame + 1) % frameCount;
+        elapsed = starts[currentFrame];
+      });
+      document.addEventListener('visibilitychange', () => { last = performance.now(); });
+      controls.forEach((control) => { control.disabled = false; });
+
+      function render(now) {
+        const delta = Math.min(Math.max(now - last, 0), 100);
+        last = now;
+        if (playing && !document.hidden) {
+          const advance = delta * Number(speed.value);
+          elapsed = (elapsed + advance) % cycleDuration;
+        }
+        currentFrame = frameCount - 1;
+        for (let index = 0; index < frameCount; index += 1) {
+          if (elapsed < starts[index] + durations[index]) { currentFrame = index; break; }
+        }
+        paintBackground();
+        context.drawImage(sheet,
+          (currentFrame % columns) * frameWidth, Math.floor(currentFrame / columns) * frameHeight,
+          frameWidth, frameHeight, 0, 0, frameWidth, frameHeight);
+        const nextStatus = `第 ${currentFrame + 1} / ${frameCount} 幀 · ${durations[currentFrame]}ms · 每輪 ${(cycleDuration / 1000).toFixed(2)} 秒`;
+        if (nextStatus !== lastStatus) { status.textContent = nextStatus; lastStatus = nextStatus; }
+        requestAnimationFrame(render);
+      }
+      requestAnimationFrame(render);
+    } catch (error) {
+      status.textContent = '素材尚未就緒';
+      errorBox.hidden = false;
+      errorBox.textContent = '請確認 ride/manifest.json 與 ride/spritesheet.png 已準備完成，再重新整理此頁。';
+      console.error('騎馬預覽載入失敗：', error);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+{
+  "id": "tujue-bow-mounted-run-right",
+  "label": "突厥弓騎・向右騎馬奔行・第二版",
+  "status": "independent-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TujueBow.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 490,
+  "origin": [
+    0.5,
+    0.765625
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs; near/far fore and hind retain identity",
+  "activeShoulder": "horse chest / hips",
+  "anchorLimb": "rider screen-right rein hand and screen-left hand near thigh; same shoulders",
+  "activeFeature": "whole horse transverse gallop",
+  "anchorSurface": "saddle and world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "back bow on screen-left of torso",
+    "back quiver and arrows",
+    "red-brown plume",
+    "two round croup pendants"
+  ],
+  "generation": "Built-in image_gen local foreleg-only edits of revision-1 source sheets. Shared four-key sheet; two four-cell in-between batches and corrected running seam. Real race reference guides foreleg phases; no procedural limb artwork.",
+  "postProcessing": "Chroma removal, equal 627px cell slicing; one shared scale .82 and translation (63,63) on 640px canvas for every frame. No per-frame fitting. Transparent atlas and white GIF.",
+  "baselineRule": "00 and13 byte-identical generated running seam; original standing pose excluded by user instruction.",
+  "frameBounds": [
+    [
+      140,
+      105,
+      494,
+      495
+    ],
+    [
+      142,
+      106,
+      494,
+      452
+    ],
+    [
+      145,
+      104,
+      494,
+      457
+    ],
+    [
+      136,
+      106,
+      493,
+      484
+    ],
+    [
+      118,
+      108,
+      494,
+      482
+    ],
+    [
+      132,
+      104,
+      503,
+      490
+    ],
+    [
+      122,
+      108,
+      500,
+      483
+    ],
+    [
+      127,
+      104,
+      506,
+      482
+    ],
+    [
+      113,
+      105,
+      509,
+      478
+    ],
+    [
+      129,
+      104,
+      500,
+      479
+    ],
+    [
+      126,
+      105,
+      499,
+      485
+    ],
+    [
+      125,
+      105,
+      495,
+      488
+    ],
+    [
+      126,
+      104,
+      498,
+      479
+    ],
+    [
+      140,
+      105,
+      494,
+      495
+    ]
+  ],
+  "frames": [
+    "fullframe/tujue-bow-mounted-run-right_00.png",
+    "fullframe/tujue-bow-mounted-run-right_01.png",
+    "fullframe/tujue-bow-mounted-run-right_02.png",
+    "fullframe/tujue-bow-mounted-run-right_03.png",
+    "fullframe/tujue-bow-mounted-run-right_04.png",
+    "fullframe/tujue-bow-mounted-run-right_05.png",
+    "fullframe/tujue-bow-mounted-run-right_06.png",
+    "fullframe/tujue-bow-mounted-run-right_07.png",
+    "fullframe/tujue-bow-mounted-run-right_08.png",
+    "fullframe/tujue-bow-mounted-run-right_09.png",
+    "fullframe/tujue-bow-mounted-run-right_10.png",
+    "fullframe/tujue-bow-mounted-run-right_11.png",
+    "fullframe/tujue-bow-mounted-run-right_12.png",
+    "fullframe/tujue-bow-mounted-run-right_13.png"
+  ],
+  "rawSources": [
+    "exec-5bf5c180-184e-40b5-83a2-81745914d1c3.png",
+    "exec-aea11af2-9250-4285-8815-96d4bd0c2b1b.png",
+    "exec-d80423a1-247e-4093-ab22-ded7bd222fb9.png",
+    "exec-bb553378-e311-45d9-ae4c-fcc0568f1821.png",
+    "exec-c6c835c2-d896-4da6-a836-e7f369e075b3.png"
+  ],
+  "appearanceSource": [
+    "assets/war/TujueBow.png"
+  ],
+  "reviewScope": "Foreleg correction only from revision-1. Other appearance, hind poses and timing are edit invariants; no game integration.",
+  "riderPosture": "Near upright, original hand roles, slight natural hip/knee/elbow absorption.",
+  "timingReference": "Lee mounted revision-5 exact duration array only; no Lee rider or horse art reused."
+}

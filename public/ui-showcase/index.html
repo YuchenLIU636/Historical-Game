@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>中國古風 RPG — UI DESIGN SHOWCASE</title>
+  <link rel="icon" href="./ornament.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./showcase.css">
+  <script src="./showcase.js" type="module"></script>
+</head>
+<body class="ui-showcase">
+  <a class="showcase-skip" href="#components">跳至元件展示</a>
+  <div class="showcase-shell">
+    <header class="showcase-header">
+      <div class="showcase-title"><span class="showcase-seal" aria-hidden="true">雁門</span><h1>中國古風 RPG <span>— UI DESIGN SHOWCASE</span></h1></div>
+      <nav aria-label="展示頁導覽"><a href="#scene">場景試看</a><a href="#components">元件比較</a><a href="#credits">素材記錄</a></nav>
+    </header>
+    <main>
+      <section id="scene" class="showcase-scene-section" aria-labelledby="scene-heading">
+        <div class="showcase-section-heading"><div><h2 id="scene-heading">紙上雁門</h2><p>在遊戲畫面中，試看每一處細節。</p></div><div class="showcase-scene-tools"><span>1280 × 720 · 16:9</span><button class="showcase-text-button" id="reset-all">重設展示 ↺</button></div></div>
+        <div class="showcase-stage-wrap"><div class="showcase-stage" id="showcase-stage" aria-label="16比9遊戲場景模擬">
+          <img class="showcase-background" src="./art/changan-street.jpeg" alt="原有長安街道場景，暖色街巷與城樓">
+          <div class="showcase-scene-shade"></div>
+          <div class="showcase-hero-hp" id="scene-hp"></div>
+          <div class="showcase-chapter"><span aria-hidden="true">◆</span> 雁門之圍</div>
+          <div id="scene-notification" class="showcase-scene-notification"></div>
+          <div id="scene-dialogue" class="showcase-scene-dialogue"></div>
+        </div></div>
+        <div class="showcase-stage-controls"><div class="showcase-segment" aria-label="場景對話框方案"><button data-theme="paper" aria-pressed="true">A · 宣紙</button><button data-theme="scroll" aria-pressed="false">B · 木軸卷書</button></div><span>點「下一句」切換人物與對話</span><button class="showcase-text-button" id="scene-notice-cycle">切換提示 ↻</button></div>
+        <details class="showcase-sources"><summary>場景素材與原始路徑</summary><ul><li>背景 <code>assets/backgrounds/changan-street.jpeg</code></li><li>李世民 <code>assets/Lee/LeeSoldier2.png</code></li><li>雲定興 <code>assets/YunSoldier/YunDingxing/GeneralYun.png</code></li><li>本頁以相同原檔複本放在 <code>public/ui-showcase/art/</code>，頭像透過 CSS 視窗取景。</li></ul></details>
+      </section>
+      <section id="components" class="showcase-section" aria-labelledby="dialogue-heading">
+        <div class="showcase-section-heading"><div><h2 id="dialogue-heading">人物對話</h2><p>同一段話，兩種紙木表情。</p></div><span class="showcase-en">DIALOGUE</span></div>
+        <div class="showcase-two-columns" id="dialogue-gallery"></div>
+      </section>
+      <div class="showcase-two-columns showcase-section">
+        <section class="showcase-card" aria-labelledby="notice-heading"><div class="showcase-card-heading"><h2 id="notice-heading">消息與軍情</h2><span>NOTIFICATIONS</span></div><div id="notification-gallery"></div><div class="showcase-control-row"><button class="showcase-control" id="notification-cycle">切換場景提示 ↻</button></div><div id="notification-sources"></div></section>
+        <section class="showcase-card" aria-labelledby="combat-heading"><div class="showcase-card-heading"><h2 id="combat-heading">陣前指令</h2><span>COMBAT</span></div><div class="showcase-combat-actions" id="combat-actions"></div><div class="showcase-key-instructions"><p><span>按下</span><kbd data-key="Space">SPACE</kbd><span>發射弓箭</span></p><p><span>按</span><kbd data-key="KeyW">W</kbd><span class="showcase-key-slash">/</span><kbd data-key="KeyS">S</kbd><span>移動</span></p></div><p id="combat-status" class="showcase-feedback" role="status">點選指令，或按 W / S / SPACE 試看回饋。</p><div id="combat-sources"></div></section>
+      </div>
+      <div class="showcase-two-columns showcase-section">
+        <section class="showcase-card" aria-labelledby="progress-heading"><div class="showcase-card-heading"><h2 id="progress-heading">行軍進度</h2><span>PROGRESS</span></div><div id="progress-gallery"></div><div class="showcase-control-row"><button class="showcase-control" id="progress-change">變更進度 ＋</button><button class="showcase-text-button" id="progress-reset">還原</button></div><div id="progress-sources"></div></section>
+        <section class="showcase-card" aria-labelledby="hp-heading"><div class="showcase-card-heading"><h2 id="hp-heading">生命狀態</h2><span>HEALTH</span></div><div id="hp-gallery"></div><div class="showcase-hp-states" aria-label="血量狀態"><button data-hp="100">滿值</button><button data-hp="50">中等</button><button data-hp="15">低血量</button></div><div class="showcase-control-row"><button class="showcase-control showcase-control-danger" id="damage">模擬受擊 −15</button><button class="showcase-text-button" id="hp-reset">還原血量</button></div><div id="hp-sources"></div></section>
+      </div>
+      <section class="showcase-card showcase-section" aria-labelledby="buttons-heading"><div class="showcase-card-heading"><h2 id="buttons-heading">舉手投足</h2><span>BUTTONS</span></div><div id="button-gallery" class="showcase-button-gallery"></div><p id="button-feedback" class="showcase-feedback" role="status">將游標移到按鈕上，再按住試看按壓效果。Tab 鍵可切換焦點。</p><div id="button-sources"></div></section>
+      <section id="credits" class="showcase-credits showcase-section" aria-labelledby="credits-heading"><h2 id="credits-heading">素材與製作記錄</h2><div class="showcase-two-columns"><div><h3>這次採用的風格</h3><p>宣紙方案以 Colorosse Paper 為主。木軸卷書方案使用 FreeGameUI 紙面與木牌，搭配本頁繪製的卷軸軸頭。兩套方案可在上方完整場景中切換比較。</p><p>印章、雲紋、卷軸軸頭、九宮格佈局及互動狀態由本 Demo 的 CSS／SVG 製作。深青、朱紅和玉綠是展示層的配色處理。</p></div><div><h3>可用性與選材說明</h3><p id="asset-health" role="status">正在檢查本頁素材…</p><p>Paper 原對話氣泡的尾尖超出自身畫布，這次選用可九宮格縮放的面板組裝。FreeGameUI 的武器圖標是白色剪影，本頁以 CSS 遮罩著色；空進度軌道需另配填充。</p><p>Kenney、Fantasy HUD、Fantasy Lite 本地僅有下載狀態記錄。像素風與厚重金屬風也未列入這次視覺方案。</p></div></div><details class="showcase-sources"><summary>查看本頁完整署名與素材使用表</summary><div id="full-credits"></div></details><p class="showcase-doc-links"><a href="./README.md">開啟 Demo 說明與路徑清單 ↗</a><a href="../assets/ui/library/LICENSES/ASSET_CREDITS.md">原素材庫授權記錄 ↗</a></p></section>
+    </main>
+    <footer class="showcase-footer"><span>中國古風 RPG · UI 風格試看</span><a href="#scene">回到場景 ↑</a></footer>
+  </div>
+  <noscript>請啟用 JavaScript，以使用對話切換和數值調整功能。</noscript>
+</body>
+</html>

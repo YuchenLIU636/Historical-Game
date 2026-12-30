@@ -1,0 +1,233 @@
+{
+  "character": "Li Shimin",
+  "action": "walk",
+  "direction": "up",
+  "frameCount": 8,
+  "frameDurationMs": 170,
+  "cycleDurationMs": 1360,
+  "loop": true,
+  "duplicateEndpoint": false,
+  "idleFramesInserted": false,
+  "canvas": [
+    512,
+    512
+  ],
+  "footBaselineY": 450,
+  "subjectEnvelopeHeightPx": 360,
+  "previewBackground": "#FFFFFF",
+  "sourceSheet": "/private/tmp/lee-walk-v3-up-selected-sheet.png",
+  "sourceGrid": [
+    4,
+    2
+  ],
+  "sourceCellSize": [
+    444,
+    444
+  ],
+  "sourceVisibleBounds": [
+    [
+      156,
+      26,
+      288,
+      414
+    ],
+    [
+      155,
+      25,
+      287,
+      401
+    ],
+    [
+      156,
+      25,
+      287,
+      411
+    ],
+    [
+      156,
+      26,
+      287,
+      412
+    ],
+    [
+      156,
+      25,
+      287,
+      412
+    ],
+    [
+      155,
+      25,
+      287,
+      410
+    ],
+    [
+      156,
+      25,
+      287,
+      396
+    ],
+    [
+      158,
+      25,
+      288,
+      410
+    ]
+  ],
+  "sourceUnionBounds": [
+    155,
+    25,
+    288,
+    414
+  ],
+  "sharedTransform": {
+    "scaleRequested": 0.9254498714652957,
+    "scaleXYAfterIntegerRounding": [
+      0.9256756756756757,
+      0.9256756756756757
+    ],
+    "translate": [
+      51,
+      67
+    ],
+    "perFrameFit": false
+  },
+  "finalVisibleBounds": [
+    [
+      196,
+      91,
+      317,
+      450
+    ],
+    [
+      195,
+      91,
+      316,
+      439
+    ],
+    [
+      195,
+      90,
+      317,
+      447
+    ],
+    [
+      196,
+      91,
+      317,
+      449
+    ],
+    [
+      196,
+      90,
+      317,
+      449
+    ],
+    [
+      195,
+      90,
+      316,
+      447
+    ],
+    [
+      195,
+      90,
+      317,
+      434
+    ],
+    [
+      197,
+      91,
+      317,
+      447
+    ]
+  ],
+  "soleBoundsSpreadPx": 16,
+  "removedDetachedAlphaPixels": [
+    617,
+    653,
+    666,
+    774,
+    715,
+    593,
+    106,
+    112
+  ],
+  "alphaHandling": "Original alpha retained; only tiny disconnected components removed; no color keying.",
+  "colorHandling": "Original RGB retained; no tint, grayscale or local recoloring.",
+  "integrationStatus": "preview only; not integrated into game",
+  "frames": [
+    {
+      "filename": "fullframe/walk_00.png",
+      "sheetRect": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_01.png",
+      "sheetRect": [
+        512,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_02.png",
+      "sheetRect": [
+        1024,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_03.png",
+      "sheetRect": [
+        1536,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_04.png",
+      "sheetRect": [
+        0,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_05.png",
+      "sheetRect": [
+        512,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_06.png",
+      "sheetRect": [
+        1024,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_07.png",
+      "sheetRect": [
+        1536,
+        512,
+        512,
+        512
+      ]
+    }
+  ]
+}

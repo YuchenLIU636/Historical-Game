@@ -1,0 +1,122 @@
+[
+  {
+    "pack": "paper-dialogue-kit",
+    "name": "Paper Dialogue Kit",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-dialogue-kit",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-dialogue-kit/paper-dialogue-kit.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper Dialogue Kit\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-dialogue-kit",
+    "download_date": "2026-11-24",
+    "archive": "paper-dialogue-kit.zip",
+    "sha256": "bfd7844bc699e0bb42f9ef6190770903c7e5895084b035080f2b1ff1e505e42d",
+    "counts": {
+      ".svg": 15,
+      ".png": 45
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-dialogue-kit"
+  },
+  {
+    "pack": "paper-hud-bars",
+    "name": "Paper HUD Bars — health, mana and stamina",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-hud-bars",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-hud-bars/paper-hud-bars.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper HUD Bars — health, mana and stamina\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-hud-bars",
+    "download_date": "2026-11-24",
+    "archive": "paper-hud-bars.zip",
+    "sha256": "576f2f934b4d324b3758550fa636cfd0388b50408d0aa50bb274a1a7d52430d9",
+    "counts": {
+      ".svg": 16,
+      ".png": 48
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-hud-bars"
+  },
+  {
+    "pack": "paper-input-prompts",
+    "name": "Paper Input Prompts",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-input-prompts",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-input-prompts/paper-input-prompts.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper Input Prompts\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-input-prompts",
+    "download_date": "2026-11-24",
+    "archive": "paper-input-prompts.zip",
+    "sha256": "30eb32fe53c9a949f236cf4438b0b1fd3ec638b3861a4813b6d3b94d8e589744",
+    "counts": {
+      ".svg": 16,
+      ".png": 48
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-input-prompts"
+  },
+  {
+    "pack": "paper-modals",
+    "name": "Paper Modals",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-modals",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-modals/paper-modals.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper Modals\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-modals",
+    "download_date": "2026-11-24",
+    "archive": "paper-modals.zip",
+    "sha256": "2e0d523984e6a08ecdaef504c3286fcc212393d52b45f21adb4b62710c502359",
+    "counts": {
+      ".svg": 15,
+      ".png": 45
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-modals"
+  },
+  {
+    "pack": "paper-panel-ui-kit",
+    "name": "Paper Panel UI Kit — single-framed panels and buttons",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-panel-ui-kit",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-panel-ui-kit/paper-panel-ui-kit.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper Panel UI Kit — single-framed panels and buttons\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-panel-ui-kit",
+    "download_date": "2026-11-24",
+    "archive": "paper-panel-ui-kit.zip",
+    "sha256": "101b6d48126191c14981e5ff54dcc2c9eb8654cd5e876dabcb1fda6ced0b60d5",
+    "counts": {
+      ".svg": 18,
+      ".png": 54
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-panel-ui-kit"
+  },
+  {
+    "pack": "paper-progression-kit",
+    "name": "Paper Progression Kit",
+    "author": "Oğuzhan Girgin",
+    "source_url": "https://www.colorosse.com/assets/2d/ui/paper-progression-kit",
+    "download_url": "https://cdn.colorosse.com/downloads/paper-progression-kit/paper-progression-kit.zip",
+    "license": "CC BY 4.0",
+    "commercial_use": true,
+    "attribution_required": true,
+    "attribution": "\"Paper Progression Kit\" by Oğuzhan Girgin, licensed under CC-BY-4.0 — https://www.colorosse.com/assets/2d/ui/paper-progression-kit",
+    "download_date": "2026-11-24",
+    "archive": "paper-progression-kit.zip",
+    "sha256": "f899401bdf5f11a500a21ae7f91ef0e215b10c1a2f2cbe52af27ce417478bc53",
+    "counts": {
+      ".svg": 20,
+      ".png": 60
+    },
+    "verification": "ZIP CRC passed; every PNG decoded and every SVG parsed",
+    "directory": "colorosse-paper/paper-progression-kit"
+  }
+]

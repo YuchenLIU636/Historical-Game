@@ -1,0 +1,20 @@
+{
+  "faces": [
+    {
+      "family": "FZ Chu Suiliang Demo",
+      "url": "./font/FZChuSLKSJW.ttf"
+    },
+    {
+      "family": "Chu Modelbook",
+      "url": "./font/chu-modelbook.woff2"
+    },
+    {
+      "family": "FZ Ouyang Xun Demo",
+      "url": "./font/FZOuYXKSJF.ttf"
+    }
+  ],
+  "note": "方正褚遂良楷書 · 法帖補字 · 歐陽詢楷書補缺，按字校準字面與墨色",
+  "credit": "字形來源",
+  "source": "./font/sources.html",
+  "proofingMetrics": "./optical-metrics.json"
+}

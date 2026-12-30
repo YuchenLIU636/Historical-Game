@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>雁門・紙框試樣</title>
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body class="pd-page">
+  <header class="pd-header">
+    <a class="pd-brand" href="#"><span class="pd-seal">雁<br>門</span><span><small>歷史遊戲 · 美術試樣 01</small><h1>一紙，貫穿征途。</h1></span></a>
+    <p>非對話文字框 · 羊皮紙方案<br><span>獨立 Demo，等待你審閱。</span></p>
+  </header>
+  <main class="pd-shell">
+    <nav class="pd-nav" aria-label="文字框所在畫面"><h2>沿劇情查看</h2><div id="pd-navigation"></div><p class="pd-nav-note">畫面取自目前遊戲。<br>每張紙框沿用原有佔位。</p></nav>
+    <div class="pd-workspace">
+      <div class="pd-toolbar">
+        <div class="pd-view-heading"><small id="pd-counter"></small><h2 id="pd-title"></h2></div>
+        <div class="pd-modes" aria-label="顯示方案"><button data-mode="paper" aria-pressed="true">紙框試樣</button><button data-mode="original" aria-pressed="false">原版對照</button></div>
+      </div>
+      <div class="pd-viewport" id="pd-viewport"><div id="pd-stage" class="pd-stage" aria-label="1280 × 720 遊戲文字框預覽"><img class="pd-scene-image" id="pd-scene-image" alt=""><div id="pd-overlays"></div></div></div>
+      <div class="pd-underbar"><span>1280 × 720 · 等比預覽</span><label><input id="pd-guides" type="checkbox"> 顯示原尺寸</label><div><button id="pd-prev" aria-label="上一個畫面">←</button><button id="pd-next" aria-label="下一個畫面">→</button></div></div>
+      <p id="pd-description" class="pd-description"></p>
+      <p id="pd-status" class="pd-status" role="status">可切換原版對照，也可點選畫面中的紙框按鈕試看回饋。</p>
+      <section class="pd-specs"><div class="pd-spec-heading"><h2>此畫面的文字框</h2><span>位置與尺寸以遊戲座標計</span></div><div id="pd-frame-list"></div></section>
+    </div>
+  </main>
+  <footer class="pd-footer">
+    <div><h2>這次只看紙框。</h2><p>保留各處原本的形狀、尺寸、位置與文字層級。紙面上的字改用深墨棕，便於檢查可讀性。人物說話框、思考框不列入；沒有框的結算文字也不新增框。</p></div>
+    <details><summary>素材與實作記錄</summary><p>專案中未找到參考截圖所示的原始 PNG。這張試樣紙面是以你提供的截圖為參考，由 imagegen 製作的獨立透明底素材；使用九宮格延展，保留紙角與疊層紙邊。它不是素材庫中原檔的直接引用。</p><p><a href="./art/parchment-reference.png" target="_blank" rel="noopener">查看紙面素材</a> · <a href="./README.md">完整清單及說明</a> · <a href="../ui-showcase/index.html">上一套 UI 展示</a></p><code>public/parchment-demo/art/parchment-reference.png</code></details>
+  </footer>
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>

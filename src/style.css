@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #080a0e;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#game canvas {
+  display: block;
+  margin: 0 auto;
+}

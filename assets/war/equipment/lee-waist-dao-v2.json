@@ -1,0 +1,30 @@
+{
+  "generator": "built-in image_gen",
+  "sourceImage": "exec-444cccb8-1369-4dcd-9ab5-1e663e3ae992.png",
+  "canvasCrop": [
+    448,
+    112,
+    824,
+    1184
+  ],
+  "postProcessing": "Whole-object transparent canvas trim only; generated pixels and alpha preserved. No character or animation pixels edited.",
+  "originalArtPreserved": "assets/war/animations/lee-mounted-ride.png",
+  "attachmentIn640Frame": [
+    306,
+    328
+  ],
+  "assetAttachment": [
+    110,
+    318
+  ],
+  "assetCanvas": [
+    376,
+    1072
+  ],
+  "visibleSourceHeight": 1044,
+  "displayHeightIn640Frame": 96,
+  "design": "Sheathed straight ring-pommel dao; dark brown lacquer, leather hilt and belt tab, restrained brass fittings. Tilt toward horse tail.",
+  "historicalDesignReference": "https://www.metmuseum.org/art/collection/search/23352",
+  "scope": "Passive waist equipment only; no draw or attack animation.",
+  "placementRevision": "v2: actual left leather belt-tab tip anchors to the waist belt rather than anchoring the scabbard mouth on the thigh. Original dao image and v1 metadata retained."
+}

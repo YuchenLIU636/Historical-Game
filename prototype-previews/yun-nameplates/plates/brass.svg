@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="176" viewBox="0 0 64 176" fill="none">
+  <defs>
+    <linearGradient id="timber" x2="1" y2=".27">
+      <stop stop-color="#54261F"/><stop offset=".16" stop-color="#74362B"/>
+      <stop offset=".48" stop-color="#633028"/><stop offset=".8" stop-color="#582723"/><stop offset="1" stop-color="#3F211E"/>
+    </linearGradient>
+    <linearGradient id="brass" x1=".08" y1=".04" x2=".85" y2="1">
+      <stop stop-color="#E8C78D"/><stop offset=".32" stop-color="#C39A5F"/>
+      <stop offset=".69" stop-color="#9E733F"/><stop offset=".9" stop-color="#C59A61"/><stop offset="1" stop-color="#A1784A"/>
+    </linearGradient>
+    <g id="corner">
+      <path d="M0 2.5 2.5 0h16v4h-6l-1.6 2H7.1L5.4 8v4.3l-2 1.8v5.2H0z" fill="url(#brass)" stroke="#543B27" stroke-width=".9" stroke-linejoin="round"/>
+      <path d="M2.3 12V4.5l2.3-2.2h6.7" stroke="#F7D79D" stroke-width=".75"/>
+      <circle cx="4.6" cy="4.6" r="1.18" fill="#8D643D" stroke="#E0BB81" stroke-width=".55"/>
+    </g>
+    <g id="endwork" stroke-linejoin="round">
+      <path d="M0 0h5l3-3 3 3h4l3-3 3 3h5" stroke="#C5975D" stroke-width="1.1"/>
+      <path d="M9.5 2.7H12l1 1 1-1h2.5" stroke="#A6774F" stroke-width=".8"/>
+    </g>
+  </defs>
+  <path d="M7 7h50l3.3 3.4v153.2l-3.3 4H7l-3.3-3.7V10.4z" fill="#37211D" stroke="#251B19" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="6" y="8" width="52" height="157" rx="2.7" fill="#63372B" stroke="#AF7654" stroke-width="1.1"/>
+  <rect x="8.5" y="10.7" width="47" height="151.5" rx="2" fill="url(#timber)" stroke="#39211C" stroke-width="1.3"/>
+  <g stroke-linecap="round" fill="none">
+    <g opacity=".26" stroke="#AB6652" stroke-width=".75">
+      <path d="M13 15c4 27-4 47 0 76s-1 43 1 67m35-146c3 35-5 58-1 89s3 35 2 56"/>
+      <path d="M24 15c-1 14-4 34-1 50s2 30 0 45m11-90c1 25-4 47-1 66 1 11 4 20 4 30"/>
+    </g>
+    <path d="M10 16c5 21-2 58 1.5 84M45 37c-4 21 1.5 50-1 78s2 32 1.5 42M17 76c-1.1 5.7-1.6 16.5 0 29" stroke="#371918" stroke-width=".95" opacity=".34"/>
+  </g>
+  <rect x="10.6" y="13" width="42.8" height="147" rx="1" stroke="#B38454" stroke-width=".9" opacity=".8"/>
+  <use href="#corner" transform="translate(4.8 7.2)"/>
+  <use href="#corner" transform="translate(59.2 7.2) scale(-1 1)"/>
+  <use href="#corner" transform="translate(4.8 165.5) scale(1 -1)"/>
+  <use href="#corner" transform="translate(59.2 165.5) scale(-1)"/>
+  <use href="#endwork" transform="translate(19 24)"/>
+  <use href="#endwork" transform="translate(19 150) scale(1 -1)"/>
+</svg>

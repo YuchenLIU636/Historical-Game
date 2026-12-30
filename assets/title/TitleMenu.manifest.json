@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "scene": "TitleMenu",
+  "viewport": "1280x720",
+  "assets": [
+    {
+      "id": "tiance-lee",
+      "role": "Li Shimin, low sword guard",
+      "path": "assets/title/TianceLee.png",
+      "status": "in-game",
+      "technical": {
+        "dimensions": "1254x1254",
+        "frames": 1,
+        "alpha": true,
+        "anchor": "bottom-center",
+        "collision": false
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "OpenAI image_gen (built-in)",
+        "reference": "assets/3/LeeSoldier3.png",
+        "created_at": "2026-12-30",
+        "license": "Generated for this game. No separate external asset license supplied.",
+        "edits": "Original PNG. Layout and effects drawn at runtime in Phaser.",
+        "prompt_or_source_record": "Use case: identity-preserve. Re-pose the supplied PNG of LeeSoldier3, the original chibi Li Shimin in my Chinese historical watercolor game. ONE full-length hero illustration, isolated with true transparent alpha for the right third of a game title screen. Keep exactly his original cute face, black dot eyes with single white glints, angled black brows, rosy freckle cheeks, small mouth, black curled forelock, round charcoal helmet with the wing-like light gold edges and red horsehair crest. Keep his oversized head, compact body proportions, graphite-grey lamellar skirt armour, gold lion head pauldrons, twin gold disks, red neck ties, russet belt, red piping and black boots. Same charming hand-inked rough gouache edges, matte pigment texture, simple readable shapes. Make his expression determined, valiant and cool. A strong martial arts hero pose: a three-quarter view turned LEFT, looking towards screen left. In a stable wide left-facing lunge, one boot planted ahead and one boot braced behind, knees flexed, spine upright, twisted slightly at the waist. One hand firmly grips a single straight shining Chinese jian sword with a small bronze guard, blade projecting diagonally DOWN toward screen LEFT in a confident low sweeping guard, its point about shin height and fully visible, with one subtle warm highlight on the polished steel edge. The other arm is bent back, hand in a fist at the belt, anatomically clear. Rich crimson short cloak caught by a gust and billowing in a sweeping arc to screen RIGHT, red plume sweeping right too. A little amber rim light from the upper left. Keep it compact nearly square silhouette. Clear gap between boots. ONE sword only, no scabbard, no energy effects. Clean edges and a little transparent margin around every extremity including sword tip plume cape and soles. No floor, no shadow, no background, no brush backdrop, no title, no frame, no letters. Square aspect."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "tiance-dawn",
+      "role": "Chang’an at sunrise",
+      "path": "assets/title/TianceDawn.png",
+      "status": "in-game",
+      "technical": {
+        "dimensions": "1672x941",
+        "frames": 1,
+        "alpha": false,
+        "anchor": "center",
+        "collision": false
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "OpenAI image_gen (built-in)",
+        "created_at": "2026-12-30",
+        "license": "Generated for this game. No separate external asset license supplied.",
+        "edits": "Original PNG. Layout and effects drawn at runtime in Phaser.",
+        "prompt_or_source_record": "Use case: illustration-story. Create an exquisite panoramic WIDE LANDSCAPE 16:9 full-bleed painted BACKGROUND plate for a handmade Chinese historical adventure game. The illustration is the whole image, no writing or characters. Early Tang era at golden dawn, standing atop a high mountain overlook, surveying the great city of Chang'an. Imaginative classical ink linework and layered mineral pigments in soft watercolor on lightly textured rice paper, precise lively Chinese historical comic book background with enchanting GORGEOUS depth and crafted architecture. Color design is warm cream apricot high sky, luminous amber sunlight, vermilion silk, dark teal and deep ink-green rocks and pine, jade blue-green layered distant peaks with cream mists and a winding golden river. TOP FORTY-FIVE PERCENT is luminous warm light ivory open sky with thin long natural peach and pale yellow wind swept clouds confined to outer edges. In particular upper middle through top-center must be very light and empty for dark lettering to be added later. Tiny flock of flying black birds to the upper LEFT, bright pale gold sun disk at x=20%, y=38%. Frame far upper left edge sparingly with an elegant inked branch of an ancient pine, don't cover middle. Vista at mid-height: intricate imperial Chinese Sui/Tang gatehouse with upturned tile roofs and vermilion trim over a long fortification on the LEFT at x=17%, y=57%, looking down across thousands of old tiled roofs disappearing into the valley enveloped by ribbons of glowing mist and mountains. Several tall beautiful wind-swept scarlet war banners without symbols massed at lower LEFT edge, strong recognizable red fabric shapes. Some streaming mist. No battle or fire. Luminous and beautiful. LOWER foreground from bottom quarter with deep ink teal shaded grasses, gold tufts of silver grass, and weathered ledges. Reserve the LOWER CENTER for a text menu later so keep it QUIET, simple rich dark teal-blue beneath the valley fading to dark navy shadow at bottom. A flat broad warm dark stone ledge for a standing hero on LOWER RIGHT EDGE at y=93% with open misty valley backdrop behind it. No large foreground objects blocking this open space at right. Subtle autumn colours. Clear atmospheric layers, awe and adventure, warm sunlight glancing off roofs. No figures anywhere, no people, no swords, no logos, no symbols, no words, no lettering, no graphic layout, no panels, no text or UI, no borders."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "tiance-ink",
+      "role": "天策上將 and 李世民 brush lettering",
+      "path": "assets/title/TianceInk.png",
+      "status": "in-game",
+      "technical": {
+        "dimensions": "1983x793",
+        "frames": 1,
+        "alpha": true,
+        "anchor": "top-center",
+        "collision": false
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "OpenAI image_gen (built-in)",
+        "created_at": "2026-12-30",
+        "license": "Generated for this game. No separate external asset license supplied.",
+        "edits": "Original PNG. Layout and effects drawn at runtime in Phaser.",
+        "prompt_or_source_record": "Use case: logo-brand. A custom monumental Chinese ink calligraphy title mark, isolated as BLACK INK on TRANSPARENT ALPHA. Wide landscape 2.5:1 aspect canvas, horizontal arrangement. Draw EXACTLY these seven traditional Chinese characters across two clearly separated lines, no other glyphs. Top line: \"天策上將\" in FOUR very large characters left to right ACROSS the entire width. Bottom line: \"李世民\" centered, the three characters are HALF the height of the main characters, around 37 percent of total width, with a clear band of transparent air above them. Do not include quotes or punctuation. Check the traditional character 將, all characters legible. A master calligrapher's GRIPPING HEROIC action brush logotype, powerful hand-written running script 行書, thick, sweeping, bold irregular energetic black strokes with tapered tips, evocative flying-white dry brush streaks revealing transparency, natural rhythm, balanced sweeping long strokes, very rich black interiors and just a few tiny splashes. Strong dense silhouettes, beautifully composed original handcrafted Chinese martial historical epic game title. Use authentic Chinese brush calligraphy. Flat near-black pigment only. Complete mark contained on canvas, all brush strokes fully inside edges with a little transparent border. No frame, no underline or rules, no seal, no stamps, no translations, no other writing, no gradients, no colored effects, no drop shadow, no paper, no background of any sort."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    }
+  ],
+  "lettering": {
+    "path": "assets/title/TianceKai.woff",
+    "reference": "chu-font-demo/font/FZOuYXKSJF.ttf",
+    "source": "Local font subset made using fontTools. Maps 閱 to the source font’s traditional variant 閲. Retains source font terms.",
+    "characters": "天策上將李世民遊戲檔案操作說明開始唐此卷待續以隋末初的歷史變遷為背景，跟隨少年腳步走進那段群雄並起、下逐鹿風雲歲月。從雁門之圍到晉陽兵入軍旅大肇建玩家透過劇情體驗與互動挑戰親身參重要事件見證一代帝王成長程沉浸真實基礎現時貌結合探索鬥略讓輔助創運用人工智慧技術場角色及視覺內容寓教於樂知識融在中認項目類型冒險核心物形式部署平台電腦網頁端語言繁文壹簡介貳特本資料 AI2DPC常規選擇句快滑鼠點擊右方向鍵或空格畫面移左防守揮砍直刺弓箭按蓄力鬆放新覆蓋前度確定嗎？返回繼單闖關功！閉當主儲存退出第查看則和盤恭喜你完四後卡持發…請仔細閱再"
+  }
+}

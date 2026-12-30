@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>李世民 · 馬上劍招</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f1e8;
+      --ink: #28241f;
+      --line: #d5cbbc;
+      --wine: #73392f;
+      --serif: "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }
+    main { width: min(1520px, 100%); margin: auto; padding: clamp(20px, 4.3vw, 76px); }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 18px; }
+    h1, h2 { margin: 0; font-family: var(--serif); }
+    h1 { font-size: clamp(28px, 4.5vw, 60px); font-weight: 680; letter-spacing: .04em; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 20px 0 26px; }
+    button, select { font: inherit; min-height: 40px; border: 1px solid #c4b7a5; border-radius: 5px; padding: 7px 14px; background: #fbf9f4; color: var(--ink); cursor: pointer; }
+    button:hover:enabled, select:hover { border-color: var(--wine); }
+    :focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
+    button:disabled, select:disabled { opacity: .45; cursor: wait; }
+    #play { background: var(--wine); color: #fff8ea; border-color: var(--wine); min-width: 80px; }
+    label { margin-left: 9px; font-size: .9rem; color: #5c5146; }
+    .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,2.2vw,34px); }
+    article { min-width: 0; }
+    .stage { display: grid; place-items: center; aspect-ratio: 1.14; border: 1px solid var(--line); background: #fbfaf6; overflow: hidden; border-radius: 5px; }
+    canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .caption { display: flex; align-items: baseline; gap: 8px; justify-content: space-between; padding: 14px 0 11px; border-bottom: 1px solid var(--line); }
+    h2 { font-size: clamp(21px, 2.2vw, 32px); }
+    a { font-size: 13px; color: var(--wine); text-underline-offset: 3px; }
+    .foot { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-top: 9px; color: #60564d; font-size: 13px; }
+    .counter { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    @media (max-width: 780px) {
+      main { max-width: 600px; }
+      .cards { grid-template-columns: 1fr; gap: 28px; }
+      .controls { margin: 14px 0 20px; }
+      label { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>李世民 · 馬上劍招</h1></header>
+    <div class="controls" aria-label="動畫播放控制">
+      <button id="play" disabled>暫停</button>
+      <button id="step" disabled>下一幀</button>
+      <button id="restart" disabled>從頭播放</button>
+      <label for="speed">速度</label>
+      <select id="speed" disabled>
+        <option value="1">原速</option>
+        <option value=".5">半速</option>
+        <option value=".25">四分之一速</option>
+      </select>
+    </div>
+    <section class="cards" aria-label="三段動作預覽"></section>
+    <template id="card">
+      <article>
+        <div class="stage"><canvas width="590" height="516"></canvas></div>
+        <div class="caption"><h2></h2><a class="gif">開啟動圖 ↗</a></div>
+        <div class="foot"><span class="beat"></span><span class="counter">載入中…</span></div>
+      </article>
+    </template>
+  </main>
+  <script type="module">
+    const actions = [
+      { id: 'slash', title: '拔劍前砍', beats: ['策馬', '拔劍', '舉劍', '前砍', '收劍'] },
+      { id: 'thrust', title: '拔劍前刺', beats: ['策馬', '拔劍', '蓄勢', '前刺', '收劍'] },
+      { id: 'guard', title: '舉劍斜擋', beats: ['策馬', '拔劍', '舉劍', '斜劍格擋', '收劍'] }
+    ];
+    const cards = document.querySelector('.cards');
+    const play = document.querySelector('#play');
+    const step = document.querySelector('#step');
+    const restart = document.querySelector('#restart');
+    const speed = document.querySelector('#speed');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let playing = !reducedMotion;
+    let rate = Number(speed.value);
+    let lastTime;
+    const loaded = [];
+
+    function paint(state) {
+      const frame = state.frame;
+      const { frameWidth, frameHeight, columns, frameCount } = state.info;
+      const { canvas, ctx } = state;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      // Use one fixed view for all frames and poses so the rider never shifts with the crop.
+      ctx.drawImage(state.sheet, (frame % columns) * frameWidth + 40,
+        Math.floor(frame / columns) * frameHeight + 52,
+        canvas.width, canvas.height, 0, 0, canvas.width, canvas.height);
+      state.counter.textContent = String(frame + 1).padStart(2, '0') + ' / ' + frameCount;
+      const beat = frame === 0 || frame === 13 ? 0 : frame < 4 ? 1 : frame < 7 ? 2 : frame < 11 ? 3 : 4;
+      state.beat.textContent = state.action.beats[beat];
+    }
+
+    async function load(action) {
+      const fragment = document.querySelector('#card').content.cloneNode(true);
+      const canvas = fragment.querySelector('canvas');
+      const counter = fragment.querySelector('.counter');
+      const beat = fragment.querySelector('.beat');
+      fragment.querySelector('h2').textContent = action.title;
+      canvas.setAttribute('aria-label', '李世民' + action.title + '逐幀預覽');
+      const gif = fragment.querySelector('.gif');
+      gif.href = './' + action.id + '/preview.gif';
+      gif.setAttribute('aria-label', '開啟' + action.title + ' GIF 動圖');
+      cards.append(fragment);
+      try {
+        const base = './' + action.id + '/';
+        const response = await fetch(base + 'manifest.json');
+        if (!response.ok) throw Error('manifest ' + response.status);
+        const info = await response.json();
+        const sheet = new Image();
+        sheet.src = base + info.spritesheet;
+        await sheet.decode();
+        const state = { action, info, sheet, canvas, ctx: canvas.getContext('2d'), counter, beat, frame: 0, elapsed: 0 };
+        loaded.push(state);
+        paint(state);
+      } catch (error) {
+        counter.textContent = '載入失敗，請重新整理';
+        console.error(action.id, error);
+      }
+    }
+
+    function setPlaying(value) {
+      playing = value;
+      play.textContent = playing ? '暫停' : '播放';
+      lastTime = undefined;
+    }
+    play.addEventListener('click', () => setPlaying(!playing));
+    step.addEventListener('click', () => {
+      setPlaying(false);
+      for (const s of loaded) {
+        s.frame = (s.frame + 1) % s.info.frameCount;
+        s.elapsed = 0;
+        paint(s);
+      }
+    });
+    restart.addEventListener('click', () => {
+      for (const s of loaded) { s.frame = 0; s.elapsed = 0; paint(s); }
+      setPlaying(true);
+    });
+    speed.addEventListener('change', () => { rate = Number(speed.value); lastTime = undefined; });
+    document.addEventListener('visibilitychange', () => { lastTime = undefined; });
+    function tick(time) {
+      if (playing && !document.hidden && lastTime !== undefined) {
+        const dt = (time - lastTime) * rate;
+        for (const s of loaded) {
+          s.elapsed = (s.elapsed + dt) % s.info.cycleDurationMs;
+          const before = s.frame;
+          while (s.elapsed >= s.info.frameDurationsMs[s.frame]) {
+            s.elapsed -= s.info.frameDurationsMs[s.frame];
+            s.frame = (s.frame + 1) % s.info.frameCount;
+          }
+          if (s.frame !== before) paint(s);
+        }
+      }
+      lastTime = time;
+      requestAnimationFrame(tick);
+    }
+    await Promise.all(actions.map(load));
+    if (loaded.length) {
+      for (const control of [play, step, restart, speed]) control.disabled = false;
+      setPlaying(playing);
+      requestAnimationFrame(tick);
+    }
+  </script>
+</body>
+</html>

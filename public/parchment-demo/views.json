@@ -1,0 +1,744 @@
+[
+  {
+    "id": "recruitment",
+    "title": "長安招兵",
+    "group": "序章與出征",
+    "source": "src/scenes/RecruitmentScene.js",
+    "original": "scenes/recruitment/original.png",
+    "clean": "scenes/recruitment/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "招兵與參軍問題",
+        "x": 360,
+        "y": 254,
+        "w": 510,
+        "h": 196,
+        "radius": 10,
+        "interactive": false
+      },
+      {
+        "label": "是",
+        "x": 502,
+        "y": 496,
+        "w": 104,
+        "h": 60,
+        "radius": 7,
+        "interactive": true,
+        "next": "history"
+      },
+      {
+        "label": "否",
+        "x": 624,
+        "y": 496,
+        "w": 104,
+        "h": 60,
+        "radius": 7,
+        "interactive": true
+      }
+    ],
+    "texts": [
+      {
+        "x": 411,
+        "y": 293.3569984436035,
+        "w": 408,
+        "h": 33.28600311279297,
+        "text": "大業十一年，朝廷大量募兵",
+        "src": "scenes/recruitment/text-0.png"
+      },
+      {
+        "x": 496,
+        "y": 378.3569984436035,
+        "w": 238,
+        "h": 33.28600311279297,
+        "text": "是否選擇參軍？",
+        "src": "scenes/recruitment/text-1.png"
+      },
+      {
+        "x": 540.5,
+        "y": 512.7834997177124,
+        "w": 27,
+        "h": 26.433000564575195,
+        "text": "是",
+        "src": "scenes/recruitment/text-2.png"
+      },
+      {
+        "x": 662.5,
+        "y": 512.7834997177124,
+        "w": 27,
+        "h": 26.433000564575195,
+        "text": "否",
+        "src": "scenes/recruitment/text-3.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "history",
+    "title": "歷史背景介紹",
+    "group": "序章與出征",
+    "source": "src/scenes/OpeningWar.js",
+    "original": "scenes/history/original.png",
+    "clean": "scenes/history/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "歷史旁白",
+        "x": 130,
+        "y": 220,
+        "w": 1020,
+        "h": 264,
+        "radius": 8,
+        "interactive": false
+      },
+      {
+        "label": "點擊進入關卡",
+        "x": 475,
+        "y": 596,
+        "w": 330,
+        "h": 72,
+        "radius": 8,
+        "interactive": true,
+        "next": "chapter-title"
+      }
+    ],
+    "texts": [
+      {
+        "x": 181,
+        "y": 304.3569984436035,
+        "w": 918,
+        "h": 33.28600311279297,
+        "text": "大業十一年，隋煬帝楊廣在巡幸北塞時，突厥始畢可汗率十萬",
+        "src": "scenes/history/text-0.png"
+      },
+      {
+        "x": 283,
+        "y": 366.3569984436035,
+        "w": 714,
+        "h": 33.28600311279297,
+        "text": "大軍密謀襲擊聖駕。此時十萬大軍圍城於雁門。",
+        "src": "scenes/history/text-1.png"
+      },
+      {
+        "x": 560,
+        "y": 619.7624998092651,
+        "w": 160,
+        "h": 24.475000381469727,
+        "text": "點擊進入關卡",
+        "src": "scenes/history/text-2.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "chapter-title",
+    "title": "第一關 · 標題框",
+    "group": "序章與出征",
+    "source": "src/scenes/Level1.js",
+    "original": "scenes/chapter-title/original.png",
+    "clean": "scenes/chapter-title/clean.png",
+    "description": "標題原本有 700 × 180 的描邊框；以同一範圍試套紙面，保留標題的字級與中心位置。",
+    "panels": [
+      {
+        "x": 290,
+        "y": 270,
+        "radius": 8,
+        "w": 700,
+        "h": 180,
+        "label": "第一關標題框"
+      }
+    ],
+    "texts": [
+      {
+        "x": 437.5,
+        "y": 336.5039978027344,
+        "w": 405,
+        "h": 46.99200439453125,
+        "text": "第一關：雁門之圍",
+        "src": "scenes/chapter-title/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "wall-narration",
+    "title": "雁門城牆 · 旁白",
+    "group": "序章與出征",
+    "source": "src/scenes/YanmenWall.js",
+    "original": "scenes/wall-narration/original.png",
+    "clean": "scenes/wall-narration/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "城牆旁白",
+        "x": 231,
+        "y": 652,
+        "w": 818,
+        "h": 52,
+        "radius": 7,
+        "interactive": false
+      }
+    ],
+    "texts": [
+      {
+        "x": 263,
+        "y": 662.2729988098145,
+        "w": 754,
+        "h": 31.454002380371094,
+        "text": "此時隋煬帝車駕正在雁門，官軍不敵，隋煬帝被圍困在雁門城中。",
+        "src": "scenes/wall-narration/text-0.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "wall-rescue",
+    "title": "皇帝求援 · 出征",
+    "group": "序章與出征",
+    "source": "src/scenes/wallRescuePrompt.js",
+    "original": "scenes/wall-rescue/original.png",
+    "clean": "scenes/wall-rescue/clean.png",
+    "description": "沿用原畫面的框體大小、文字位置與字級，試套暖米色疊層紙面。",
+    "panels": [
+      {
+        "label": "隨軍出征",
+        "x": 365,
+        "y": 345,
+        "w": 550,
+        "h": 100,
+        "radius": 8,
+        "interactive": true,
+        "next": "camp-target"
+      }
+    ],
+    "texts": [
+      {
+        "x": 397,
+        "y": 377.3149995803833,
+        "w": 330,
+        "h": 35.3700008392334,
+        "text": "收到皇帝求援，隨軍出征",
+        "src": "scenes/wall-rescue/text-0.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 737.1967213114754,
+        "y": 254.08196721311478,
+        "w": 196.72131147540995,
+        "h": 196.72131147540986,
+        "src": "art/Sui.png",
+        "alt": "隋煬帝人像"
+      }
+    ]
+  },
+  {
+    "id": "camp-target",
+    "title": "軍營 · 目標提示",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampOutIntro.js:addTargetMarkerAndPrompt",
+    "original": "scenes/camp/camp-target/original.png",
+    "clean": "scenes/camp/camp-target/clean.png",
+    "description": "保留原本的紅色地標與指引箭頭，只替換目標文字框的背景。",
+    "panels": [
+      {
+        "x": 574.1823347649726,
+        "y": 344.82854688618465,
+        "w": 196,
+        "h": 40,
+        "radius": 8,
+        "label": "目標位置提示框"
+      }
+    ],
+    "texts": [
+      {
+        "text": "請走到目標點位",
+        "x": 616.1823347649726,
+        "y": 356.9965461537628,
+        "w": 112,
+        "h": 15.66400146484375,
+        "originalBounds": {
+          "x": 616.1823347649726,
+          "y": 356.9965461537628,
+          "w": 112,
+          "h": 15.66400146484375
+        },
+        "fontSize": "16px",
+        "src": "scenes/camp/camp-target/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-entry",
+    "title": "軍營 · 進帳按鈕",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampOutIntro.js:showTentEntryButton",
+    "original": "scenes/camp/camp-entry/original.png",
+    "clean": "scenes/camp/camp-entry/clean.png",
+    "description": "保持雲定興思考框原樣，試看他左側進帳按鈕的紙面效果。",
+    "panels": [
+      {
+        "x": 887.0545454545454,
+        "y": 623.0945454545455,
+        "w": 188,
+        "h": 48,
+        "radius": 8,
+        "label": "按空格進帳",
+        "interactive": true,
+        "next": "camp-hint"
+      }
+    ],
+    "texts": [
+      {
+        "text": "按空格進帳",
+        "x": 931.0545654296875,
+        "y": 637.3045425415039,
+        "w": 100,
+        "h": 19.580001831054688,
+        "originalBounds": {
+          "x": 931.0545654296875,
+          "y": 637.3045425415039,
+          "w": 100,
+          "h": 19.580001831054688
+        },
+        "fontSize": "20px",
+        "src": "scenes/camp/camp-entry/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-hint",
+    "title": "帳內 · 交談提示",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampInScene.js:createConversationHint",
+    "original": "scenes/camp/camp-hint/original.png",
+    "clean": "scenes/camp/camp-hint/clean.png",
+    "description": "左下角提示框沿用原版的 264 × 88 範圍與兩行文字位置。",
+    "panels": [
+      {
+        "x": 16,
+        "y": 616,
+        "w": 264,
+        "h": 88,
+        "radius": 8,
+        "label": "交談操作提示"
+      }
+    ],
+    "texts": [
+      {
+        "text": "提示：請走到雲定興將軍面前",
+        "x": 31,
+        "y": 638.3779983520508,
+        "w": 234,
+        "h": 21.62200164794922,
+        "originalBounds": {
+          "x": 31,
+          "y": 638.3779983520508,
+          "w": 234,
+          "h": 21.62200164794922
+        },
+        "fontSize": "18px",
+        "src": "scenes/camp/camp-hint/text-0.png"
+      },
+      {
+        "text": "進行交談",
+        "x": 112,
+        "y": 660,
+        "w": 72,
+        "h": 21.62200164794922,
+        "originalBounds": {
+          "x": 112,
+          "y": 660,
+          "w": 72,
+          "h": 21.62200164794922
+        },
+        "fontSize": "18px",
+        "src": "scenes/camp/camp-hint/text-1.png"
+      }
+    ]
+  },
+  {
+    "id": "camp-advice",
+    "title": "帳內 · 獻策按鈕",
+    "group": "夜探軍營",
+    "source": "src/scenes/CampInScene.js:showAdvicePrompt",
+    "original": "scenes/camp/camp-advice/original.png",
+    "clean": "scenes/camp/camp-advice/clean.png",
+    "description": "保留原場景的虛化與暗色覆層，中央按鈕套用相同紙面。",
+    "panels": [
+      {
+        "x": 390,
+        "y": 308,
+        "w": 500,
+        "h": 104,
+        "radius": 10,
+        "label": "點擊／空格給將軍獻策",
+        "interactive": true
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格給將軍獻策",
+        "x": 500,
+        "y": 342.29399967193604,
+        "w": 280,
+        "h": 35.41200065612793,
+        "originalBounds": {
+          "x": 500,
+          "y": 342.29399967193604,
+          "w": 280,
+          "h": 35.41200065612793
+        },
+        "fontSize": "28px",
+        "src": "scenes/camp/camp-advice/text-0.png"
+      }
+    ]
+  },
+  {
+    "id": "battle-start",
+    "title": "戰鬥一 · 開始",
+    "group": "戰鬥一",
+    "source": "src/scenes/battlePursuitPrompt.js / battleHudElements.js",
+    "original": "scenes/battle-start/original.png",
+    "clean": "scenes/battle-start/clean.png",
+    "description": "在原來的暫停與虛化畫面上比較紙框，沿用原有文字與按鈕排列。",
+    "panels": [
+      {
+        "x": 482,
+        "y": 325,
+        "w": 316,
+        "h": 70,
+        "radius": 0,
+        "label": "點擊／空格開始戰鬥",
+        "interactive": true,
+        "next": "battle-dodge"
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格開始戰鬥",
+        "x": 514,
+        "y": 342.29399967193604,
+        "w": 252,
+        "h": 35.41200065612793,
+        "src": "scenes/battle-start/text-0.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "battle-dodge",
+    "title": "躲避敵軍 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleDodgeHud.js",
+    "original": "scenes/hud/battle-dodge/original.png",
+    "clean": "scenes/hud/battle-dodge/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 489.5,
+        "y": 16,
+        "w": 301,
+        "h": 68,
+        "radius": 9,
+        "label": "躲避敵軍 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 520.5,
+        "y": 29.567500114440918,
+        "w": 29,
+        "h": 20.864999771118164,
+        "text": "W/S",
+        "src": "scenes/hud/battle-dodge/text-0.png"
+      },
+      {
+        "x": 565.5,
+        "y": 26.230998992919922,
+        "w": 201,
+        "h": 27.538002014160156,
+        "text": "躲避敵軍攻擊｜00:10",
+        "src": "scenes/hud/battle-dodge/text-1.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-dodge/foreground.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "id": "battle-weapon",
+    "title": "戰鬥一 · 選擇武器",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleCounterHud.js",
+    "original": "scenes/battle-weapon/original.png",
+    "clean": "scenes/battle-weapon/clean.png",
+    "description": "保留上方反擊文字與原有位置，只展示下方武器選擇小紙框；移除外層大框與內部分隔線。",
+    "panels": [
+      {
+        "x": 522,
+        "y": 318,
+        "w": 236,
+        "h": 132,
+        "radius": 7,
+        "label": "點擊選擇武器",
+        "interactive": true,
+        "next": "battle-counter"
+      }
+    ],
+    "texts": [
+      {
+        "text": "敵軍正在撤退，趁現在反擊！",
+        "x": 471,
+        "y": 268.27299880981445,
+        "w": 338,
+        "h": 31.454002380371094,
+        "src": "scenes/battle-weapon/text-0.png"
+      },
+      {
+        "text": "弓箭（五箭）",
+        "x": 574,
+        "y": 368.2309989929199,
+        "w": 132,
+        "h": 27.538002014160156,
+        "src": "scenes/battle-weapon/text-1.png"
+      },
+      {
+        "text": "點擊選擇武器",
+        "x": 589,
+        "y": 418.67849922180176,
+        "w": 102,
+        "h": 22.643001556396484,
+        "src": "scenes/battle-weapon/text-2.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 629.6730290456431,
+        "y": 295,
+        "w": 20.653941908713694,
+        "h": 102,
+        "angle": 90,
+        "src": "art/lee-back-bow-v1.png",
+        "alt": "李世民的弓"
+      }
+    ]
+  },
+  {
+    "id": "battle-counter",
+    "title": "弓箭反擊 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleCounterHud.js",
+    "original": "scenes/hud/battle-counter/original.png",
+    "clean": "scenes/hud/battle-counter/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 350,
+        "y": 16,
+        "w": 580,
+        "h": 75,
+        "radius": 9,
+        "label": "弓箭反擊 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 374,
+        "y": 26.230998992919922,
+        "w": 88,
+        "h": 27.538002014160156,
+        "text": "弓箭反擊",
+        "src": "scenes/hud/battle-counter/text-0.png"
+      },
+      {
+        "x": 488,
+        "y": 29.567500114440918,
+        "w": 29,
+        "h": 20.864999771118164,
+        "text": "W/S",
+        "src": "scenes/hud/battle-counter/text-1.png"
+      },
+      {
+        "x": 533,
+        "y": 28.18899917602539,
+        "w": 72,
+        "h": 23.62200164794922,
+        "text": "調整站位",
+        "src": "scenes/hud/battle-counter/text-2.png"
+      },
+      {
+        "x": 621,
+        "y": 29.567500114440918,
+        "w": 46,
+        "h": 20.864999771118164,
+        "text": "SPACE",
+        "src": "scenes/hud/battle-counter/text-3.png"
+      },
+      {
+        "x": 683,
+        "y": 28.18899917602539,
+        "w": 162,
+        "h": 23.62200164794922,
+        "text": "長按蓄力・鬆開放箭",
+        "src": "scenes/hud/battle-counter/text-4.png"
+      },
+      {
+        "x": 864,
+        "y": 27.209999084472656,
+        "w": 42,
+        "h": 25.580001831054688,
+        "text": "00:15",
+        "src": "scenes/hud/battle-counter/text-5.png"
+      },
+      {
+        "x": 405,
+        "y": 59.167999267578125,
+        "w": 64,
+        "h": 21.66400146484375,
+        "text": "剩餘箭數",
+        "src": "scenes/hud/battle-counter/text-6.png"
+      },
+      {
+        "x": 703,
+        "y": 59.167999267578125,
+        "w": 32,
+        "h": 21.66400146484375,
+        "text": "蓄力",
+        "src": "scenes/hud/battle-counter/text-7.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-counter/foreground.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "id": "battle-reinforcements",
+    "title": "戰鬥一 · 援軍",
+    "group": "戰鬥一",
+    "source": "src/scenes/Battle1.js / battleHudElements.js",
+    "original": "scenes/battle-reinforcements/original.png",
+    "clean": "scenes/battle-reinforcements/clean.png",
+    "description": "保留援軍旁原本的標題與按鈕位置，只套用同尺寸紙面。",
+    "panels": [
+      {
+        "x": 577.9878504672897,
+        "y": 193.0628504672897,
+        "w": 153,
+        "h": 52.5,
+        "radius": 0,
+        "label": "點擊／空格",
+        "interactive": true,
+        "next": "battle-sortie"
+      }
+    ],
+    "texts": [
+      {
+        "text": "點擊／空格",
+        "x": 601.9878540039062,
+        "y": 206.03335070610046,
+        "w": 105,
+        "h": 26.559000492095947,
+        "src": "scenes/battle-reinforcements/text-0.png"
+      }
+    ],
+    "decorations": []
+  },
+  {
+    "id": "battle-sortie",
+    "title": "隨援軍出擊 · 戰鬥資訊",
+    "group": "戰鬥一",
+    "source": "src/scenes/BattleSortieHud.js",
+    "original": "scenes/hud/battle-sortie/original.png",
+    "clean": "scenes/hud/battle-sortie/clean.png",
+    "description": "沿用原本 HUD 的實測寬度、文字位置、按鍵圖示與資訊條；主框試套相同紙面。",
+    "panels": [
+      {
+        "x": 391.5,
+        "y": 16,
+        "w": 497,
+        "h": 68,
+        "radius": 9,
+        "label": "隨援軍出擊 · 戰鬥資訊"
+      }
+    ],
+    "texts": [
+      {
+        "x": 415.5,
+        "y": 26.230998992919922,
+        "w": 110,
+        "h": 27.538002014160156,
+        "text": "隨援軍出擊",
+        "src": "scenes/hud/battle-sortie/text-0.png"
+      },
+      {
+        "x": 544.5,
+        "y": 27.209999084472656,
+        "w": 42,
+        "h": 25.580001831054688,
+        "text": "00:15",
+        "src": "scenes/hud/battle-sortie/text-1.png"
+      },
+      {
+        "x": 602.5,
+        "y": 29.567500114440918,
+        "w": 65,
+        "h": 20.864999771118164,
+        "text": "W/A/S/D",
+        "src": "scenes/hud/battle-sortie/text-2.png"
+      },
+      {
+        "x": 683.5,
+        "y": 28.18899917602539,
+        "w": 36,
+        "h": 23.62200164794922,
+        "text": "移動",
+        "src": "scenes/hud/battle-sortie/text-3.png"
+      },
+      {
+        "x": 735.5,
+        "y": 29.567500114440918,
+        "w": 41,
+        "h": 20.864999771118164,
+        "text": "K/L/J",
+        "src": "scenes/hud/battle-sortie/text-4.png"
+      },
+      {
+        "x": 792.5,
+        "y": 28.18899917602539,
+        "w": 72,
+        "h": 23.62200164794922,
+        "text": "近身拼殺",
+        "src": "scenes/hud/battle-sortie/text-5.png"
+      }
+    ],
+    "decorations": [
+      {
+        "type": "image",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "src": "scenes/hud/battle-sortie/foreground.png",
+        "alt": ""
+      }
+    ]
+  }
+]

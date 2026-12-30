@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "imperial-yang-you",
+      "role": "Seated Yang You in the imperial audience",
+      "path": "assets/4/YangYouSeated.png",
+      "status": "in-game",
+      "technical": {
+        "dimensions": "1024x1536",
+        "frames": 1,
+        "alpha": true,
+        "anchor": "bottom-center",
+        "collision": false
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "OpenAI image_gen (built-in)",
+        "reference": "assets/4/代王楊侑.jpg",
+        "created_at": "2026-12-30",
+        "license": "Generated for this game using the existing project reference. No separate third-party asset license supplied.",
+        "edits": "Original PNG. Framed at runtime in Phaser.",
+        "prompt_or_source_record": "Use case: identity-preserve. Edit the supplied 代王楊侑.jpg character from this hand-painted Chinese historical chibi game. Produce one single transparent PNG character sprite. Preserve the SAME young prince, EXACT hair shape, two curled locks and bangs, large black dot eyes with solemn expression and freckled blush, soft round cheeks, unique tall split black crown with grey loops and vermilion ties, black-grey long robe with pink crossed collar and vermilion under-collar and red trim. Preserve restrained ink linework, paper texture, hand-painted simple pastel look and proportions. Change only the pose from standing to SEATED UPRIGHT FRONTALLY on an invisible elevated royal chair at court. Torso upright, both knees bent toward viewer side by side, lower legs dropping vertically, small black cloth shoes side-by-side just visible below the dark robe with its red hem. Both small hands rest calmly on the knees inside the draped sleeves. Soft folds and clear foreshortening around the two bent knees so he is visibly sitting. No cross-legged pose, no kneeling, no standing. Centered full body crown through shoes including complete edges, ample transparent margin, portrait orientation. Isolate just the prince. NO furniture, NO throne, no ground, cast shadow, scenery, black background, text, checkerboard, decoration or UI. The throne will come from the game background."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "tang-court",
+      "role": "Three civil ministers and three military officers at the coronation",
+      "path": "assets/4/TangCourt.png",
+      "status": "in-game",
+      "technical": {
+        "dimensions": "1254x1254",
+        "frames": 6,
+        "alpha": true,
+        "anchor": "bottom-center",
+        "collision": false
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "OpenAI image_gen (built-in)",
+        "reference": "assets/4/ImperialHerald.png",
+        "created_at": "2026-12-30",
+        "license": "Generated for this game using the existing project reference. No separate third-party asset license supplied.",
+        "edits": "Original PNG. Framed at runtime in Phaser.",
+        "prompt_or_source_record": "Use case: illustration-story. One transparent game sprite atlas of SIX different ADULT courtiers in the early Tang court of China, for a coronation. Use the supplied herald as a STYLE REFERENCE ONLY. Preserve its charming Chinese brush and soft ink watercolor, slim standing chibi ADULT figures three heads high, round heads with natural black eyes, small mouths, clean dark contours, subtle painted paper grain, gentle warm palette, restrained folds and shading. This is a cut-apart sprite sheet. STRICT 3 columns x 2 rows uniform grid, six equal invisible cells, all figures isolated, ample fully transparent gutters both directions. Each person is standing upright FULL LENGTH with nothing clipped from hats through black shoes, equally sized on their own cell baselines. TOP ROW three unique civil ministers in three-quarter profile ALL LOOKING and facing to screen RIGHT, respectful gaze, holding vertical ivory court tablets (hu) in both hands at chest. Wearing soft black Tang futou official caps with short drooping ties, round-neck ankle-length broad-sleeved robes, leather belts with golden plaques, black boots. First in deep red with short moustache, second in plum purple with long grey beard and grey eyebrows, third in muted jade green with narrow goatee. BOTTOM ROW three unique military court officers in three-quarter profile ALL LOOKING and facing screen LEFT, solemn clasped hands in salute, no weapons. Early Tang dark lamellar armor, shoulder guards and small round gilt chest mirrors, restrained warm gold accents, iron helmets with modest red horsehair tufts, each with different facial hair, faces and ages. One russet accents with dark beard, one blue-black with a clean face, one deep crimson with grey moustache. ONLY these six separate single standing people. NO scrolls, NO winged Song-dynasty hat, NO European or fantasy elements. No scenery, ground, shadows, lighting effects, backdrop, frame lines, letters, lettering, labels, watermark, checkerboard or UI. Transparent PNG, square aspect."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    }
+  ]
+}

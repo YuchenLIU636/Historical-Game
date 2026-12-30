@@ -1,0 +1,10 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="peachFace" x1="64" y1="34" x2="64" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFEAD9"/>
+      <stop offset="1" stop-color="#FFDDC0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="34" width="120" height="60" rx="30" fill="url(#peachFace)" stroke="#C97F4A" stroke-width="3"/>
+  <ellipse cx="64" cy="47" rx="42" ry="9" fill="#FFFFFF" opacity="0.22"/>
+</svg>

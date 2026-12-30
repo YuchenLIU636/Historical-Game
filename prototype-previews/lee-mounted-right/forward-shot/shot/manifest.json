@@ -1,0 +1,1222 @@
+{
+  "id": "lee-mounted-forward-shot",
+  "label": "李世民・策馬向前放箭",
+  "status": "independent-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png",
+    "assets/Lee/LeeArrow.jpeg",
+    "assets/war/Arrow.png"
+  ],
+  "baseline": "../../../../assets/war/animations/lee-mounted-ride-v5-horseright.png",
+  "frameWidth": 864,
+  "frameHeight": 640,
+  "canvas": [
+    864,
+    640
+  ],
+  "columns": 8,
+  "rows": 7,
+  "frameCount": 51,
+  "frames": [
+    "fullframe/lee-mounted-forward-shot_00.png",
+    "fullframe/lee-mounted-forward-shot_01.png",
+    "fullframe/lee-mounted-forward-shot_02.png",
+    "fullframe/lee-mounted-forward-shot_03.png",
+    "fullframe/lee-mounted-forward-shot_04.png",
+    "fullframe/lee-mounted-forward-shot_05.png",
+    "fullframe/lee-mounted-forward-shot_06.png",
+    "fullframe/lee-mounted-forward-shot_07.png",
+    "fullframe/lee-mounted-forward-shot_08.png",
+    "fullframe/lee-mounted-forward-shot_09.png",
+    "fullframe/lee-mounted-forward-shot_10.png",
+    "fullframe/lee-mounted-forward-shot_11.png",
+    "fullframe/lee-mounted-forward-shot_12.png",
+    "fullframe/lee-mounted-forward-shot_13.png",
+    "fullframe/lee-mounted-forward-shot_14.png",
+    "fullframe/lee-mounted-forward-shot_15.png",
+    "fullframe/lee-mounted-forward-shot_16.png",
+    "fullframe/lee-mounted-forward-shot_17.png",
+    "fullframe/lee-mounted-forward-shot_18.png",
+    "fullframe/lee-mounted-forward-shot_19.png",
+    "fullframe/lee-mounted-forward-shot_20.png",
+    "fullframe/lee-mounted-forward-shot_21.png",
+    "fullframe/lee-mounted-forward-shot_22.png",
+    "fullframe/lee-mounted-forward-shot_23.png",
+    "fullframe/lee-mounted-forward-shot_24.png",
+    "fullframe/lee-mounted-forward-shot_25.png",
+    "fullframe/lee-mounted-forward-shot_26.png",
+    "fullframe/lee-mounted-forward-shot_27.png",
+    "fullframe/lee-mounted-forward-shot_28.png",
+    "fullframe/lee-mounted-forward-shot_29.png",
+    "fullframe/lee-mounted-forward-shot_30.png",
+    "fullframe/lee-mounted-forward-shot_31.png",
+    "fullframe/lee-mounted-forward-shot_32.png",
+    "fullframe/lee-mounted-forward-shot_33.png",
+    "fullframe/lee-mounted-forward-shot_34.png",
+    "fullframe/lee-mounted-forward-shot_35.png",
+    "fullframe/lee-mounted-forward-shot_36.png",
+    "fullframe/lee-mounted-forward-shot_37.png",
+    "fullframe/lee-mounted-forward-shot_38.png",
+    "fullframe/lee-mounted-forward-shot_39.png",
+    "fullframe/lee-mounted-forward-shot_40.png",
+    "fullframe/lee-mounted-forward-shot_41.png",
+    "fullframe/lee-mounted-forward-shot_42.png",
+    "fullframe/lee-mounted-forward-shot_43.png",
+    "fullframe/lee-mounted-forward-shot_44.png",
+    "fullframe/lee-mounted-forward-shot_45.png",
+    "fullframe/lee-mounted-forward-shot_46.png",
+    "fullframe/lee-mounted-forward-shot_47.png",
+    "fullframe/lee-mounted-forward-shot_48.png",
+    "fullframe/lee-mounted-forward-shot_49.png",
+    "fullframe/lee-mounted-forward-shot_50.png"
+  ],
+  "frameDurationsMs": [
+    20,
+    40,
+    20,
+    20,
+    40,
+    20,
+    20,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20,
+    20,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    20,
+    20,
+    40,
+    20,
+    20,
+    40,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 1320,
+  "keyframeIndices": [
+    6,
+    16,
+    27,
+    38
+  ],
+  "keyPoseIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "poseCount": 14,
+  "poseDurationsMs": [
+    80,
+    80,
+    80,
+    100,
+    100,
+    120,
+    100,
+    100,
+    140,
+    40,
+    60,
+    80,
+    100,
+    140
+  ],
+  "framePoseIndices": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13
+  ],
+  "frameGaitIndices": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    0,
+    1,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    9,
+    10,
+    11,
+    12,
+    13,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "gaitPeriodMs": 440,
+  "gaitCycles": 3,
+  "spritesheet": "spritesheet.png",
+  "frameBounds": [
+    [
+      120,
+      146,
+      501,
+      515
+    ],
+    [
+      120,
+      146,
+      501,
+      508
+    ],
+    [
+      119,
+      147,
+      500,
+      500
+    ],
+    [
+      119,
+      148,
+      500,
+      500
+    ],
+    [
+      118,
+      147,
+      501,
+      498
+    ],
+    [
+      116,
+      147,
+      501,
+      506
+    ],
+    [
+      116,
+      149,
+      501,
+      506
+    ],
+    [
+      117,
+      150,
+      503,
+      519
+    ],
+    [
+      118,
+      150,
+      501,
+      513
+    ],
+    [
+      121,
+      148,
+      500,
+      513
+    ],
+    [
+      116,
+      150,
+      522,
+      527
+    ],
+    [
+      119,
+      149,
+      500,
+      513
+    ],
+    [
+      118,
+      149,
+      500,
+      519
+    ],
+    [
+      122,
+      151,
+      500,
+      525
+    ],
+    [
+      119,
+      149,
+      500,
+      519
+    ],
+    [
+      120,
+      150,
+      501,
+      515
+    ],
+    [
+      120,
+      150,
+      501,
+      515
+    ],
+    [
+      120,
+      150,
+      501,
+      508
+    ],
+    [
+      119,
+      151,
+      500,
+      500
+    ],
+    [
+      118,
+      150,
+      501,
+      498
+    ],
+    [
+      118,
+      149,
+      501,
+      498
+    ],
+    [
+      116,
+      149,
+      501,
+      506
+    ],
+    [
+      117,
+      150,
+      503,
+      519
+    ],
+    [
+      118,
+      152,
+      501,
+      513
+    ],
+    [
+      121,
+      150,
+      500,
+      513
+    ],
+    [
+      116,
+      152,
+      522,
+      527
+    ],
+    [
+      119,
+      151,
+      500,
+      513
+    ],
+    [
+      119,
+      150,
+      500,
+      513
+    ],
+    [
+      118,
+      149,
+      500,
+      519
+    ],
+    [
+      122,
+      151,
+      500,
+      525
+    ],
+    [
+      119,
+      149,
+      500,
+      519
+    ],
+    [
+      120,
+      150,
+      501,
+      515
+    ],
+    [
+      120,
+      150,
+      501,
+      515
+    ],
+    [
+      120,
+      148,
+      531,
+      508
+    ],
+    [
+      120,
+      148,
+      591,
+      508
+    ],
+    [
+      119,
+      149,
+      651,
+      500
+    ],
+    [
+      119,
+      149,
+      712,
+      500
+    ],
+    [
+      118,
+      148,
+      772,
+      498
+    ],
+    [
+      118,
+      150,
+      832,
+      498
+    ],
+    [
+      116,
+      150,
+      864,
+      506
+    ],
+    [
+      116,
+      150,
+      864,
+      506
+    ],
+    [
+      117,
+      151,
+      503,
+      519
+    ],
+    [
+      117,
+      148,
+      503,
+      519
+    ],
+    [
+      118,
+      148,
+      501,
+      513
+    ],
+    [
+      121,
+      146,
+      500,
+      513
+    ],
+    [
+      116,
+      148,
+      522,
+      527
+    ],
+    [
+      119,
+      146,
+      500,
+      513
+    ],
+    [
+      118,
+      145,
+      500,
+      519
+    ],
+    [
+      122,
+      147,
+      500,
+      525
+    ],
+    [
+      119,
+      145,
+      500,
+      519
+    ],
+    [
+      120,
+      146,
+      501,
+      515
+    ]
+  ],
+  "groundBaseline": 520,
+  "origin": [
+    0.37037037037037035,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "Horse and rider face screen-right throughout; the arrow flies forward.",
+  "activeWeapon": "弓",
+  "activeLimb": "Near hand draws the string toward the cheek.",
+  "anchorLimb": "Opposite arm reaches forward with the bow.",
+  "detachedProp": "arrow",
+  "previewBackground": "#FFFFFF",
+  "loop": false,
+  "projectile": {
+    "source": "assets/war/Arrow.png",
+    "heldFrames": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "flyingFrames": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "poses": {
+      "6": {
+        "nock": [
+          352.67,
+          295.01
+        ],
+        "tip": [
+          472.6,
+          279.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          292.87
+        ]
+      },
+      "7": {
+        "nock": [
+          352.67,
+          296.01
+        ],
+        "tip": [
+          472.6,
+          280.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          293.87
+        ]
+      },
+      "8": {
+        "nock": [
+          352.67,
+          296.01
+        ],
+        "tip": [
+          472.6,
+          280.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          293.87
+        ]
+      },
+      "9": {
+        "nock": [
+          352.67,
+          294.01
+        ],
+        "tip": [
+          472.6,
+          278.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          291.87
+        ]
+      },
+      "10": {
+        "nock": [
+          352.67,
+          296.01
+        ],
+        "tip": [
+          472.6,
+          280.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          293.87
+        ]
+      },
+      "11": {
+        "nock": [
+          352.67,
+          295.01
+        ],
+        "tip": [
+          472.6,
+          279.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -7.5,
+        "contact": true,
+        "bowRest": [
+          368.2,
+          292.87
+        ]
+      },
+      "12": {
+        "nock": [
+          331.25,
+          283.3
+        ],
+        "tip": [
+          452.2,
+          278.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          280.62
+        ]
+      },
+      "13": {
+        "nock": [
+          331.25,
+          285.3
+        ],
+        "tip": [
+          452.2,
+          280.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          282.62
+        ]
+      },
+      "14": {
+        "nock": [
+          331.25,
+          283.3
+        ],
+        "tip": [
+          452.2,
+          278.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          280.62
+        ]
+      },
+      "15": {
+        "nock": [
+          331.25,
+          284.3
+        ],
+        "tip": [
+          452.2,
+          279.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          281.62
+        ]
+      },
+      "16": {
+        "nock": [
+          331.25,
+          284.3
+        ],
+        "tip": [
+          452.2,
+          279.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          281.62
+        ]
+      },
+      "17": {
+        "nock": [
+          331.25,
+          284.3
+        ],
+        "tip": [
+          452.2,
+          279.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          281.62
+        ]
+      },
+      "18": {
+        "nock": [
+          331.25,
+          285.3
+        ],
+        "tip": [
+          452.2,
+          280.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          282.62
+        ]
+      },
+      "19": {
+        "nock": [
+          331.25,
+          284.3
+        ],
+        "tip": [
+          452.2,
+          279.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -2.28,
+        "contact": true,
+        "bowRest": [
+          389.62,
+          281.62
+        ]
+      },
+      "20": {
+        "nock": [
+          325.36,
+          278.95
+        ],
+        "tip": [
+          445.9,
+          268.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -5.01,
+        "contact": true,
+        "bowRest": [
+          393.9,
+          272.52
+        ]
+      },
+      "21": {
+        "nock": [
+          325.36,
+          278.95
+        ],
+        "tip": [
+          445.9,
+          268.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -5.01,
+        "contact": true,
+        "bowRest": [
+          393.9,
+          272.52
+        ]
+      },
+      "22": {
+        "nock": [
+          325.36,
+          279.95
+        ],
+        "tip": [
+          445.9,
+          269.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -5.01,
+        "contact": true,
+        "bowRest": [
+          393.9,
+          273.52
+        ]
+      },
+      "23": {
+        "nock": [
+          324.28,
+          272.45
+        ],
+        "tip": [
+          445.3,
+          271.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -0.5,
+        "contact": true,
+        "bowRest": [
+          396.04,
+          271.38
+        ]
+      },
+      "24": {
+        "nock": [
+          324.28,
+          270.45
+        ],
+        "tip": [
+          445.3,
+          269.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -0.5,
+        "contact": true,
+        "bowRest": [
+          396.04,
+          269.38
+        ]
+      },
+      "25": {
+        "nock": [
+          324.28,
+          272.45
+        ],
+        "tip": [
+          445.3,
+          271.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -0.5,
+        "contact": true,
+        "bowRest": [
+          396.04,
+          271.38
+        ]
+      },
+      "26": {
+        "nock": [
+          324.28,
+          271.45
+        ],
+        "tip": [
+          445.3,
+          270.4
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": -0.5,
+        "contact": true,
+        "bowRest": [
+          396.04,
+          270.38
+        ]
+      },
+      "27": {
+        "nock": [
+          321.07,
+          268.77
+        ],
+        "tip": [
+          442.0,
+          271.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          269.84
+        ]
+      },
+      "28": {
+        "nock": [
+          321.07,
+          267.77
+        ],
+        "tip": [
+          442.0,
+          270.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          268.84
+        ]
+      },
+      "29": {
+        "nock": [
+          321.07,
+          269.77
+        ],
+        "tip": [
+          442.0,
+          272.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          270.84
+        ]
+      },
+      "30": {
+        "nock": [
+          321.07,
+          267.77
+        ],
+        "tip": [
+          442.0,
+          270.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          268.84
+        ]
+      },
+      "31": {
+        "nock": [
+          321.07,
+          268.77
+        ],
+        "tip": [
+          442.0,
+          271.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          269.84
+        ]
+      },
+      "32": {
+        "nock": [
+          321.07,
+          268.77
+        ],
+        "tip": [
+          442.0,
+          271.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.1,
+        "contact": true,
+        "bowRest": [
+          402.47,
+          269.84
+        ]
+      },
+      "33": {
+        "nock": [
+          409.97,
+          270.38
+        ],
+        "tip": [
+          531.0,
+          271.8
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 0.69,
+        "contact": false,
+        "bowRest": null
+      },
+      "34": {
+        "nock": [
+          470.17,
+          270.82
+        ],
+        "tip": [
+          591.2,
+          272.6
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 0.84,
+        "contact": false,
+        "bowRest": null
+      },
+      "35": {
+        "nock": [
+          530.37,
+          271.4
+        ],
+        "tip": [
+          651.4,
+          273.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 0.98,
+        "contact": false,
+        "bowRest": null
+      },
+      "36": {
+        "nock": [
+          590.57,
+          272.14
+        ],
+        "tip": [
+          711.5,
+          274.5
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.13,
+        "contact": false,
+        "bowRest": null
+      },
+      "37": {
+        "nock": [
+          650.77,
+          273.04
+        ],
+        "tip": [
+          771.7,
+          275.7
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.27,
+        "contact": false,
+        "bowRest": null
+      },
+      "38": {
+        "nock": [
+          710.97,
+          274.08
+        ],
+        "tip": [
+          831.9,
+          277.1
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.42,
+        "contact": false,
+        "bowRest": null
+      },
+      "39": {
+        "nock": [
+          771.17,
+          275.28
+        ],
+        "tip": [
+          892.1,
+          278.6
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.56,
+        "contact": false,
+        "bowRest": null
+      },
+      "40": {
+        "nock": [
+          831.37,
+          276.62
+        ],
+        "tip": [
+          952.3,
+          280.2
+        ],
+        "lengthPx": 121,
+        "angleClockwiseDeg": 1.71,
+        "contact": false,
+        "bowRest": null
+      }
+    },
+    "releaseTimeMs": 900
+  },
+  "generation": "Upper-body archery poses were generated against the existing rider. The original horse gallop is sampled at its native 440 ms cycle. A single arrow extracted from Arrow.png is attached while drawing and animated independently after release.",
+  "groundRule": "Stable saddle and feet ground reference through three gallop cycles.",
+  "poseBeats": [
+    "低位持弓",
+    "準備搭箭",
+    "搭箭",
+    "抬弓",
+    "起拉",
+    "半開",
+    "續拉",
+    "靠弦",
+    "滿弓",
+    "鬆弦",
+    "箭向前飛",
+    "收勢",
+    "落弓",
+    "回到騎姿"
+  ],
+  "assemblyNotes": "The original horse, gait cadence and original waist dao are composited separately from the registered head, torso, bow and arms. Pose periods and native gait boundaries are merged; flight uses an independent 20 ms sampling clock."
+}

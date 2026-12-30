@@ -1,0 +1,203 @@
+{
+  "id": "tujue-bow-mounted-run-right",
+  "label": "突厥弓騎・向右騎馬奔行・第一版",
+  "status": "independent-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TujueBow.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 502,
+  "origin": [
+    0.5,
+    0.784375
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs; near/far fore and hind retain identity",
+  "activeShoulder": "horse chest / hips",
+  "anchorLimb": "rider screen-right rein hand and screen-left hand near thigh; same shoulders",
+  "activeFeature": "whole horse transverse gallop",
+  "anchorSurface": "saddle and world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "back bow on screen-left of torso",
+    "back quiver and arrows",
+    "red-brown plume",
+    "two round croup pendants"
+  ],
+  "generation": "Built-in image_gen whole-character redraw using only TujueBow identity reference; shared four-key sheet, running seam, two four-cell in-between sheets and targeted model leg-pose corrections. No procedural motion artwork.",
+  "postProcessing": "Chroma removal, equal 627px cell slicing; one shared scale .82 and translation (63,63) on 640px canvas for every frame. No per-frame fitting. Transparent atlas and white GIF.",
+  "baselineRule": "00 and13 byte-identical generated running seam; original standing pose excluded by user instruction.",
+  "frameBounds": [
+    [
+      139,
+      105,
+      494,
+      503
+    ],
+    [
+      142,
+      106,
+      494,
+      452
+    ],
+    [
+      146,
+      104,
+      494,
+      458
+    ],
+    [
+      136,
+      106,
+      493,
+      484
+    ],
+    [
+      118,
+      108,
+      493,
+      482
+    ],
+    [
+      132,
+      104,
+      494,
+      490
+    ],
+    [
+      122,
+      108,
+      493,
+      482
+    ],
+    [
+      127,
+      104,
+      516,
+      494
+    ],
+    [
+      112,
+      106,
+      499,
+      492
+    ],
+    [
+      129,
+      104,
+      500,
+      492
+    ],
+    [
+      125,
+      105,
+      499,
+      490
+    ],
+    [
+      125,
+      106,
+      495,
+      492
+    ],
+    [
+      125,
+      105,
+      499,
+      487
+    ],
+    [
+      139,
+      105,
+      494,
+      503
+    ]
+  ],
+  "frames": [
+    "fullframe/tujue-bow-mounted-run-right_00.png",
+    "fullframe/tujue-bow-mounted-run-right_01.png",
+    "fullframe/tujue-bow-mounted-run-right_02.png",
+    "fullframe/tujue-bow-mounted-run-right_03.png",
+    "fullframe/tujue-bow-mounted-run-right_04.png",
+    "fullframe/tujue-bow-mounted-run-right_05.png",
+    "fullframe/tujue-bow-mounted-run-right_06.png",
+    "fullframe/tujue-bow-mounted-run-right_07.png",
+    "fullframe/tujue-bow-mounted-run-right_08.png",
+    "fullframe/tujue-bow-mounted-run-right_09.png",
+    "fullframe/tujue-bow-mounted-run-right_10.png",
+    "fullframe/tujue-bow-mounted-run-right_11.png",
+    "fullframe/tujue-bow-mounted-run-right_12.png",
+    "fullframe/tujue-bow-mounted-run-right_13.png"
+  ],
+  "rawSources": [
+    "exec-79fa24ec-b186-4ea5-8725-902218dcda48.png",
+    "exec-51b124f5-e6bc-4ae4-81b7-32b412476ae2.png",
+    "exec-e32fd26a-a182-48c5-ad4c-dd3daabb97d0.png",
+    "exec-3ce53212-43b4-4a06-898f-1762c3f89e54.png",
+    "exec-9fd073e8-a681-4fa7-b65f-804a8095e77d.png",
+    "exec-d63f20e7-948d-4bfa-bf83-a03c99c83c39.png"
+  ],
+  "appearanceSource": [
+    "assets/war/TujueBow.png"
+  ],
+  "reviewScope": "Independent animation preview only. No source assets or game integration modified.",
+  "riderPosture": "Near upright, original hand roles, slight natural hip/knee/elbow absorption.",
+  "timingReference": "Lee mounted revision-5 exact duration array only; no Lee rider or horse art reused.",
+  "validation": {
+    "structure": "passed",
+    "browser": "Parent verified in local Chrome: all14 frames playing; pause,step,halfSpeed,darkBackground,travel controls passed; console errors empty.",
+    "gameFiles": "Parent verified hashes of95 original src/assets/dist files unchanged.",
+    "visualCaveat": "Model redraw retains subtle warm-brown and pencil-stroke variations; not pixel-identical to standing source."
+  }
+}

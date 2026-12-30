@@ -1,0 +1,39 @@
+{
+  "character": "Lee Shimin",
+  "direction": "down",
+  "action": "walk",
+  "frameCount": 14,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "canvas": [
+    597,
+    828
+  ],
+  "subjectHeightPx": 360,
+  "footBaselineY": 594,
+  "frameDurationMs": 100,
+  "previewBackground": "#FFFFFF",
+  "integrationStatus": "preview only; not integrated into game",
+  "sourceImage": "down-standard.png",
+  "previewOnlyRevision": "revision-2",
+  "colorReference": "assets/Lee/LeeNight.png; runtime-equivalent grayscale/brightness matching"
+}

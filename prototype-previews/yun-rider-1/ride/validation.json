@@ -1,0 +1,119 @@
+{
+  "skillValidatorExceptions": [
+    "unstable foot baseline: [424, 433, 425, 441, 441, 418, 443, 433, 441, 438, 440, 435, 424, 424]"
+  ],
+  "explanation": "Gallop has airborne and grounded phases. Runtime groundBaseline stays 444; no per-frame translate/scale to pin airborne hooves. All non-baseline structural checks passed.",
+  "customChecks": {
+    "frames": 14,
+    "unique": 13,
+    "atlas": [
+      2048,
+      2048
+    ],
+    "RGBA": "RGBA",
+    "duration": 440,
+    "gifDurations": [
+      20,
+      40,
+      40,
+      40,
+      40,
+      40,
+      20,
+      20,
+      40,
+      40,
+      40,
+      20,
+      20,
+      20
+    ],
+    "allContentInside": true,
+    "bounds": [
+      [
+        53,
+        78,
+        440,
+        424
+      ],
+      [
+        53,
+        79,
+        440,
+        433
+      ],
+      [
+        56,
+        79,
+        441,
+        424
+      ],
+      [
+        41,
+        79,
+        442,
+        440
+      ],
+      [
+        42,
+        79,
+        444,
+        440
+      ],
+      [
+        49,
+        79,
+        442,
+        418
+      ],
+      [
+        34,
+        79,
+        449,
+        442
+      ],
+      [
+        37,
+        72,
+        445,
+        432
+      ],
+      [
+        49,
+        79,
+        442,
+        440
+      ],
+      [
+        38,
+        75,
+        440,
+        437
+      ],
+      [
+        47,
+        69,
+        442,
+        440
+      ],
+      [
+        42,
+        79,
+        441,
+        434
+      ],
+      [
+        43,
+        72,
+        440,
+        423
+      ],
+      [
+        53,
+        78,
+        440,
+        424
+      ]
+    ]
+  }
+}

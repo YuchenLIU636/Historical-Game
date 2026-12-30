@@ -1,0 +1,31 @@
+{
+  "scope": "S / down only; W, A, D reference the unchanged revision-3 files",
+  "sourceImage": "assets/Lee/LeeNight.png",
+  "modelSource": "/Users/liuyuchen/.codex/generated_images/01a19c4c-0bf9-7db0-96d0-9e7098726185/exec-0e4879f7-28c9-4052-b704-5adcc16e3b46.png",
+  "sourceFrameOrder": [
+    0,
+    5,
+    6,
+    3,
+    4,
+    1,
+    2,
+    7
+  ],
+  "phases": [
+    "screen-left contact",
+    "screen-left weight acceptance",
+    "screen-right passing low",
+    "screen-right swing",
+    "screen-right contact",
+    "screen-right weight acceptance",
+    "screen-left passing low",
+    "screen-left swing"
+  ],
+  "artwork": "AI-generated whole-character poses; no procedural limb transforms",
+  "postprocessing": "Split, sequence, remove tiny disconnected alpha specks, use one common scale/translation, pack RGBA frames and sprite sheet, composite GIF on white",
+  "frameDurationMs": 170,
+  "cycleDurationMs": 1360,
+  "integrationStatus": "preview only",
+  "prompt": "Edit this character into an animator's EIGHT CEL front-facing natural slow walk cycle, 4 columns by 2 rows, transparent background. Exact same historical comic illustration style and muted nighttime palette, face, hairstyle, helmet, armor and proportions as reference. Camera straight in front. Full body, stable center, generous transparent cell margins. No weapon or text.\n\nCritical: the character is WALKING with WEIGHT TRANSFER, not marching or kicking. Both shins have the same bone length, knees bend subtly, boot size consistent, soles almost never visible. Upper body follows weight with small side shift and shoulder counter-rotation. Gentle straight-arm counter-swing with straight elbows, small amplitude. Stance foot clearly supports weight. Avoid long-short legs and sliding stiff cutout appearance.\n\nSCREEN SPACE always means image-left and image-right. The 8 phases:\nTOP ROW:\n0. Image-LEFT boot forward touching down; image-RIGHT boot trailing. Image-RIGHT hand slightly forward.\n1. Weight settles over image-LEFT planted boot, knee yields slightly. Image-RIGHT heel lifts, its knee starts forward.\n2. PASSING: image-RIGHT foot swings low alongside the planted image-LEFT ankle, feet almost side-by-side. Body highest by only 2 pixels. Arms passing neutral.\n3. Image-RIGHT boot swings only a SHORT distance forward and down preparing heel contact. Image-LEFT foot starts heel rise; image-LEFT hand forward.\nBOTTOM ROW:\n4. Image-RIGHT boot forward touching down; image-LEFT boot trailing. Image-LEFT hand slightly forward.\n5. Weight settles over image-RIGHT planted boot, knee yields slightly. Image-LEFT heel lifts, its knee starts forward.\n6. PASSING: image-LEFT foot swings low alongside the planted image-RIGHT ankle, feet almost side-by-side. Body highest by only 2 pixels. Arms passing neutral.\n7. Image-LEFT boot swings a SHORT distance forward and down preparing heel contact and returning naturally to phase0. Image-RIGHT foot starts heel rise.\n\nSmall unhurried steps. Projected front-back separation of feet no more than ONE THIRD of a boot's length. Low passing foot no higher than the other ankle; never big soles facing viewer. Equal apparent leg proportions, two feet every cel, both arms anchored to same shoulders. Top and bottom rows must have OPPOSITE supporting legs. Continuous loop no idle poses or duplicate frames. Same apparent head/body scale throughout, fixed ground level, no random tilt, no shrinking rear legs. True RGBA transparent background."
+}

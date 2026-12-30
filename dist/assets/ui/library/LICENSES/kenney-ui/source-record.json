@@ -1,0 +1,18 @@
+{
+  "pack": "UI Pack",
+  "author": "Kenney",
+  "source_url": "https://kenney.nl/assets/ui-pack",
+  "official_download_url": "https://kenney.nl/media/pages/assets/ui-pack/f651646eab-1718203990/kenney_ui-pack.zip",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "commercial_use": true,
+  "attribution_required": false,
+  "attribution_text": "无需署名，可自愿注明 UI assets by Kenney (kenney.nl).",
+  "checked_date": "2026-11-24",
+  "download_date": null,
+  "status": "blocked",
+  "files_downloaded": 0,
+  "reason": "Official page and ZIP return HTTP 403 Forbidden in direct download. Browser access host is unavailable. No archive saved.",
+  "manual_steps": "浏览器打开官网，点击 Download，再点击 Continue without donating...，把 ZIP 放到 kenney-ui 目录。",
+  "evidence": "Official asset page read using web tool lists UI Pack, 430 files, Creative Commons CC0. Archive license not available because ZIP download failed."
+}

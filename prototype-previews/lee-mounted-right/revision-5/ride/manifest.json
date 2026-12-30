@@ -1,0 +1,212 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行・第五版",
+  "status": "LeeRight-identity-preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Built-in image_gen appearance edits of revision-4 pose sheets using original assets/Lee/LeeRight.png as rider identity source and one shared corrected key sheet. No procedural motion artwork.",
+  "postProcessing": "Chroma removal, equal-cell splitting, shared scale 0.87 and translation (55,55) for every final frame including baseline; transparent PNG/sheet packing and white GIF. No per-frame fitting.",
+  "baselineRule": "Frames00/13 exact copies of continuous-running baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      120,
+      158,
+      501,
+      515
+    ],
+    [
+      120,
+      155,
+      502,
+      508
+    ],
+    [
+      119,
+      158,
+      501,
+      499
+    ],
+    [
+      118,
+      155,
+      502,
+      498
+    ],
+    [
+      116,
+      154,
+      502,
+      506
+    ],
+    [
+      117,
+      158,
+      503,
+      519
+    ],
+    [
+      118,
+      154,
+      502,
+      513
+    ],
+    [
+      121,
+      150,
+      500,
+      513
+    ],
+    [
+      116,
+      158,
+      522,
+      527
+    ],
+    [
+      119,
+      149,
+      501,
+      513
+    ],
+    [
+      118,
+      149,
+      500,
+      519
+    ],
+    [
+      122,
+      158,
+      501,
+      525
+    ],
+    [
+      119,
+      149,
+      501,
+      519
+    ],
+    [
+      120,
+      158,
+      501,
+      515
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ],
+  "motionReference": {
+    "url": "https://www.youtube.com/watch?v=EyMMILJSEK0",
+    "segmentSeconds": [
+      55.0,
+      55.44
+    ],
+    "sourceCycleEstimateSeconds": [
+      0.44,
+      0.48
+    ],
+    "samplingIntervalSeconds": 0.04,
+    "note": "Browser-seek timestamps have small offsets; blurred far-hoof contact is not measured precisely. Reference frames mirrored only to study right-facing motion."
+  },
+  "rawSources": [
+    "exec-17c58920-b6cb-4b3c-8730-09cee6441314.png",
+    "exec-7f0fd106-2dd6-4e3d-a67f-a7f9ce56c723.png",
+    "exec-6377b39a-8a2d-4d09-9e46-bfa9ee4ac62b.png",
+    "exec-552989e8-97b0-46ca-aa6f-255be0ef98a9.png"
+  ],
+  "reviewScope": "Rider identity correction only. No game integration performed.",
+  "preservedTimingFrom": "revision-4/ride/manifest.json",
+  "motionApproval": "Approved gait phases and exact duration array inherited. Horse poses and upright riding posture are edit invariants.",
+  "appearanceSource": [
+    "assets/Lee/LeeRight.png",
+    "revision-4/ride/fullframe/*.png"
+  ],
+  "riderPosture": "Chest raised, near-upright riding posture with slight forward inclination; hands remain on reins.",
+  "riderIdentity": "Young soft side face, black bangs and oval eye, blush, broad charcoal helmet with white/gold border and long wavy neckguard, fan crest, yellow sleeve, double-green-trim grey armor."
+}

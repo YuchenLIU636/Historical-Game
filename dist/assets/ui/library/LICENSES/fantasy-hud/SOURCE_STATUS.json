@@ -1,0 +1,28 @@
+{
+  "directory": "fantasy-hud",
+  "asset_pack": "FREE Fantasy HUD Sampler - RPG UI Pieces",
+  "author": "Antahonist",
+  "source_url": "https://antahonist.itch.io/free-fantasy-hud-sampler-rpg-ui-pieces",
+  "purchase_url": "https://antahonist.itch.io/free-fantasy-hud-sampler-rpg-ui-pieces/purchase",
+  "expected_archive": "free-fantasy-hud-sampler.zip",
+  "page_size": "3.5 MB",
+  "license_type": "Custom author license on official source page",
+  "commercial_use": "Allowed in personal and commercial games, client projects, apps and videos",
+  "attribution_required": false,
+  "required_attribution_text": null,
+  "optional_attribution": "Fantasy HUD Sampler by Antahonist — https://antahonist.itch.io/free-fantasy-hud-sampler-rpg-ui-pieces",
+  "license_quote": "No credit required (always welcome).",
+  "restrictions": [
+    "Do not resell, share or give away asset files themselves, as-is or edited.",
+    "Do not place the asset files in another asset pack or template."
+  ],
+  "page_advertised_contents": "14 unique painted HUD pieces including health frame/fill, mana and XP bars, inventory slots, confirm/cancel buttons, dialogue/tooltip frames, compass frame, quest marker, gold counter and cooldown dial. PNG exports at 512, 256 and 128 px.",
+  "recommendation": "Inspect only after download. Painted metallic fantasy design may be too heavy for the warm cartoon historical game. Do not publish raw library files or ZIP as a redistributable asset collection.",
+  "checked_date": "2026-11-24",
+  "download_date": null,
+  "downloaded": false,
+  "actual_asset_files": 0,
+  "status": "Blocked before archive retrieval",
+  "blocker": "Official HTTPS page requests from this environment returned HTTP 403. Official web reader can inspect product and purchase pages, but free-download action is JavaScript-driven and exposes no static download URL. Browser automation host is unavailable. No login, payment, CAPTCHA or access controls were bypassed.",
+  "manual_action": "Open purchase_url in a normal browser, select “No thanks, just take me to the downloads”, then download expected_archive. Save the ZIP to public/assets/ui/library/fantasy-hud/ for later extraction and inspection. Do not purchase any paid full kit."
+}

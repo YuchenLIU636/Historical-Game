@@ -1,0 +1,171 @@
+{
+  "mode": "dev",
+  "loadedAtlasUrls": [
+    "http://127.0.0.1:5173/assets/war/animations/lee-mounted-ride-horseright-v6.png"
+  ],
+  "initial": {
+    "children": 7,
+    "lee": {
+      "x": 420,
+      "y": 535,
+      "scaleX": 0.6226415094339622,
+      "scaleY": 0.6226415094339622,
+      "origin": [
+        0.5,
+        0.8125
+      ],
+      "texture": "lee-mounted-ride",
+      "sourceUrl": "blob:http://127.0.0.1:5173/46af53ba-767e-49c1-9f4e-a5fd12a057e0",
+      "durations": [
+        20,
+        40,
+        40,
+        40,
+        40,
+        40,
+        20,
+        20,
+        40,
+        40,
+        40,
+        20,
+        20,
+        20
+      ]
+    },
+    "enemy": [
+      {
+        "name": "tujue-qiang-rear",
+        "x": 925,
+        "y": 350,
+        "texture": "tujue-qiang-ride"
+      },
+      {
+        "name": "tujue-bow-rear",
+        "x": 1140,
+        "y": 445,
+        "texture": "tujue-bow-ride"
+      },
+      {
+        "name": "tujue-bow-front",
+        "x": 800,
+        "y": 535,
+        "texture": "tujue-bow-ride"
+      },
+      {
+        "name": "tujue-qiang-front",
+        "x": 1030,
+        "y": 635,
+        "texture": "tujue-qiang-ride"
+      }
+    ],
+    "speed": 360,
+    "duration": 30000
+  },
+  "seen": {
+    "lee-mounted": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tujue-qiang-rear": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tujue-bow-rear": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tujue-bow-front": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tujue-qiang-front": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "equipment": {
+    "count": 1,
+    "x": 425.60377358490564,
+    "y": 429.1509433962264,
+    "texture": "lee-waist-dao",
+    "depth": 535.1,
+    "visible": true,
+    "expectedX": 425.60377358490564,
+    "expectedY": 429.1509433962264,
+    "listenerCount": 1
+  },
+  "restart": {
+    "children": 7,
+    "oldDestroyed": true,
+    "oldDaoDestroyed": true,
+    "equipmentCount": 1,
+    "listenerCount": 1,
+    "newLee": true,
+    "sourceUrl": "blob:http://127.0.0.1:5173/46af53ba-767e-49c1-9f4e-a5fd12a057e0",
+    "allPlaying": true,
+    "distance": 365.9051999999996,
+    "elapsed": 1016.403333333333
+  },
+  "errors": []
+}

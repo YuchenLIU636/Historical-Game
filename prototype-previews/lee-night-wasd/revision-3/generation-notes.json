@@ -1,0 +1,77 @@
+{
+  "workflow": "Built-in image_gen whole-character redraw; transparency supplied by image_gen. Local processing only splits full cells, removes tiny detached alpha specks, applies one shared scale/translation per direction, and packs PNG/GIF/spritesheets. Game code and original images not modified.",
+  "timing": {
+    "frames": 8,
+    "frameDurationMs": 170,
+    "cycleDurationMs": 1360,
+    "includeIdle": false,
+    "duplicateEndpoint": false
+  },
+  "prompts": {
+    "left": "Create a production-quality 2D character WALK CYCLE sprite sheet. Eight frames in an exact 4-column by 2-row grid, evenly spaced identical portrait cells, reading order. Actual transparent background. NO labels, text, checkerboard, floor, shadow or effects.\n\nReference 1 is the EXACT character and profile silhouette, reference 2 is its nighttime color palette only. The same small Chinese historical chibi soldier always faces SCREEN LEFT. Keep exact face, helmet, crest, armor details, head-to-body ratio, garment length and footwear from reference 1. Night colors from reference 2. NO weapons.\n\nThis is a continuous ordinary slow walk IN PLACE, two alternating steps; NOT a start/stop sequence. Every frame is moving. Do not put idle/standing frames at the beginning or end. Do not repeat the first frame at the end. Frame 7 leads smoothly into frame 0.\n\nThe torso and helmet must look pixel-registered across all cells: equal sizes, same hip/shoulder center, same ground plane, no horizontal body drift or zoom, very little vertical bob. Equal length thighs/shins and matching boots. Walking feet roll heel-to-toe and alternate support, not hopping or repeatedly kicking the same back leg.\n\nEight chronological phases:\n0: near leg reaches forward (screen-left), heel at ground; far leg trails toe on ground. Near arm slightly back, far arm slightly forward.\n1: weight settles onto near leg; trailing far heel lifts ready to swing.\n2: far foot passes forward under hips just off ground, near foot supports below body. Both arms pass vertical.\n3: far foot reaches forward for landing, near heel lifts behind; near arm moves forward.\n4: far foot lands forward, near foot trails. Near arm slightly forward, far arm slightly back.\n5: weight settles onto far leg; trailing near heel lifts.\n6: near foot passes forward under hips, far foot supports below body. Arms pass vertical again.\n7: near foot reaches toward the next heel landing, far heel lifts behind.\n\nNear/far legs keep identity by consistent occlusion. Near arm is always attached to visible near shoulder, far arm to far shoulder. Straight relaxed arms: NO elbow bending, fist pumping or military march. Shoulder swing small, only about 8 degrees each side of vertical, opposite to the same-side leg. Relaxed hands by thighs. Short modest stride. BOTH boots maintain equal size and leg length. Same planted sole ground line for both left and right contacts. Full figures with generous transparent gutters and margin, no cutoffs. Match exact reference art, do not redesign or lengthen the torso.",
+    "right": "Make an 8-frame WALK CYCLE sprite sheet, exactly four columns and two rows, reading order, genuine transparent background. Reference 1 is the exact RIGHT-FACING character identity; reference 2 shows the desired continuous eight walking phases and restrained straight-arm swing ONLY, reference 3 nighttime palette. All frames face SCREEN RIGHT with reference 1's exact helmet/face/hair/body ratios, armor and boots; no redesign. Use same drawn head and body proportions across cells, fixed torso center and common ground line, generous gutters. No words, numbers, floor, shadows or effects. This is a slow walk in place with TWO ALTERNATING steps, not an idle/start/stop sequence. No idle frames, no duplicated loop endpoint.\n\nFrames: 0 near leg forward right heel touches ground, far leg trailing toe touches ground, near arm slightly back. 1 near leg bears weight as far foot lifts behind. 2 far foot passes below hips, near leg supports. 3 far leg reaches forward for landing and near heel lifts. 4 far leg forward right heel contact, near leg trailing, near arm slightly forward. 5 far leg bears weight, near foot lifts behind. 6 near foot passes below hips and far leg supports. 7 near leg reaches forward for next landing, continuing into 0. Keep near/far identity through occlusion, equal leg segments and identical boots, NEVER repeatedly kick the same leg. Short stride, low foot clearance, subtle weight transfer.\n\nBoth elbows straight, sleeves nearly vertical; hands move horizontally only HALF A HAND WIDTH around resting thigh position (about 5-8 degrees from shoulder), not a wide arm swing. Arms alternate opposite to their corresponding legs. Preserve original chibi short body and oversized head. No zoom, horizontal torso drift, stretched leg, bent elbows, running, marching, or hopping. Exact same apparent body scale in every cell. Preserve alpha cleanly.",
+    "up": "Create an eight-frame continuous natural walk cycle of the EXACT chibi Chinese historical soldier in reference 1, REAR view facing away throughout, walking UP/away in place. Reference 2 is only the muted nighttime color palette. Four equal columns by two rows, chronological reading order, actual transparent background with generous margins. Preserve rear helmet shape, plume, armor panels, belt, pants, boots, original head/body proportions and drawn texture. Copy the same head/torso size and position across cells. No text, labels, floor, shadows or effects.\n\nTwo alternating steps in 8 phases: 0 screen-left leg forward planted in depth, screen-right trailing toe; 1 transfer onto left leg, right heel lifts; 2 right foot passes under hip with a very slight knee bend, left supports; 3 right leg extends forward in depth for contact; 4 right leg forward planted, left leg trails; 5 transfer onto right, left heel lifts; 6 left foot passes under hip, right supports; 7 left leg extends for contact, smoothly returning to 0. No idle/standing frames, no start/stop, no duplicated endpoint. Both boots same size, both legs equal length with consistent thigh/shin lengths. Raised sole only subtly visible; no exaggerated large black soles facing viewer. Maintain a common ground plane, low foot lift, at least one planted support foot, no hop or short/long leg illusion.\n\nSmall relaxed straight-arm counter-swing, elbow never bends, hands beside hips and only subtle front/back movement, not sideways flapping. Torso upright and fixed center, minimal bob. Do not turn toward camera or show face. Same apparent size in every cell, complete figures with transparent gutters, no cropping. Preserve true alpha and clean contours.",
+    "down": "Create an eight-frame continuous natural walk cycle of the EXACT chibi Chinese historical soldier in the reference, front view facing the viewer, walking DOWN/toward viewer in place. Four equal columns by two rows, chronological reading order, actual transparent background, roomy margins. Same exact face, helmet, plume, armor patterns, muted night colors, original head/body proportions, linework in all cells. Keep torso/head centered and registered, same character size, low gentle foot clearance. No text, labels, floor, shadow or effects.\n\nTwo alternating steps in 8 phases: 0 screen-left foot forward planted, screen-right trailing; 1 transfer onto screen-left leg as right heel lifts; 2 screen-right foot passes underneath hips, left supports; 3 screen-right foot extends toward contact; 4 screen-right foot forward planted, screen-left trailing; 5 transfer onto right leg as left heel lifts; 6 screen-left foot passes underneath hips, right supports; 7 left foot extends toward next contact, directly looping to 0. NO neutral standing frames or stop at loop boundary, no duplicate final pose. Feet move forward/back in depth, knees bend gently, BOTH legs remain equal length and boots same size. Leading foot contacts SAME ground line whether left or right. Do not shorten one leg or bounce/hop. At least one foot supports ground throughout. Torso upright, fixed pelvis, subtle weight shift only.\n\nNatural very small opposite straight-arm swing, elbows never flex. Arms stay close to hips, hand motion tiny and foreshortened toward/away viewer, not flapping sideways. Keep hands attached, two arms only. Preserve appearance exactly, do not turn head, change expression or elongate body. Full figure in each cell, generous gutters, smooth closed loop.",
+    "upCorrection": "Edit this existing 4-column 2-row eight-frame REAR-VIEW walk cycle sprite sheet. Preserve entire TOP ROW and all heads, helmets, torsos, coordinates, sizes, colors, artwork and transparent background. Correct ONLY BOTTOM ROW leg phases to be the opposite of top row, so a true two-step loop closes. Bottom cell1 SCREEN-RIGHT leg steps forward AWAY from viewer (right boot slightly HIGHER in image), left leg trails closer to viewer. Bottom cell2 right leg supports and left heel lifts modestly. Bottom cell3 left foot passes beneath hips, very small lift, no giant visible sole. Bottom cell4 SCREEN-LEFT leg reaches FORWARD AWAY from viewer, left boot now HIGHER in image and right boot trails lower, ready to connect directly to top-left frame. Do not repeatedly kick the same foot back or keep right leg ahead at the end. Both legs remain equal segment length, matching boots and steady hip height, no stretching or resizing. Tiny straight-arm counter-swing, elbows extended, near vertical sleeves. Everything else unchanged. No texts or new elements.",
+    "downCorrection": "Edit this existing 4-column 2-row eight-frame FRONT-VIEW walk cycle sprite sheet. Keep the entire TOP ROW and every head, torso, helmet, facial detail, size, position, palette and art style unchanged. Correct ONLY the leg and corresponding tiny arm phases of the BOTTOM ROW. Bottom-row leg phases must be the opposite left/right step of the cell directly above: bottom cell1 SCREEN-RIGHT foot forward toward viewer and SCREEN-LEFT trailing; bottom cell2 right foot supports, left foot lifts to pass; bottom cell3 left foot passes close to right under hips (not yet a full stride); bottom cell4 SCREEN-LEFT foot reaches toward viewer for the NEXT left heel contact, right foot trails farther away. Critically in the final bottom-right frame, the LEFT boot is LOWER in the image than the right boot, ready to loop into top-left. Do not leave right foot leading for all four bottom frames. Both legs remain same length, boots same size, no stretch; use joint bend and overlap, no size changes. Arms stay straight almost vertical with very small opposite counter-swing. Transparent background, exact same grid, no labels or new elements.",
+    "leftArmCorrection": "Edit only arm swing amplitude: reduce forward/backward shoulder swing to one third, elbows straight, sleeves close to vertical, hand horizontal displacement no more than half a hand width around resting hips; preserve all legs, head, torso, body scale, colors, positions and transparent grid."
+  },
+  "sourceDirectory": "/Users/liuyuchen/.codex/generated_images/01a19c4c-0bf9-7db0-96d0-9e7098726185/",
+  "selections": {
+    "left": {
+      "sheet": "exec-aaf8fb31-f2cf-4845-805a-c99c8a7567b7.png",
+      "cells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "right": {
+      "sheet": "exec-f45288af-c56e-49af-8974-61cbe689d0c6.png",
+      "cells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "down": {
+      "original": "exec-9bd67122-a4d4-485e-9eb1-04af941260af.png",
+      "correction": "exec-abd7942e-1576-4c1c-8c4e-af0ec5207e79.png",
+      "cells": [
+        "original:0",
+        "original:1",
+        "original:2",
+        "original:3",
+        "original:4",
+        "original:5",
+        "original:2",
+        "correction:7"
+      ]
+    },
+    "up": {
+      "original": "exec-a74e47cf-ed73-4002-9159-586d40a4c70d.png",
+      "correction": "exec-db98da5a-d5e4-4fdc-ad9a-78e837fec790.png",
+      "cells": [
+        "original:0",
+        "original:1",
+        "original:2",
+        "original:3",
+        "original:4",
+        "original:5",
+        "correction:6",
+        "correction:7"
+      ]
+    }
+  },
+  "limitations": "Candidate preview, not integrated. Down uses the same passing pose at frames 2 and 6, so counter-swing distinction there is subtle. Quality should be judged in motion."
+}

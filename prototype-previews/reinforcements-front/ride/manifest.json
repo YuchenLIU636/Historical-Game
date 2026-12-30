@@ -1,0 +1,166 @@
+{
+  "name": "reinforcements-front",
+  "label": "援軍・正面騎馬奔跑",
+  "source": "assets/war/reinforcements.jpeg",
+  "revision": 3,
+  "motion": "正面奔馬的接地、承重、後肢推進與短暫懸空循環。",
+  "frameCount": 14,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 4,
+  "rows": 4,
+  "loop": true,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "coordinateSpace": "正面視角，以畫面左右為準。原點位於畫布左上。",
+  "activeLimb": "馬匹四肢",
+  "activeShoulder": "兩前肢各自連接同側馬肩",
+  "anchorLimb": "騎手雙手隨馬頸控韁，雙腳置於鐙中",
+  "propAttachment": "弓及箭袋固定於畫面右側的肩後",
+  "anchor": "以同一視角及尺度套準生成板，保留馬匹在承重、推進與懸空時的起伏。",
+  "processing": "模型繪製完整動作；圖像後處理包含去底、毛色校準、畫布套準和輸出。",
+  "loopPose": "首尾為奔跑中的接地相位。",
+  "frameOrder": [
+    "fullframe/reinforcements-front_00.png",
+    "fullframe/reinforcements-front_01.png",
+    "fullframe/reinforcements-front_02.png",
+    "fullframe/reinforcements-front_03.png",
+    "fullframe/reinforcements-front_04.png",
+    "fullframe/reinforcements-front_05.png",
+    "fullframe/reinforcements-front_06.png",
+    "fullframe/reinforcements-front_07.png",
+    "fullframe/reinforcements-front_08.png",
+    "fullframe/reinforcements-front_09.png",
+    "fullframe/reinforcements-front_10.png",
+    "fullframe/reinforcements-front_11.png",
+    "fullframe/reinforcements-front_12.png",
+    "fullframe/reinforcements-front_13.png"
+  ],
+  "frameDurationsMs": [
+    20,
+    40,
+    50,
+    50,
+    40,
+    40,
+    50,
+    40,
+    50,
+    50,
+    40,
+    50,
+    40,
+    20
+  ],
+  "cycleDurationMs": 580,
+  "spriteSheet": "spritesheet.png",
+  "contactSheet": "contact-sheet.png",
+  "preview": "preview.gif",
+  "frameBounds": [
+    [
+      168,
+      69,
+      344,
+      455
+    ],
+    [
+      168,
+      70,
+      346,
+      459
+    ],
+    [
+      167,
+      73,
+      347,
+      458
+    ],
+    [
+      167,
+      70,
+      347,
+      444
+    ],
+    [
+      170,
+      70,
+      345,
+      423
+    ],
+    [
+      168,
+      66,
+      344,
+      431
+    ],
+    [
+      170,
+      69,
+      345,
+      442
+    ],
+    [
+      168,
+      70,
+      346,
+      448
+    ],
+    [
+      168,
+      73,
+      345,
+      454
+    ],
+    [
+      168,
+      72,
+      342,
+      451
+    ],
+    [
+      168,
+      68,
+      342,
+      438
+    ],
+    [
+      168,
+      65,
+      345,
+      433
+    ],
+    [
+      168,
+      67,
+      345,
+      427
+    ],
+    [
+      168,
+      69,
+      344,
+      455
+    ]
+  ],
+  "assetVersion": "3.1"
+}

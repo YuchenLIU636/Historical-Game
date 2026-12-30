@@ -1,0 +1,197 @@
+{
+  "id": "tujue-qiang-run-right",
+  "label": "突厥槍騎兵・向右奔行・第二版",
+  "status": "preview-awaiting-review",
+  "sourceCharacters": [
+    "assets/war/TuJueQiang.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20
+  ],
+  "cycleDurationMs": 440,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 481,
+  "origin": [
+    0.5,
+    0.7515625
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs from chest; hindlegs from pelvis",
+  "anchorLimb": "rider lower hand on reins",
+  "activeFeature": "whole horse gallop",
+  "anchorSurface": "saddle",
+  "activeWeapon": null,
+  "carriedProp": "one diagonal spear",
+  "propHand": "raised forward screen-right hand",
+  "passiveAccessory": [
+    "fur cap plume",
+    "four leaf-shaped croup ornaments",
+    "saddle tack"
+  ],
+  "frames": [
+    "fullframe/tujue-qiang-run-right_00.png",
+    "fullframe/tujue-qiang-run-right_01.png",
+    "fullframe/tujue-qiang-run-right_02.png",
+    "fullframe/tujue-qiang-run-right_03.png",
+    "fullframe/tujue-qiang-run-right_04.png",
+    "fullframe/tujue-qiang-run-right_05.png",
+    "fullframe/tujue-qiang-run-right_06.png",
+    "fullframe/tujue-qiang-run-right_07.png",
+    "fullframe/tujue-qiang-run-right_08.png",
+    "fullframe/tujue-qiang-run-right_09.png",
+    "fullframe/tujue-qiang-run-right_10.png",
+    "fullframe/tujue-qiang-run-right_11.png",
+    "fullframe/tujue-qiang-run-right_12.png",
+    "fullframe/tujue-qiang-run-right_13.png"
+  ],
+  "frameBounds": [
+    [
+      121,
+      128,
+      508,
+      464
+    ],
+    [
+      126,
+      128,
+      504,
+      445
+    ],
+    [
+      124,
+      128,
+      503,
+      459
+    ],
+    [
+      114,
+      128,
+      505,
+      472
+    ],
+    [
+      106,
+      128,
+      517,
+      468
+    ],
+    [
+      109,
+      128,
+      510,
+      474
+    ],
+    [
+      106,
+      128,
+      516,
+      468
+    ],
+    [
+      108,
+      128,
+      504,
+      464
+    ],
+    [
+      105,
+      128,
+      518,
+      476
+    ],
+    [
+      103,
+      128,
+      506,
+      468
+    ],
+    [
+      104,
+      128,
+      505,
+      470
+    ],
+    [
+      107,
+      128,
+      505,
+      472
+    ],
+    [
+      102,
+      127,
+      514,
+      486
+    ],
+    [
+      121,
+      128,
+      508,
+      464
+    ]
+  ],
+  "rawSources": [
+    "exec-b4a722cd-fd23-41a2-8974-4f1a1255b65b.png",
+    "exec-b2ccad22-2179-4f9e-9d82-ba976c211032.png",
+    "exec-afda18d2-002b-48f6-aadc-bd86baeb9d31.png",
+    "exec-bcd10606-2a21-45e1-be3d-1bc6d2903be8.png",
+    "exec-ec80699f-da85-47ea-a68f-17c24f297d62.png",
+    "exec-675c2de3-0781-4e92-bd1a-bf8b436ab03f.png",
+    "exec-61fdedc3-b0ff-429a-bd84-4a1ea3da3e18.png",
+    "exec-097648df-7142-4565-a713-620aaaeb180f.png"
+  ],
+  "generation": "Built-in image_gen localized frontleg edits of revision1 using the user-provided racehorse video snapshots for phase reference; corrected foreleg reaching, staggered support and rearward stance sweep. Original source image and game unchanged.",
+  "postProcessing": "Chroma removal, equal-cell splitting, common scale0.74 and translation(88,85); exact anchor copies; transparent sprite packing and white GIF. No per-frame fitting or procedural pose artwork.",
+  "baselineRule": "00 and13 exact same generated running baseline; original standing source not inserted into running loop.",
+  "timingReference": "lee-mounted-right/revision-5/ride/manifest.json",
+  "reviewScope": "Revision2 frontleg correction only, preview awaiting visual review. No attacks or game integration.",
+  "motionReference": "https://www.youtube.com/watch?v=EyMMILJSEK0 at55.00-55.44s",
+  "singleFrameNormalization": "Generated1254-square single-frame corrections use whole-canvas downsampling to627 before shared scale; no per-frame subject fitting."
+}

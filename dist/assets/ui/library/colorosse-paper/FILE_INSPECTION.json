@@ -1,0 +1,4902 @@
+[
+  {
+    "file": "paper-dialogue-kit/bark-bubble.svg",
+    "format": "SVG",
+    "dimensions": [
+      "180",
+      "76"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/choice-idle.svg",
+    "format": "SVG",
+    "dimensions": [
+      "300",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/choice-locked.svg",
+    "format": "SVG",
+    "dimensions": [
+      "300",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/choice-selected.svg",
+    "format": "SVG",
+    "dimensions": [
+      "300",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/choice-timer.svg",
+    "format": "SVG",
+    "dimensions": [
+      "300",
+      "10"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/choice-visited.svg",
+    "format": "SVG",
+    "dimensions": [
+      "300",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/continue-bright.svg",
+    "format": "SVG",
+    "dimensions": [
+      "24",
+      "24"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/continue-dim.svg",
+    "format": "SVG",
+    "dimensions": [
+      "24",
+      "24"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/dialogue-box.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "120"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/dialogue-shout.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "106"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/dialogue-thought.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "120"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/dialogue-whisper.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "106"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/name-plate.svg",
+    "format": "SVG",
+    "dimensions": [
+      "140",
+      "34"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/png/bark-bubble@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      180,
+      76
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/bark-bubble@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      152
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/bark-bubble@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      304
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-idle@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      300,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-idle@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      600,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-idle@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1200,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-locked@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      300,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-locked@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      600,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-locked@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1200,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-selected@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      300,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-selected@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      600,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-selected@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1200,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-timer@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      300,
+      10
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-timer@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      600,
+      20
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-timer@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1200,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-visited@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      300,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-visited@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      600,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/choice-visited@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1200,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-bright@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      24,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-bright@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-bright@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      96,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-dim@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      24,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-dim@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/continue-dim@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      96,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-box@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      120
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-box@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      240
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-box@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      480
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-shout@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      106
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-shout@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      212
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-shout@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      424
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-thought@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      120
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-thought@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      240
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-thought@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      480
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-whisper@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      106
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-whisper@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      212
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/dialogue-whisper@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      424
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/name-plate@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      140,
+      34
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/name-plate@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      68
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/name-plate@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      136
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/portrait-frame@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      96,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/portrait-frame@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      192,
+      192
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/portrait-frame@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      384,
+      384
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/tooltip@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      180,
+      62
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/tooltip@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      124
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/png/tooltip@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      248
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-dialogue-kit/portrait-frame.svg",
+    "format": "SVG",
+    "dimensions": [
+      "96",
+      "96"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-dialogue-kit/tooltip.svg",
+    "format": "SVG",
+    "dimensions": [
+      "180",
+      "62"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-ghost.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "16"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-health.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "16"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-mana.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "16"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-shield.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "16"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-slim-health.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "8"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-slim-mana.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "8"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-slim-stamina.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "8"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-stamina.svg",
+    "format": "SVG",
+    "dimensions": [
+      "152",
+      "16"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-vertical-health.svg",
+    "format": "SVG",
+    "dimensions": [
+      "16",
+      "114"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-vertical-mana.svg",
+    "format": "SVG",
+    "dimensions": [
+      "16",
+      "114"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-fill-vertical-stamina.svg",
+    "format": "SVG",
+    "dimensions": [
+      "16",
+      "114"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-frame-slim.svg",
+    "format": "SVG",
+    "dimensions": [
+      "160",
+      "12"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-frame-vertical.svg",
+    "format": "SVG",
+    "dimensions": [
+      "24",
+      "120"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-frame.svg",
+    "format": "SVG",
+    "dimensions": [
+      "160",
+      "24"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-segmented-slim.svg",
+    "format": "SVG",
+    "dimensions": [
+      "160",
+      "12"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/bar-segmented.svg",
+    "format": "SVG",
+    "dimensions": [
+      "160",
+      "24"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-ghost@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-ghost@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-ghost@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-health@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-health@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-health@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-mana@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-mana@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-mana@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-shield@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      16
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-shield@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      32
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-shield@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      64
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-health@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      8
+    ],
+    "transparency": true,
+    "alpha_range": [
+      28,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-health@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-health@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-mana@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      8
+    ],
+    "transparency": true,
+    "alpha_range": [
+      28,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-mana@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-mana@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-stamina@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      8
+    ],
+    "transparency": true,
+    "alpha_range": [
+      28,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-stamina@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-slim-stamina@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-stamina@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      152,
+      16
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-stamina@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      304,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-stamina@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      608,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-health@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      16,
+      114
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-health@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      32,
+      228
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-health@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      456
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-mana@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      16,
+      114
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-mana@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      32,
+      228
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-mana@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      456
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-stamina@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      16,
+      114
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-stamina@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      32,
+      228
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-fill-vertical-stamina@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      456
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-slim@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      12
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-slim@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-slim@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-vertical@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      24,
+      120
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-vertical@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      48,
+      240
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame-vertical@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      96,
+      480
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-frame@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented-slim@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      12
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented-slim@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented-slim@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      24
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-hud-bars/png/bar-segmented@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/key-arrow-down.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-arrow-left.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-arrow-right.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-arrow-up.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-pressed.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-square.svg",
+    "format": "SVG",
+    "dimensions": [
+      "40",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/key-wide.svg",
+    "format": "SVG",
+    "dimensions": [
+      "88",
+      "40"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/mouse-left.svg",
+    "format": "SVG",
+    "dimensions": [
+      "34",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/mouse-right.svg",
+    "format": "SVG",
+    "dimensions": [
+      "34",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/mouse-wheel.svg",
+    "format": "SVG",
+    "dimensions": [
+      "34",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-a.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-b.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-shoulder.svg",
+    "format": "SVG",
+    "dimensions": [
+      "62",
+      "34"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-trigger.svg",
+    "format": "SVG",
+    "dimensions": [
+      "62",
+      "34"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-x.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/pad-y.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-down@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-down@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-down@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-left@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-left@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-left@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-right@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-right@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-right@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-up@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-up@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-arrow-up@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-pressed@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-pressed@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-pressed@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-square@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      40,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-square@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      80,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-square@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      160,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-wide@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-wide@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      80
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/key-wide@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      352,
+      160
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-left@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      34,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-left@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      68,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-left@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      136,
+      192
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-right@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      34,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-right@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      68,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-right@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      136,
+      192
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-wheel@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      34,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-wheel@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      68,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/mouse-wheel@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      136,
+      192
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-a@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-a@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-a@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-b@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-b@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-b@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-shoulder@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      62,
+      34
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-shoulder@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      124,
+      68
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-shoulder@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      248,
+      136
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-trigger@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      62,
+      34
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-trigger@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      124,
+      68
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-trigger@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      248,
+      136
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-x@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-x@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-x@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-y@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-y@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-input-prompts/png/pad-y@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/banner-danger.svg",
+    "format": "SVG",
+    "dimensions": [
+      "480",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/banner-info.svg",
+    "format": "SVG",
+    "dimensions": [
+      "480",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/banner-warn.svg",
+    "format": "SVG",
+    "dimensions": [
+      "480",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/button-row.svg",
+    "format": "SVG",
+    "dimensions": [
+      "360",
+      "56"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/close-button.svg",
+    "format": "SVG",
+    "dimensions": [
+      "36",
+      "36"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/input-field-error.svg",
+    "format": "SVG",
+    "dimensions": [
+      "280",
+      "42"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/input-field-focused.svg",
+    "format": "SVG",
+    "dimensions": [
+      "280",
+      "42"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/input-field.svg",
+    "format": "SVG",
+    "dimensions": [
+      "280",
+      "42"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/modal-danger.svg",
+    "format": "SVG",
+    "dimensions": [
+      "360",
+      "200"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/modal-info.svg",
+    "format": "SVG",
+    "dimensions": [
+      "360",
+      "200"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/modal-scrim.svg",
+    "format": "SVG",
+    "dimensions": [
+      "480",
+      "300"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/modal-warn.svg",
+    "format": "SVG",
+    "dimensions": [
+      "360",
+      "200"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/plate-danger.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/plate-info.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/plate-warn.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-modals/png/banner-danger@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      480,
+      48
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-danger@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      960,
+      96
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-danger@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1920,
+      192
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-info@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      480,
+      48
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-info@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      960,
+      96
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-info@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1920,
+      192
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-warn@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      480,
+      48
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-warn@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      960,
+      96
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/banner-warn@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1920,
+      192
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/button-row@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      56
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/button-row@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      112
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/button-row@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1440,
+      224
+    ],
+    "transparency": false,
+    "alpha_range": [
+      255,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/close-button@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      36,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/close-button@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/close-button@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-error@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      42
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-error@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      84
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-error@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1120,
+      168
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-focused@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      42
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-focused@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      84
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field-focused@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1120,
+      168
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      42
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      84
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/input-field@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1120,
+      168
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-danger@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      200
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-danger@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      400
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-danger@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1440,
+      800
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-info@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      200
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-info@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      400
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-info@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1440,
+      800
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-scrim@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      480,
+      300
+    ],
+    "transparency": true,
+    "alpha_range": [
+      51,
+      115
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-scrim@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      960,
+      600
+    ],
+    "transparency": true,
+    "alpha_range": [
+      51,
+      115
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-scrim@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1920,
+      1200
+    ],
+    "transparency": true,
+    "alpha_range": [
+      51,
+      115
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-warn@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      360,
+      200
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-warn@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      720,
+      400
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/modal-warn@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1440,
+      800
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-danger@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-danger@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-danger@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-info@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-info@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-info@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-warn@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-warn@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-modals/png/plate-warn@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/button-default.svg",
+    "format": "SVG",
+    "dimensions": [
+      "140",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-disabled.svg",
+    "format": "SVG",
+    "dimensions": [
+      "140",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-hover.svg",
+    "format": "SVG",
+    "dimensions": [
+      "140",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-icon-default.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-icon-disabled.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-icon-hover.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-icon-pressed.svg",
+    "format": "SVG",
+    "dimensions": [
+      "44",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-pressed.svg",
+    "format": "SVG",
+    "dimensions": [
+      "140",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-small-default.svg",
+    "format": "SVG",
+    "dimensions": [
+      "81",
+      "32"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-small-disabled.svg",
+    "format": "SVG",
+    "dimensions": [
+      "81",
+      "32"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-small-hover.svg",
+    "format": "SVG",
+    "dimensions": [
+      "81",
+      "32"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/button-small-pressed.svg",
+    "format": "SVG",
+    "dimensions": [
+      "81",
+      "32"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/chip.svg",
+    "format": "SVG",
+    "dimensions": [
+      "73",
+      "27"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/divider.svg",
+    "format": "SVG",
+    "dimensions": [
+      "208",
+      "10"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/panel-header.svg",
+    "format": "SVG",
+    "dimensions": [
+      "208",
+      "44"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/panel-inset.svg",
+    "format": "SVG",
+    "dimensions": [
+      "104",
+      "104"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/panel-tooltip.svg",
+    "format": "SVG",
+    "dimensions": [
+      "166",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/panel-window.svg",
+    "format": "SVG",
+    "dimensions": [
+      "104",
+      "104"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-default@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      140,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-default@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-default@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-disabled@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      140,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-disabled@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-disabled@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-hover@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      140,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-hover@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-hover@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-default@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-default@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-default@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-disabled@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-disabled@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-disabled@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-hover@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-hover@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-hover@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-pressed@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      44,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-pressed@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      88,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-icon-pressed@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      176,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-pressed@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      140,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-pressed@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      280,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-pressed@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      560,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-default@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      81,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-default@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      162,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-default@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      324,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-disabled@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      81,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-disabled@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      162,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-disabled@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      324,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-hover@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      81,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-hover@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      162,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-hover@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      324,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-pressed@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      81,
+      32
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-pressed@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      162,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/button-small-pressed@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      324,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/chip@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      73,
+      27
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/chip@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      146,
+      54
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/chip@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      292,
+      108
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/divider@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      208,
+      10
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/divider@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      416,
+      20
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/divider@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      832,
+      40
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-header@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      208,
+      44
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-header@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      416,
+      88
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-header@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      832,
+      176
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-inset@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      104,
+      104
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-inset@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      208,
+      208
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-inset@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      416,
+      416
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-tooltip@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      166,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-tooltip@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      332,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-tooltip@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      664,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-window@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      104,
+      104
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-window@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      208,
+      208
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-panel-ui-kit/png/panel-window@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      416,
+      416
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/level-badge.svg",
+    "format": "SVG",
+    "dimensions": [
+      "48",
+      "48"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/link-branch.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/link-elbow-active.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/link-elbow.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/link-straight-active.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/link-straight.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/mastery-locked.svg",
+    "format": "SVG",
+    "dimensions": [
+      "72",
+      "72"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/mastery-unlocked.svg",
+    "format": "SVG",
+    "dimensions": [
+      "72",
+      "72"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/png/level-badge@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      48,
+      48
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/level-badge@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      96,
+      96
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/level-badge@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      192,
+      192
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-branch@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-branch@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-branch@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow-active@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow-active@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow-active@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-elbow@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight-active@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight-active@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight-active@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/link-straight@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-locked@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-locked@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-locked@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      288,
+      288
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-unlocked@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-unlocked@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/mastery-unlocked@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      288,
+      288
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-cooldown@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-cooldown@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-cooldown@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-xp@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-xp@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-fill-xp@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-track@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-track@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/ring-track@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-available@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-available@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-available@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-locked@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-locked@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-locked@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-maxed@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-maxed@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-maxed@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-unlocked@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      64,
+      64
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-unlocked@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      128,
+      128
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/skill-unlocked@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-empty@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      36,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-empty@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-empty@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-full@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      36,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-full@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-full@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-half@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      36,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-half@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      72,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/star-half@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      144,
+      144
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-fill@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      18
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-fill@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-fill@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-frame@1x.png",
+    "format": "PNG",
+    "dimensions": [
+      320,
+      18
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-frame@2x.png",
+    "format": "PNG",
+    "dimensions": [
+      640,
+      36
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/png/xp-bar-frame@4x.png",
+    "format": "PNG",
+    "dimensions": [
+      1280,
+      72
+    ],
+    "transparency": true,
+    "alpha_range": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "paper-progression-kit/ring-fill-cooldown.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/ring-fill-xp.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/ring-track.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/skill-available.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/skill-locked.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/skill-maxed.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/skill-unlocked.svg",
+    "format": "SVG",
+    "dimensions": [
+      "64",
+      "64"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/star-empty.svg",
+    "format": "SVG",
+    "dimensions": [
+      "36",
+      "36"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/star-full.svg",
+    "format": "SVG",
+    "dimensions": [
+      "36",
+      "36"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/star-half.svg",
+    "format": "SVG",
+    "dimensions": [
+      "36",
+      "36"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/xp-bar-fill.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "18"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  },
+  {
+    "file": "paper-progression-kit/xp-bar-frame.svg",
+    "format": "SVG",
+    "dimensions": [
+      "320",
+      "18"
+    ],
+    "transparency": "Vector has no canvas backdrop; shape fills may be opaque",
+    "alpha_range": null
+  }
+]

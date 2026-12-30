@@ -1,0 +1,184 @@
+{
+  "id": "lee-mounted-run-right",
+  "label": "李世民・向右騎馬奔行",
+  "status": "preview-awaiting-user-review",
+  "sourceCharacters": [
+    "assets/Lee/LeeRight.png",
+    "assets/war/horseRight.png"
+  ],
+  "baseline": "../baseline.png",
+  "frameCount": 14,
+  "frameWidth": 640,
+  "frameHeight": 640,
+  "canvas": [
+    640,
+    640
+  ],
+  "columns": 4,
+  "rows": 4,
+  "spritesheet": "spritesheet.png",
+  "frameDurationsMs": [
+    40,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    40
+  ],
+  "cycleDurationMs": 920,
+  "keyframeIndices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "anchorIndices": [
+    0,
+    2,
+    5,
+    8,
+    11,
+    13
+  ],
+  "segmentInsertions": [
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "previewBackground": "#FFFFFF",
+  "groundBaseline": 520,
+  "origin": [
+    0.5,
+    0.8125
+  ],
+  "coordinateSpace": "screen-space",
+  "facing": "right",
+  "activeLimb": "horse four legs",
+  "activeShoulder": "forelegs: horse chest; hindlegs: horse hips",
+  "anchorLimb": "rider hands on reins and near leg in stirrup",
+  "activeFeature": "whole-horse gallop",
+  "anchorSurface": "saddle and fixed world ground",
+  "activeWeapon": null,
+  "weaponHand": null,
+  "passiveAccessory": [
+    "rear-hip bow case",
+    "quiver with three arrows",
+    "helmet crest",
+    "saddle tack"
+  ],
+  "generation": "Baseline, four anchors and eight in-betweens generated with built-in image_gen.",
+  "postProcessing": "Chroma removal, equal-cell splitting, shared scale0.78/translation(76,108), transparent packing, white GIF. No procedural pose generation or per-frame fitting.",
+  "baselineRule": "Frames00/13 exact copies of approved mounted baseline; airborne hooves may rise above fixed ground line.",
+  "frameBounds": [
+    [
+      172,
+      160,
+      468,
+      520
+    ],
+    [
+      154,
+      163,
+      473,
+      515
+    ],
+    [
+      155,
+      162,
+      473,
+      521
+    ],
+    [
+      158,
+      162,
+      470,
+      482
+    ],
+    [
+      144,
+      165,
+      473,
+      485
+    ],
+    [
+      163,
+      162,
+      470,
+      482
+    ],
+    [
+      140,
+      166,
+      472,
+      507
+    ],
+    [
+      152,
+      163,
+      473,
+      503
+    ],
+    [
+      153,
+      166,
+      473,
+      520
+    ],
+    [
+      151,
+      163,
+      470,
+      508
+    ],
+    [
+      144,
+      165,
+      473,
+      520
+    ],
+    [
+      142,
+      166,
+      472,
+      520
+    ],
+    [
+      143,
+      165,
+      473,
+      517
+    ],
+    [
+      172,
+      160,
+      468,
+      520
+    ]
+  ],
+  "frames": [
+    "fullframe/lee-mounted-run-right_00.png",
+    "fullframe/lee-mounted-run-right_01.png",
+    "fullframe/lee-mounted-run-right_02.png",
+    "fullframe/lee-mounted-run-right_03.png",
+    "fullframe/lee-mounted-run-right_04.png",
+    "fullframe/lee-mounted-run-right_05.png",
+    "fullframe/lee-mounted-run-right_06.png",
+    "fullframe/lee-mounted-run-right_07.png",
+    "fullframe/lee-mounted-run-right_08.png",
+    "fullframe/lee-mounted-run-right_09.png",
+    "fullframe/lee-mounted-run-right_10.png",
+    "fullframe/lee-mounted-run-right_11.png",
+    "fullframe/lee-mounted-run-right_12.png",
+    "fullframe/lee-mounted-run-right_13.png"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "character": "Li Shimin",
+  "action": "walk",
+  "direction": "right",
+  "frameCount": 8,
+  "frameDurationMs": 170,
+  "cycleDurationMs": 1360,
+  "loop": true,
+  "duplicateEndpoint": false,
+  "idleFramesInserted": false,
+  "canvas": [
+    512,
+    512
+  ],
+  "footBaselineY": 450,
+  "subjectEnvelopeHeightPx": 360,
+  "previewBackground": "#FFFFFF",
+  "sourceSheet": "/Users/liuyuchen/.codex/generated_images/01a19c4c-0bf9-7db0-96d0-9e7098726185/exec-f45288af-c56e-49af-8974-61cbe689d0c6.png",
+  "sourceGrid": [
+    4,
+    2
+  ],
+  "sourceCellSize": [
+    444,
+    444
+  ],
+  "sourceVisibleBounds": [
+    [
+      169,
+      21,
+      320,
+      423
+    ],
+    [
+      178,
+      21,
+      302,
+      422
+    ],
+    [
+      179,
+      21,
+      303,
+      419
+    ],
+    [
+      177,
+      21,
+      324,
+      419
+    ],
+    [
+      165,
+      21,
+      320,
+      417
+    ],
+    [
+      178,
+      21,
+      302,
+      419
+    ],
+    [
+      178,
+      21,
+      303,
+      419
+    ],
+    [
+      169,
+      21,
+      322,
+      419
+    ]
+  ],
+  "sourceUnionBounds": [
+    165,
+    21,
+    324,
+    423
+  ],
+  "sharedTransform": {
+    "scaleRequested": 0.8955223880597015,
+    "scaleXYAfterIntegerRounding": [
+      0.8963963963963963,
+      0.8963963963963963
+    ],
+    "translate": [
+      37,
+      71
+    ],
+    "perFrameFit": false
+  },
+  "finalVisibleBounds": [
+    [
+      188,
+      90,
+      324,
+      450
+    ],
+    [
+      196,
+      90,
+      308,
+      449
+    ],
+    [
+      197,
+      90,
+      309,
+      447
+    ],
+    [
+      195,
+      90,
+      327,
+      446
+    ],
+    [
+      185,
+      90,
+      324,
+      445
+    ],
+    [
+      196,
+      90,
+      308,
+      446
+    ],
+    [
+      197,
+      90,
+      309,
+      447
+    ],
+    [
+      189,
+      90,
+      325,
+      447
+    ]
+  ],
+  "soleBoundsSpreadPx": 5,
+  "removedDetachedAlphaPixels": [
+    99,
+    154,
+    310,
+    208,
+    117,
+    241,
+    134,
+    107
+  ],
+  "alphaHandling": "Original alpha retained; only tiny disconnected components removed; no color keying.",
+  "colorHandling": "Original RGB retained; no tint, grayscale or local recoloring.",
+  "integrationStatus": "preview only; not integrated into game",
+  "frames": [
+    {
+      "filename": "fullframe/walk_00.png",
+      "sheetRect": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_01.png",
+      "sheetRect": [
+        512,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_02.png",
+      "sheetRect": [
+        1024,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_03.png",
+      "sheetRect": [
+        1536,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_04.png",
+      "sheetRect": [
+        0,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_05.png",
+      "sheetRect": [
+        512,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_06.png",
+      "sheetRect": [
+        1024,
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "filename": "fullframe/walk_07.png",
+      "sheetRect": [
+        1536,
+        512,
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="pf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9E8362"/>
+      <stop offset="45%" stop-color="#8A704E"/>
+      <stop offset="100%" stop-color="#6D5538"/>
+    </linearGradient>
+    <linearGradient id="pie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C0A57C"/>
+      <stop offset="100%" stop-color="#A08860"/>
+    </linearGradient>
+    <linearGradient id="ppf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8ECD5"/>
+      <stop offset="40%" stop-color="#F0E0C0"/>
+      <stop offset="100%" stop-color="#E5D2A8"/>
+    </linearGradient>
+    <linearGradient id="phl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFEF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFEF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pes" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A704E" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#8A704E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#6D5538" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer frame - leather binding -->
+  <rect x="0" y="0" width="128" height="128" rx="12" fill="url(#pf)"/>
+
+  <!-- Stitching on frame -->
+  <rect x="4" y="4" width="120" height="120" rx="9" fill="none" stroke="#C8AD85" stroke-width="0.7" stroke-dasharray="3.5 2.5" opacity="0.45"/>
+
+  <!-- Inner edge -->
+  <rect x="6" y="6" width="116" height="116" rx="8" fill="url(#pie)"/>
+
+  <!-- Parchment face -->
+  <rect x="10" y="10" width="108" height="108" rx="5" fill="url(#ppf)"/>
+
+  <!-- Aged paper micro-texture dots -->
+  <circle cx="24" cy="26" r="1.0" fill="#C8A878" opacity="0.18"/>
+  <circle cx="52" cy="19" r="0.8" fill="#BFA070" opacity="0.15"/>
+  <circle cx="78" cy="32" r="1.1" fill="#D0B080" opacity="0.14"/>
+  <circle cx="100" cy="24" r="0.9" fill="#C4A474" opacity="0.18"/>
+  <circle cx="34" cy="50" r="0.7" fill="#BEA070" opacity="0.20"/>
+  <circle cx="64" cy="64" r="1.2" fill="#C8A878" opacity="0.10"/>
+  <circle cx="92" cy="55" r="0.8" fill="#D0B080" opacity="0.16"/>
+  <circle cx="28" cy="82" r="1.0" fill="#C4A474" opacity="0.18"/>
+  <circle cx="72" cy="92" r="1.1" fill="#BFA070" opacity="0.14"/>
+  <circle cx="104" cy="78" r="0.7" fill="#C8A878" opacity="0.18"/>
+  <circle cx="46" cy="102" r="0.9" fill="#D0B080" opacity="0.16"/>
+  <circle cx="86" cy="106" r="0.8" fill="#BEA070" opacity="0.14"/>
+  <circle cx="18" cy="68" r="1.1" fill="#C4A474" opacity="0.12"/>
+  <circle cx="108" cy="42" r="0.9" fill="#C8A878" opacity="0.18"/>
+  <circle cx="58" cy="44" r="0.6" fill="#BFA070" opacity="0.22"/>
+  <circle cx="40" cy="72" r="0.8" fill="#D4B888" opacity="0.13"/>
+  <circle cx="82" cy="76" r="1.0" fill="#C0A070" opacity="0.15"/>
+
+  <!-- Edge curl waves - top -->
+  <path d="M22 12 Q28 10 34 12 Q40 14 46 12" stroke="#D0B888" stroke-width="0.6" fill="none" opacity="0.3"/>
+  <path d="M78 12 Q84 10.5 90 12 Q96 13.5 102 12" stroke="#D0B888" stroke-width="0.5" fill="none" opacity="0.25"/>
+  <!-- Edge curl waves - bottom -->
+  <path d="M26 116 Q32 118 38 116 Q44 114 50 116" stroke="#C8A878" stroke-width="0.6" fill="none" opacity="0.3"/>
+  <path d="M72 116 Q78 117.5 84 116 Q90 114.5 96 116" stroke="#C8A878" stroke-width="0.5" fill="none" opacity="0.25"/>
+
+  <!-- Corner curl shadows -->
+  <path d="M10 18 L10 10 L18 10" stroke="#A08060" stroke-width="1.5" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M118 18 L118 10 L110 10" stroke="#A08060" stroke-width="1.5" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M10 110 L10 118 L18 118" stroke="#A08060" stroke-width="1.5" fill="none" opacity="0.25" stroke-linecap="round"/>
+  <path d="M118 110 L118 118 L110 118" stroke="#A08060" stroke-width="1.5" fill="none" opacity="0.25" stroke-linecap="round"/>
+
+  <!-- Top highlight -->
+  <rect x="12" y="12" width="104" height="42" rx="4" fill="url(#phl)"/>
+
+  <!-- Bottom edge shadow -->
+  <rect x="12" y="72" width="104" height="44" rx="4" fill="url(#pes)"/>
+</svg>
