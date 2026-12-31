@@ -73,7 +73,8 @@ function sectionHeading(scene, body, ink, y, number, title) {
   ink.fillStyle(0x93502a).fillRect(330, y - 2, 4, 4);
 }
 
-function writeControls(scene, body) {
+// Share the handbook's keycaps and lettering with the in-battle instructions.
+export function controlLegend(scene, body) {
   const ink = scene.add.graphics();
   body.add(ink);
   const label = (x, y, text, size = 24) => body.add(lettering(scene, x, y, text, size).setOrigin(0, 0.5));
@@ -95,6 +96,11 @@ function writeControls(scene, body) {
     }
   };
 
+  return { ink, label, key };
+}
+
+function writeControls(scene, body) {
+  const { ink, label, key } = controlLegend(scene, body);
   sectionHeading(scene, body, ink, 21, '壹', '基礎操作');
   label(-331, 74, '常規選擇', 22);
   label(-331, 126, '下一頁、下一句、快進', 22);

@@ -59,8 +59,8 @@ export default class BattleCounterPhase {
     // Lee may still be moving on the last dodge frame. Capture after his bow and
     // scabbard have followed him, so the frozen pose matches the live battlefield.
     scene.events.once(Phaser.Scenes.Events.POST_UPDATE, () => {
-      showBattlePausePrompt(scene, 'counter-backdrop',
-        (confirm) => createBowSelection(scene, STARTING_ARROWS, confirm), () => this.selectBow());
+      showBattlePausePrompt(scene, 'counter-backdrop', 'counter', () => this.selectBow(),
+        confirm => createBowSelection(scene, STARTING_ARROWS, confirm));
     });
     this.keyboard = scene.input.keyboard;
     this.keyboard?.on('keydown-SPACE', this.startDraw, this);

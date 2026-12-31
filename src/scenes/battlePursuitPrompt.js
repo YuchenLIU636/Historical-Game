@@ -42,7 +42,7 @@ export function showPursuitDialogue(scene, riderHeight, onStart) {
 function waitForBattleStart(scene, bubble, onStart) {
   checkpoint(scene, { step: 'prompt' });
   bubble?.setVisible(false);
-  showBattlePausePrompt(scene, 'pursuit-backdrop', (confirm) => {
+  showBattlePausePrompt(scene, 'pursuit-backdrop', 'dodge', onStart, (confirm) => {
     if (bubble) {
       bubble.setVisible(true).setDepth(1001);
       scene.tweens.add({
@@ -53,5 +53,5 @@ function waitForBattleStart(scene, bubble, onStart) {
     const start = createBattleButton(scene, 'start-battle-button', '點擊／空格開始戰鬥', confirm)
       .setPosition(scene.scale.width / 2, scene.scale.height / 2);
     return [start];
-  }, onStart);
+  });
 }

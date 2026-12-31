@@ -6,6 +6,7 @@ import { preloadTujueCavalry, createTujueCavalry } from '../characters/TujueCava
 import { preloadYunCavalry, createYunCavalry } from '../characters/YunCavalry.js';
 import { preloadLeeMounted, createLeeMounted } from '../characters/LeeMounted.js';
 import { showPursuitDialogue } from './battlePursuitPrompt.js';
+import { showBattlePausePrompt } from './battlePausePrompt.js';
 import { preloadTujueAttacks } from '../characters/TujueAttackArt.js';
 import BattleDodgePhase from './BattleDodgePhase.js';
 import { preloadLeeCounterBow } from '../characters/LeeCounterBow.js';
@@ -261,8 +262,10 @@ export default class Battle1 extends Phaser.Scene {
   startJointPursuit() {
     if (this.battlePhase !== 3 || !this.reinforcements) return;
     this.battlePhase = SORTIE_TRANSITION;
-    this.events.emit('reinforcement-sortie');
-    this.afterBattleBlackout(() => this.beginSortie());
+    showBattlePausePrompt(this, 'sortie-backdrop', 'sortie', () => {
+      this.events.emit('reinforcement-sortie');
+      this.afterBattleBlackout(() => this.beginSortie());
+    });
   }
 
   beginSortie() {
