@@ -3,7 +3,7 @@ import { resumePoint } from '../progress.js';
 
 export const LEE_ROOM = {
   key: 'jinyang-lee-room',
-  url: new URL('../../assets/2/LeeRoom-clean.png', import.meta.url).href,
+  url: new URL('../../assets/2/LeeRoom-clean.webp', import.meta.url).href,
 };
 const LEE = 'jinyang-lee-2';
 const ESCORT_STAND = 'jinyang-soldier-stand';

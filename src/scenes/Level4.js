@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { prepareTransition, whenPrepared } from '../loading.js';
 import { makeWhiteBackgroundTransparent } from '../characters/campCharacterTextures.js';
 import { huoyiCommanders, prepareChaiShao } from './HuoyiFormation.js';
 import { beginHedongNarration, beginHedongAftermath } from './hedongNarration.js';
@@ -48,19 +49,19 @@ const positions = [
 function preloadAftermath(scene) {
   preloadParchment(scene);
   if (!scene.textures.exists(AFTERMATH)) {
-    scene.load.image(AFTERMATH, new URL('../../assets/4/bg.4.12.2-wide.png', import.meta.url).href);
+    scene.load.image(AFTERMATH, new URL('../../assets/4/bg.4.12.2-wide.webp', import.meta.url).href);
   }
 }
 
 function preloadHedongMap(scene) {
-  preloadAftermath(scene);
+  preloadParchment(scene);
   if (!scene.textures.exists(HEDONG_MAP)) {
-    scene.load.image(HEDONG_MAP, new URL('../../assets/4/bg.4.12.1-wide.png', import.meta.url).href);
+    scene.load.image(HEDONG_MAP, new URL('../../assets/4/bg.4.12.1-wide.webp', import.meta.url).href);
   }
 }
 
 export function preloadLevel4(scene) {
-  preloadHedongMap(scene);
+  preloadParchment(scene);
   for (const { key, url } of [
     { key: RAMPART, url: new URL('../../assets/4/bg4.11.png', import.meta.url).href },
     { key: PLAQUE, url: new URL('../../assets/ui/liu-wenjing-sandalwood.png', import.meta.url).href },
@@ -110,10 +111,10 @@ function officerBadge(scene, actor, name) {
 
 function dissolveTo(scene, key) {
   const next = scene.scene.get(key);
-  scene.scene.transition({
+  whenPrepared(scene, () => scene.scene.transition({
     target: key, moveAbove: true, duration: 800,
     onUpdate: progress => next.cameras.main.setAlpha(Phaser.Math.Easing.Sine.InOut(progress)),
-  });
+  }));
 }
 
 export default class Level4 extends Phaser.Scene {
@@ -126,6 +127,7 @@ export default class Level4 extends Phaser.Scene {
   }
 
   create() {
+    prepareTransition(this, preloadHedongMap);
     prepareChaiShao(this);
     const { width, height } = this.scale;
     const wall = this.add.image(width / 2, height / 2, RAMPART);
@@ -176,6 +178,7 @@ export class HedongMap extends Phaser.Scene {
   }
 
   create() {
+    prepareTransition(this, preloadAftermath);
     showMap(this, HEDONG_MAP, () => {
       beginHedongNarration(this, () => dissolveTo(this, 'HedongAftermath'));
     });
@@ -189,10 +192,10 @@ export class HedongAftermath extends Phaser.Scene {
 
   preload() {
     preloadAftermath(this);
-    preloadHedongCouncil(this);
   }
 
   create() {
+    prepareTransition(this, preloadHedongCouncil);
     showMap(this, AFTERMATH, () => {
       beginHedongAftermath(this, () => dissolveTo(this, 'HedongCouncil'));
     });

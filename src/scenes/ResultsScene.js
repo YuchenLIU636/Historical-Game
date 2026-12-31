@@ -76,8 +76,8 @@ export default class ResultsScene extends Phaser.Scene {
   }
 
   preload() {
+    preloadParchment(this);
     if (this.outcome === 'unrest') {
-      preloadParchment(this);
       if (!this.textures.exists(GHOST)) {
         this.load.image(GHOST, new URL('../../assets/Lee/DyingGhost.jpg', import.meta.url).href);
       }

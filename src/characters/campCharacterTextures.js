@@ -1,6 +1,27 @@
 import Phaser from 'phaser';
 
 const VISIBLE_ALPHA_THRESHOLD = 32;
+const characterScans = new WeakMap();
+
+// Only loaded portraits, walk sheets and our finished cutouts are static.
+// Phaser may recycle a canvas after destroying its owning texture.
+function scansFor(source) {
+  const cached = characterScans.get(source);
+  if (source instanceof HTMLImageElement) {
+    if (!source.complete || !source.naturalWidth) return null;
+    const { currentSrc, width, height } = source;
+    if (cached && cached.currentSrc === currentSrc && cached.width === width && cached.height === height) {
+      return cached;
+    }
+    const entry = { currentSrc, width, height };
+    characterScans.set(source, entry);
+    return entry;
+  }
+  if (cached?.texture?.canvas === source && cached.width === source.width && cached.height === source.height) {
+    return cached;
+  }
+  return null;
+}
 
 export function makeWhiteBackgroundTransparent(
   scene,
@@ -142,10 +163,14 @@ export function makeWhiteBackgroundTransparent(
 
   context.putImageData(imageData, 0, 0);
   texture.refresh();
+  characterScans.set(texture.canvas, { texture, width, height });
 }
 
 
 export function inspectCharacterImage(source) {
+  const scans = scansFor(source);
+  if (scans?.metrics) return scans.metrics;
+
   const canvas = document.createElement('canvas');
   canvas.width = source.width;
   canvas.height = source.height;
@@ -182,7 +207,7 @@ export function inspectCharacterImage(source) {
 
   canvas.width = 0;
   canvas.height = 0;
-  return {
+  const metrics = {
     width: source.width,
     height: source.height,
     bounds: { left, right: right + 1, top, bottom: bottom + 1 },
@@ -190,6 +215,8 @@ export function inspectCharacterImage(source) {
     meanLuminance: luminanceTotal / alphaWeight,
     meanChroma: chromaTotal / alphaWeight,
   };
+  if (scans) scans.metrics = metrics;
+  return metrics;
 }
 
 export function makeNightMatchedCharacterTexture(scene, sourceKey, outputKey, referenceMetrics) {
@@ -244,6 +271,9 @@ export function makeNightMatchedCharacterTexture(scene, sourceKey, outputKey, re
 // Compare skin in the face region rather than whole-character averages: dark
 // armor otherwise makes skin unnaturally bright. Sheets use one shared gain.
 export function measureFaceLuminance(source, frameSize = null) {
+  const scans = scansFor(source);
+  if (scans?.faces?.has(frameSize)) return scans.faces.get(frameSize);
+
   const canvas = document.createElement('canvas');
   canvas.width = source.width;
   canvas.height = source.height;
@@ -283,7 +313,12 @@ export function measureFaceLuminance(source, frameSize = null) {
       }
     }
   }
-  return count >= 100 ? total / count : null;
+  const luminance = count >= 100 ? total / count : null;
+  if (scans) {
+    scans.faces ??= new Map();
+    scans.faces.set(frameSize, luminance);
+  }
+  return luminance;
 }
 
 export function makeInteriorCharacterTexture(scene, sourceKey, outputKey, referenceSource, frameSize = null) {

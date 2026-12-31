@@ -72,7 +72,7 @@ export default class Battle1 extends Phaser.Scene {
     preloadParchment(this);
     this.load.image(
       'battle-one-background',
-      new URL('../../assets/backgrounds/War1.jpeg', import.meta.url).href,
+      new URL('../../assets/backgrounds/War1.webp', import.meta.url).href,
     );
     preloadTujueCavalry(this);
     preloadTujueAttacks(this);

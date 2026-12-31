@@ -39,7 +39,8 @@ import JiangduCoup from './scenes/JiangduCoup.js';
 import TangCoronation from './scenes/TangCoronation.js';
 import Level5 from './scenes/Level5.js';
 import GaozhiDiscussion from './scenes/GaozhiDiscussion.js';
-import { loadGameFont } from './ui/gameFont.js';
+import { watchScenes } from './loading.js';
+import { warmNext } from './preloadNext.js';
 import { installProgress } from './progress.js';
 import './style.css';
 
@@ -149,6 +150,7 @@ if (import.meta.env.DEV) {
 const gameConfig = {
   callbacks: {
     postBoot(game) {
+      watchScenes(game, warmNext);
       installProgress(game);
       // Let the first scene finish loading the shared paper before launching the HUD.
       const first = game.scene.scenes[0];
@@ -174,14 +176,15 @@ const gameConfig = {
   scene: [...sceneOrder, GameMenu],
 };
 
-// Phaser measures and caches text when a scene creates it, including direct section previews.
-const menuFont = new URL('../assets/title/TianceKai.woff', import.meta.url).href;
-Promise.all([
-  loadGameFont().catch(() => console.warn('無法載入褚體，已使用系統字型。')),
-  new FontFace('TianceKai', `url("${menuFont}")`).load().then(face => document.fonts.add(face))
-    .catch(() => console.warn('無法載入選單楷體，已使用系統字型。')),
-])
-  .then(() => new Phaser.Game(gameConfig));
+export function startGame(images) {
+  gameConfig.callbacks.preBoot = game => {
+    // BOOT runs after the renderer exists, before scene preload.
+    game.events.once(Phaser.Core.Events.BOOT, () => {
+      for (const [key, image] of images) game.textures.addImage(key, image);
+    });
+  };
+  new Phaser.Game(gameConfig);
+}
 
 if (import.meta.env.DEV) {
   import('./dev/sectionPreview.js').then(({ mountSectionPreviewMenu }) => {

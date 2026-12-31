@@ -1,7 +1,7 @@
 // Approved UI Showcase skin, rendered by Phaser at the original UI dimensions.
 // Character speech/thought bubbles deliberately keep their own visual styles.
-const SOURCE_KEY = 'ui-parchment-source';
-const SOURCE_URL = new URL('../../assets/ui/parchment-panel.png', import.meta.url).href;
+export const SOURCE_KEY = 'ui-parchment-source';
+export const SOURCE_URL = new URL('../../assets/ui/parchment-panel.webp', import.meta.url).href;
 const RESOLUTION = 2;
 const SLICE = 200;
 

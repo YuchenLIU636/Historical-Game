@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { checkpoint, resumePoint } from '../progress.js';
+import { prepareTransition, whenPrepared } from '../loading.js';
 import { label } from './battleHudElements.js';
 import { preloadJinyangGathering } from './JinyangGathering.js';
 import { preloadLevel3 } from './Level3.js';
@@ -29,13 +30,12 @@ function preloadMaps(scene, ...keys) {
     if (!scene.textures.exists(key)) scene.load.image(key, scans[key]);
   }
   if (!scene.textures.exists('lee-smile')) {
-    scene.load.image('lee-smile', new URL('../../assets/Lee/LeeEmoji/LeeSmile.jpg', import.meta.url).href);
+    scene.load.image('lee-smile', new URL('../../assets/Lee/LeeEmoji/LeeSmile.webp', import.meta.url).href);
   }
 }
 
 export function preloadReturnMap(scene) {
   preloadMaps(scene, 'yanmen-map-01', 'yanmen-map-02');
-  preloadJinyangGathering(scene);
 }
 
 export function preloadHuoyiApproach(scene) {
@@ -44,7 +44,6 @@ export function preloadHuoyiApproach(scene) {
 
 export function preloadChanganApproach(scene) {
   preloadMaps(scene, 'yanmen-map-03', 'yanmen-map-04');
-  preloadLevel4(scene);
 }
 
 export default class YanmenMap extends Phaser.Scene {
@@ -166,9 +165,7 @@ export default class YanmenMap extends Phaser.Scene {
   offerDestination(map, { cross, next }) {
     checkpoint(this, { step: 'arrival' });
     this.markCross(map, cross, () => {
-      const enter = () => dissolveToScene(this, next, 1000);
-      if (this.load.isLoading()) this.load.once('complete', enter);
-      else enter();
+      whenPrepared(this, () => dissolveToScene(this, next, 1000));
     });
   }
 }
@@ -184,6 +181,7 @@ export class JinyangReturn extends YanmenMap {
 
   create() {
     this.navigation = useYanmenNavigation(this);
+    prepareTransition(this, preloadJinyangGathering);
     this.showRoute('yanmen-map-01', 'yanmen-map-02', {
       points: [START, [YANMEN.x, YANMEN.y], [993, 234], [945, 259], [899, 288],
         [JINYANG.x, JINYANG.y], JINYANG_STOP],
@@ -203,8 +201,7 @@ export class HuoyiApproach extends YanmenMap {
 
   create() {
     // Load the chapter art during the march, without delaying the preceding speech.
-    preloadLevel3(this);
-    this.load.start();
+    prepareTransition(this, preloadLevel3);
     this.showRoute('yanmen-map-02', 'yanmen-map-03', {
       points: [[JINYANG.x, JINYANG.y], [840, 329],
         [HUOYI.x, HUOYI.y], [HUOYI.x - 66, HUOYI.y]],
@@ -223,6 +220,7 @@ export class ChanganApproach extends YanmenMap {
   }
 
   create() {
+    prepareTransition(this, preloadLevel4);
     this.showRoute('yanmen-map-03', 'yanmen-map-04', {
       points: [[HUOYI.x, HUOYI.y], [818, 392], [822, 419],
         [CHANGAN.x, CHANGAN.y], [CHANGAN.x - 66, CHANGAN.y]],

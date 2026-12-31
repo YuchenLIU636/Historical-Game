@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { warmNext } from '../preloadNext.js';
 import { checkpoint, resumePoint } from '../progress.js';
 import { gameText, gameTextStyle } from '../ui/gameFont.js';
 import LeeCharacter from '../characters/LeeCharacter.js';
@@ -237,6 +238,7 @@ export default class RecruitmentScene extends Phaser.Scene {
   beginRecruitmentTransformation() {
     if (this.isTransforming || this.isLeaving) return;
     this.isTransforming = true;
+    warmNext(this, 'OpeningWar');
     checkpoint(this, { step: 'enlist' });
     this.choiceButtons.forEach((button) => button.disableInteractive());
 

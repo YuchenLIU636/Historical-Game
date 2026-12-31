@@ -9,10 +9,10 @@ import { checkpoint, resumePoint } from '../progress.js';
 
 const backgrounds = {
   'huoyi-route': new URL('../../assets/3/bg.3.1.png', import.meta.url).href,
-  'huoyi-road': new URL('../../assets/3/bg3.2.png', import.meta.url).href,
-  'huoyi-cart': new URL('../../assets/3/bg3.2.1.png', import.meta.url).href,
-  'huoyi-march': new URL('../../assets/3/bg3.2.2.png', import.meta.url).href,
-  'huoyi-camp': new URL('../../assets/3/bg3.3.png', import.meta.url).href,
+  'huoyi-road': new URL('../../assets/3/bg3.2.webp', import.meta.url).href,
+  'huoyi-cart': new URL('../../assets/3/bg3.2.1.webp', import.meta.url).href,
+  'huoyi-march': new URL('../../assets/3/bg3.2.2.webp', import.meta.url).href,
+  'huoyi-camp': new URL('../../assets/3/bg3.3.webp', import.meta.url).href,
 };
 
 // Preload on the approach map so the chapter opening is ready for the dissolve.

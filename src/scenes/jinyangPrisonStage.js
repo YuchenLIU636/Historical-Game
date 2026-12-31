@@ -12,8 +12,8 @@ const ARRIVAL_LEE_HEIGHT = 280;
 
 export function preloadPrisonStage(scene, closeup = false) {
   const background = closeup
-    ? [CELL, new URL('../../assets/2/Prison2-clean.png', import.meta.url).href]
-    : [ENTRY, new URL('../../assets/2/Prison1-clean.png', import.meta.url).href];
+    ? [CELL, new URL('../../assets/2/Prison2-clean.webp', import.meta.url).href]
+    : [ENTRY, new URL('../../assets/2/Prison1-clean.webp', import.meta.url).href];
   const images = [
     background,
     [LEE, new URL('../../assets/2/Lee2/Lee2Right-cutout.png', import.meta.url).href],

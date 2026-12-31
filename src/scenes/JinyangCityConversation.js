@@ -7,9 +7,9 @@ import { createGateHearing, preloadGateHearing } from './jinyangGateHearing.js';
 import { checkpoint, resumePoint } from '../progress.js';
 
 const gateKey = 'jinyang-city-gate';
-const gateUrl = new URL('../../assets/2/LeeWall2.png', import.meta.url).href;
+const gateUrl = new URL('../../assets/2/LeeWall2.webp', import.meta.url).href;
 const nextGateKey = 'jinyang-city-gate-next';
-const nextGateUrl = new URL('../../assets/2/LeeWall3-unguarded.png', import.meta.url).href;
+const nextGateUrl = new URL('../../assets/2/LeeWall3-unguarded.webp', import.meta.url).href;
 
 // Positions mark the soles on the road in the 1280 × 720 gate illustration.
 const people = [

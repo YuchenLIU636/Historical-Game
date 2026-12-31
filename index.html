@@ -4,10 +4,76 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#080a0e" />
+    <link rel="icon" href="data:," />
     <title>天策上將——李世民</title>
+    <!-- Paint before the game, its fonts, or its stylesheets have arrived. -->
+    <style>
+      html, body { margin: 0; background: #080a0e; }
+      #loading {
+        position: fixed; inset: 0; z-index: 2147483647; display: grid; place-items: center;
+        color: #ffebc6; background: radial-gradient(ellipse at center, #382a24, #19191d 58%, #0b1017);
+        font: 20px/1.5 "Songti TC", "PMingLiU", serif;
+      }
+      #loading[aria-hidden="true"] {
+        opacity: 0; visibility: hidden; pointer-events: none;
+        transition: opacity .2s ease-out, visibility 0s .2s;
+      }
+      #loading .seal { width: min(320px, 78vw); text-align: center; }
+      #loading .heading { display: flex; justify-content: center; align-items: center; gap: 16px; }
+      #loading img { width: 78px; height: 84px; }
+      #loading .heading span { font: 28px Georgia, serif; letter-spacing: .04em; }
+      #loading .track {
+        position: relative; margin: 22px auto 10px; height: 5px;
+        background: #564331; box-shadow: 0 0 0 1px #211811, 0 0 0 2px #896b43;
+      }
+      #loading .track::before, #loading .track::after {
+        content: ""; position: absolute; left: -6px; top: -2px; width: 9px; height: 9px;
+        transform: rotate(45deg); background: #e2b669; box-shadow: 0 0 0 2px #382719;
+      }
+      #loading .track::after { left: auto; right: -6px; }
+      #loading .fill { height: 100%; background: linear-gradient(90deg, #b67b36, #ffe2a2); width: 0; }
+      #loading output { display: block; height: 20px; color: #ebc587; font: 16px Georgia, serif; letter-spacing: .08em; }
+      #loading button {
+        padding: .35em 1.2em; border: 1px solid #d5a862; border-radius: 5px;
+        background: #5a3520; color: inherit; font: inherit; cursor: pointer;
+      }
+      #loading:not(.failed) [role="alert"], #loading.failed .status { display: none; }
+      @media (prefers-reduced-motion: no-preference) {
+        #loading:not([aria-hidden="true"]) img { animation: nod 1.6s ease-in-out infinite alternate; }
+        #loading .track:not([aria-valuenow]) { animation: glint 1s ease-in-out infinite alternate; }
+        @keyframes glint { to { background: #aa793e; } }
+        @keyframes nod { to { transform: translateY(-4px) rotate(-4deg); } }
+      }
+    </style>
   </head>
   <body>
     <main id="game" aria-label="天策上將——李世民遊戲畫面"></main>
-    <script type="module" src="/src/main.js"></script>
+    <div id="loading">
+      <div class="seal">
+        <div class="status">
+          <div class="heading">
+            <img src="/assets/title/LeeSmile-loading.webp" alt="" fetchpriority="high" />
+            <span>Loading……</span>
+          </div>
+          <div class="track" role="progressbar" aria-label="載入進度"><div class="fill"></div></div>
+          <output aria-live="off"></output>
+        </div>
+        <div role="alert">
+          <p>遊戲載入失敗，請檢查網路連線後再試。</p>
+          <button type="button" onclick="location.reload()">重新載入</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      // The retry button must work even if the entry module itself fails.
+      const splash = document.getElementById('loading');
+      splash.bootTimeout = setTimeout(() => splash.classList.add('failed'), 45000);
+      window.addEventListener('error', event => {
+        if (event.target instanceof HTMLScriptElement && !splash.hasAttribute('aria-hidden')) {
+          splash.classList.add('failed');
+        }
+      }, true);
+    </script>
+    <script type="module" src="/src/boot.js"></script>
   </body>
 </html>

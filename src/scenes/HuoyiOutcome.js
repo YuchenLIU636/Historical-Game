@@ -78,7 +78,9 @@ export default class HuoyiOutcome extends Phaser.Scene {
       return;
     }
     preloadChanganApproach(this);
+    preloadParchment(this);
     const images = [
+      ...Object.values(huoyiCommanders),
       { key: victory, url: new URL('../../assets/3/seg10end.png', import.meta.url).href },
       { key: clearing, url: new URL('../../assets/3/seg10end-clearing.png', import.meta.url).href },
     ];

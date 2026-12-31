@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
-import { preloadParchment } from '../ui/parchment.js';
+import { titleAssets } from '../ui/titleAssets.js';
+import { warmNext } from '../preloadNext.js';
 import { paintTitle, titleChoice, confirmRestart, promptForControls } from '../ui/titleArt.js';
 import { openTitleInfo } from '../ui/titleInfo.js';
 import { continueGame, readProgress, hasSeenControls, markControlsSeen } from '../progress.js';
@@ -16,15 +17,16 @@ export default class TitleMenu extends Phaser.Scene {
   }
 
   preload() {
-    preloadParchment(this);
-    this.load.image('tiance-dawn', new URL('../../assets/title/TianceDawn.png', import.meta.url).href);
-    this.load.image('tiance-lee', new URL('../../assets/title/TianceLee.png', import.meta.url).href);
-    this.load.image('tiance-ink', new URL('../../assets/title/TianceInk.png', import.meta.url).href);
+    // Direct chapter previews can still return to a previously unvisited menu.
+    for (const [key, url] of Object.entries(titleAssets)) {
+      if (!this.textures.exists(key)) this.load.image(key, url);
+    }
   }
 
   create() {
     paintTitle(this);
     const save = readProgress(this);
+    if (!save) this.events.once('render', () => warmNext(this, 'RecruitmentScene'));
     const options = save ? [...mainOptions, ['continue', '繼續遊戲']] : mainOptions;
     const choices = options.map(([id, label], i) => titleChoice(this, id, label, save ? 408 + 82 * i : 462 + 86 * i));
     let focused = -1;
